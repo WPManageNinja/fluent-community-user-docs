@@ -33,6 +33,59 @@ This will open the profile editor, where a member can change their:
 
 ![Edit Profile](/images/community-hub/managing-user-profile/edit-profile-3.webp)
 
+## Quick Actions on a Member Profile
+
+You can moderate a member without leaving their profile. Open the member's profile and find the **Quick Actions** card in the sidebar. Only community admins can see it.
+
+![Quick Actions card in a member profile sidebar](/images/community-hub/managing-user-profile/managing-user-profile-5.webp)
+
+From this card you can:
+
+* **Verified member:** Show a verified mark next to the member's name.
+* **Require approval:** Hold the member's new posts and comments until an admin approves them.
+* **Badges (Pro):** Add or remove [badges](/creating-&-assigning-badges).
+* **Admin note:** Keep a private note about the member. Only admins can read it. Click **Add** or **Edit**, then **Save Note**.
+* **Ban Member:** Stop the member from using the community.
+
+### Ban a Member
+
+1. Click **Ban Member**. The **Ban this member?** window opens.
+
+    ![Ban this member window with options to delete the member's posts, comments, chat messages, and course progress records](/images/community-hub/managing-user-profile/managing-user-profile-7.webp)
+
+2. Choose whether to also delete their **Posts**, **Comments**, **Chat messages**, or **Course progress records**.
+3. Confirm. The button reads **Ban & Delete Selected Content** if you picked anything to delete.
+
+A banned member can't use the community, and their posts and comments are hidden. You can approve the account again later.
+
+::: warning
+Deleted content can't be restored. For members with a lot of content, the rest of the deletion finishes in the background.
+:::
+
+## CRM Profile Widget (Pro)
+
+If you use FluentCRM, member profiles show a **CRM Profile** box that only community admins can see.
+
+* See the contact status and email stats: **Emails**, **Opens**, and **Clicks**.
+* See the contact's **Lists** and **Tags**. If you're allowed to manage contacts, you can add or remove them here.
+* See **Lifetime Value**, if your store tracks it.
+* Click **Open in FluentCRM** to see the full contact.
+
+![CRM Profile box with email stats, lists and tags](/images/community-hub/managing-user-profile/managing-user-profile-6.webp)
+
+::: warning
+Some tags are linked to a Space or course. Adding such a tag adds the member to it, so check the label before you change tags. See [Managing Access with FluentCRM Tags](/managing-access-with-fluentcrm-tags).
+:::
+
+> [!Note]
+> The **CRM Profile** widget is available in FluentCommunity Pro and needs FluentCRM.
+
+## View a Profile on a Phone
+
+On a phone, tap a member's name, avatar, or @mention. A preview opens from the bottom of the screen. It shows their badge, headline, short bio, join date, and last seen time, with **Follow** and **Message** buttons.
+
+Swipe down to close it, or swipe up to open the full profile.
+
 ## How Admins Manage Profiles
 
 As an administrator, you have additional controls for every user profile from the WordPress dashboard.
