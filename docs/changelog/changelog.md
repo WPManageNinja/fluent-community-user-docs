@@ -7,6 +7,60 @@ description: All notable changes to the FluentCommunity WordPress plugin, newest
 
 All notable changes to **FluentCommunity** are documented here, newest first.
 
+## FluentCommunity v2.16.0
+
+*Released on Nov 26, 2026*
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Student Reviews for Courses (Pro)
+• Course Review Management, Ratings on Cards and Content Moderation
+• Lessons and Reviews on the Course Lock Screen
+• Admin Quick Actions Card on Member Profiles
+• Profile Preview Sheet for Members on Mobile
+• Editable FluentCRM Profile Widget With Lifetime Value (Pro)
+• Five New Portal Color Presets
+• Inline Image Descriptions for Screen Readers
+• Upcoming Events on the Space Sidebar
+• One-Click FluentHub Install From the MCP Screen
+• Login Button in the Post Top Bar for Visitors on Phones
+• Serbian (sr_RS) Translation
+```
+
+```markdown [🚀 Improvements]
+• Post and Comment Composers and Post View on Mobile
+• Post Modal on Desktop, With Next Loading More Posts
+• Long Reply Threads Collapse to the First and Last Reply
+• Photo Reordering, Descriptions and Upload Progress in the Composer
+• Calm Layout for the Insights Pages
+• Large Spaces Deleted in the Background
+```
+
+```markdown [🔒 Security]
+• Plugin-Wide Input Sanitization, REST Route and Profile Data Hardening
+```
+
+```markdown [🐞 Bug fixes]
+• Posts of Deleted Spaces Still Listed or Published
+• Comments Served on Courses and Lessons With Comments Off
+• Error on Free Preview Lessons of Private Courses
+• Empty Comments and a Comment of “0” Rejected or Saved Blank
+• Post and Comment Edits Losing Mentions and Moderation Flags
+• Post Delete Removing Course Completions
+• Photo Uploads Stuck, Posting Too Early or Dropping Media
+• Unread Notifications Skipped After Mark Read
+• Portal Pages Served as RSS at the Site Root
+• Moderators Able to Block Other Moderators
+• MCP Image Limit of Zero and Tools on a Custom REST Namespace
+• Unreadable Code Block Text in Light Mode
+• Insights Activation Rate and Dark Mode Progress Bars
+• Course Settings and Profile Pages Blank When Certificates Are Active
+• FluentCRM Profile Saves Removing Tags Added Elsewhere
+```
+
+:::
+
 ## FluentCommunity v2.15.0
 
 *Released on Nov 18, 2026*
