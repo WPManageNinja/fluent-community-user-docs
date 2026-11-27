@@ -17,12 +17,24 @@ Any member of a Space can create a new post to engage with others.
  * **Open the Editor:** At the top of the feed, you will see a content editor box labeled "What's happening, [Name]?". Click inside it to begin writing.
  * **Write Your Content:** Enter your message in the main text area.
  * **Add a Title (Optional):** You can include a title to help your post stand out and summarize the topic.
- * **Add Media and Attachments:** Use the icons at the bottom left of the editor to upload images, videos, or GIFs. To learn how photos are laid out, reordered, and described, see [Posting Photos & the Photo Viewer](/posting-photos-and-photo-viewer).
+ * **Add Media and Attachments:** Use the icons along the bottom of the editor to upload images, videos, or GIFs. To learn how photos are laid out, reordered, and described, see [Posting Photos & the Photo Viewer](/posting-photos-and-photo-viewer).
  * **Inline Media:** You can now insert **Inline Images** directly within the text area by using the block selector or typing `/` to select the **Image** option.
- * **Select a Space:** If you are posting from the main Feed, use the Posting in: Select Space dropdown to choose the correct destination for your post.
+ * **Select a Space:** If you are posting from the main Feed, use the **Select Space** dropdown at the top of the editor. The topic picker sits beside it.
  * **Publish:** Once you are finished, click the **Post** button to publish it to the feed.
 
 ![Create a new Post](/images/community-hub/creating-and-editing/create-a-new-post-1.webp)
+
+If you close a post you've started writing, FluentCommunity asks first. Choose **Keep editing** to go back, or **Discard** to throw it away.
+
+### Writing a Post on a Phone
+
+On a phone, the editor fills the whole screen:
+
+* The top bar holds the close, schedule, preview, and **Post** controls.
+* The attachment buttons stay just above the keyboard.
+* Your phone's back button closes the editor.
+
+![Full-screen post editor on a phone](/images/community-hub/creating-and-editing/creating-and-editing-5.webp)
 
 ### Formatting Your Posts
 
@@ -42,7 +54,7 @@ To add a table, click inside the post editor and type `/`. A menu opens with the
 
 The table is added where your cursor is. Click a cell to type in it. On a phone, a published table scrolls sideways, so a wide table doesn't break the layout of the page.
 
-> **✨ Note:**
+> Note
 > Using formatting, especially headings and lists, is a great way to make longer posts easier to read and scan for other members.
 
   ![Formatting Post](/images/community-hub/creating-and-editing/formate-post-2.webp)
