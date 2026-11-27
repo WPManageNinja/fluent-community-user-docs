@@ -35,6 +35,28 @@ Nested replies ensure that the context of the conversation remains clear for all
 
 ![Reply a Comment](/images/community-hub/using-comment-and-replies/reply-comment-2.webp)
 
+### Reply on a Phone
+
+On a phone, each post has one comment box pinned at the bottom. Tap it to write a comment. Tap **Reply** on any comment, and the same box takes your reply. It shows who you're replying to.
+
+## Long Reply Threads
+
+When a comment has more than four replies, you see only the first and the latest reply. Click **Show more replies** between them to read the rest. The link shows how many are hidden.
+
+A thread opens by itself when you reply in it, or when you follow a link to one of its replies.
+
+![Collapsed reply thread with a Show more replies link](/images/community-hub/using-comment-and-replies/using-comment-and-replies-5.webp)
+
+## Read Posts in the Popup
+
+On a computer, a post opens in a popup. The post header stays at the top while you scroll, and the comment box stays at the bottom.
+
+Use the **Previous post** and **Next post** arrows beside the popup, or your keyboard's arrow keys, to move between posts. At the last post on the page, **Next post** loads more.
+
+On a phone, a post opens as a full page with a back bar at the top.
+
+![Post popup with the previous and next arrows beside it](/images/community-hub/using-comment-and-replies/using-comment-and-replies-6.webp)
+
 ## Advanced Comment Management
 
 FluentCommunity provides advanced options to help maintain community standards and highlight valuable discussions.

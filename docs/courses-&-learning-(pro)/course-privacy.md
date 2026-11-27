@@ -46,6 +46,19 @@ When you select **Private**, you get two **Lock Screen** options for what non-me
 
 ![Choosing a Custom lock screen type for a private course](/images/course-and-learning/course-privacy/5.-Custom-lock-screen-type-for-Private-Group-scaled.webp)
 
+#### Show Lessons and Reviews on the Lock Screen
+
+You can let people see what's inside a private course before they join. These options appear when **Lock Screen** is set to **Default**, and both are off at first.
+
+* **Show Lessons in the default lock screen:** Visitors see the list of lessons.
+* **Show Reviews in the default lock screen:** Visitors see the course rating and reviews summary. This needs [Course Reviews](/course-reviews).
+
+Tick both to show them as two tabs. Tick one to show only that section. Then save the course.
+
+![Default lock screen showing the Lessons and Reviews tabs](/images/course-and-learning/course-privacy/course-privacy-11.webp)
+
+On a **Custom** lock screen, enable the **Lessons** or **Reviews** block instead. The **Reviews** block is hidden until you turn it on.
+
 #### Customizing the Lock Screen
 
 In the left sidebar under **Page Blocks**, you'll find every block you can customize, including the **Banner**, **Description**, **Lessons**, and **Call to Action**. Each block gives you three controls:
