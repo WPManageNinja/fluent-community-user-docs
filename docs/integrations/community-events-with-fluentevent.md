@@ -73,6 +73,19 @@ Each discussion Space can have its own **Events** tab that lists only that Space
 
 Repeat this for every Space that should show an **Events** tab. The tab exists only on discussion Spaces, not on Course Spaces.
 
+### Upcoming Events in the Space Sidebar
+
+A Space can also list its next events in the sidebar, so members see what's coming without leaving the page.
+
+1. Open the Space and click the three dots at the top right.
+2. Choose **Space Settings**.
+3. Turn on **Show Upcoming Events on the Sidebar** and save.
+
+The option appears only while FluentEvent is active, and it is off by default. Upcoming events then show below **About** in the Space sidebar.
+
+  ![Show Upcoming Events on the Sidebar option under Features Customizations in Space Settings](/images/integrations/community-events-with-fluentevent/events-14-space-upcoming-events-setting.webp)
+
+
 ## Step 3: Create an Event from the Portal
 
 Only administrators can create events. Members can RSVP but can't create events.
