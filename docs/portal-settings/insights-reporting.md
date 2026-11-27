@@ -9,7 +9,7 @@ Most community owners can tell you how many members they have. Far fewer can tel
 
 Insights replaces the old Reports screen. It is organized into seven pages, **Overview**, **Engagement**, **Members**, **Spaces**, **Content**, **Courses**, and **Moderation**, and every page uses the same date range, comparison, and space filters.
 
-> **Use Case:** You ran a welcome campaign last month and want to know if it worked. Set the range to **30 days**, check **New members** and **Active members** on the Overview page, then open **Engagement** to see whether newcomers moved from reading to posting.
+> **Use Case:** You ran a welcome campaign last month and want to know if it worked. Set the range to **Last 30 Days**, check **New Members** and **Active Members** on the Overview page, then open **Engagement** to see whether newcomers moved from reading to posting.
 
 ## How to Open Insights
 
@@ -23,17 +23,20 @@ The page opens on the **Overview** tab. The tabs along the top switch between pa
 > [!Note]
 > **Overview** and **Courses** are available in the free plugin. **Engagement**, **Members**, **Spaces**, **Content**, and **Moderation** need FluentCommunity Pro. Without Pro, those pages still appear and show what each card would tell you, so you can see what you are missing before you upgrade.
 
-![Insights Overview page](/images/portal-settings/insights-reporting/analytics-overview.webp)
+![Insights Overview page with the Overview tab and the Needs Attention card underlined](/images/portal-settings/insights-reporting/insights-reporting-15.webp)
+
+## How Each Page Is Laid Out
+
+Each page opens with one sentence that tells you what changed. Below it are the filters, then a summary card with a few headline numbers. Click a number to see its chart. Plain cards with more detail follow.
 
 ## Filters That Work on Every Page
 
-The same controls sit at the top of every Insights page. Set them once and every card below recalculates.
+The same controls sit near the top of every Insights page. Set them once and every card below recalculates.
 
 | Control | What it does |
 | :--- | :--- |
-| **7 days / 30 days / 90 days / 12 months** | Quick presets for the reporting period. |
-| **Date range** | A calendar picker for an exact start and end date. |
-| **Compare: previous period** | Compares every number with the previous period of the same length. A 30-day range is compared with the 30 days before it. |
+| **Date range** | One button that holds the presets (**Last 7 Days**, **Last 30 Days**, **Last 90 Days**, **Last 12 Months**) and **Custom range**. |
+| **Compare with** | Also in the date button. Choose **Previous Period**, **Same Period Last Year**, or **No Comparison**. |
 | **All spaces** | Narrows the whole page to a single space. On the **Courses** page this becomes **All courses**. |
 | **Times in UTC** | Shows the timezone used to group the data. It follows your site's timezone setting. |
 
@@ -54,43 +57,47 @@ The Overview page is your community's health at a glance. It is free for every F
 
 ### Community Health
 
-The row of cards at the top compares the selected period with the previous one.
+The summary card shows four numbers for the selected period. Click one to see its chart.
 
-| Card | What it counts |
+| Number | What it counts |
 | :--- | :--- |
-| **Active members** | Distinct members who posted, commented, reacted, completed a lesson, or sent a message. |
-| **New members** | Members who joined during the period. |
-| **Posts** | Posts created during the period. |
-| **Comments** | Comments written during the period. |
-| **Reactions** | Reactions given during the period. |
-| **Posts answered** | The share of posts that received a reply from someone other than the author. |
+| **Active Members** | Distinct members who were active. It reads **Contributing Members** when visit data isn't available, such as when you filter by one space. |
+| **New Members** | Members who joined during the period. |
+| **Posts and Comments** | Posts and comments written during the period. |
+| **Posts Answered** | The share of posts that received a reply from someone other than the author. |
 
-Each card also shows a small trend line, so you can see the shape of the period and not just its total.
+![Insights Overview with the summary sentence, four numbers and one chart](/images/portal-settings/insights-reporting/insights-reporting-12.webp)
 
-### Activity and Needs Attention
+### Needs Attention
 
-Below the cards, two panels sit side by side.
+**Needs Attention** is a live list of work waiting on you.
 
-**Activity.** Three stacked line charts show **Posts**, **Comments**, and **Reactions** per period. Each chart has its own scale, so a quiet metric is not flattened by a busy one. The grey line is the previous period.
+| Row | What it means |
+| :--- | :--- |
+| **Unanswered Posts** | Posts from the last 30 days that still have no reply after 24 hours. |
+| **Posts and Comments Waiting for Review** | Content held for approval. |
+| **Open moderation reports** | Reports that are flagged or pending. |
+| **Join Requests Waiting for Approval** | Pending requests to join. |
+| **Members Waiting for Approval** | Pending member profiles. |
 
-**Needs attention.** A live list of work waiting on you. Each row has a count and a label that tells you what to do.
-
-| Row | Label | What it means |
-| :--- | :--- | :--- |
-| **Unanswered posts** | **Reply** | Posts from the last 30 days that still have no reply after 24 hours. |
-| **Posts and comments waiting for review** | **Review** | Content held for approval. |
-| **Open moderation reports** | **Reports** | Reports that are flagged or pending. |
-| **Members waiting for approval** | **Approve** | Pending member profiles. |
-
-Click a row to jump to the posts or reports that need action.
+Click a row to jump to the items that need action.
 
 ![Activity chart and Needs attention](/images/portal-settings/insights-reporting/activity-and-attention-2.webp)
 
-### Active Members, New Members, and Top Spaces
+### New Member Journey
 
-**Active members.** An area chart of the members who were active in each period. The headline number counts each member once across the whole range.
+This card follows the members who joined during the range.
 
-**New members.** Bars show how many members joined in each period, and the headline shows the total member count at the end of the range. The grey line is the previous period.
+| Number | What it counts |
+| :--- | :--- |
+| **Joined** | New members in the range. |
+| **Came Back** | Those who were active again on a later day. |
+| **Activated Within 7 Days** | Those who posted, commented, or reacted within 7 days of joining. |
+| **Still Active** | Members who joined in the period before and were active in this one. |
+
+![New Member Journey card](/images/portal-settings/insights-reporting/insights-reporting-13.webp)
+
+### Top Spaces
 
 **Top spaces.** The five spaces with the most posts in the range, with the number of members who took part in each. **Contributors** counts members who posted, commented, or reacted.
 
@@ -102,24 +109,26 @@ Click a row to jump to the posts or reports that need action.
 
 Engagement shows how your members behave, not just how many there are.
 
-### Stickiness and Responsiveness
+### Active Members and Replies
 
-| Card | What it tells you |
+The summary card shows **Daily Active**, **Weekly Active**, **Monthly Active**, and **Stickiness**. **Weekly Active** counts the 7 days ending on each date, and **Monthly Active** counts the 30 days ending on each date. These are rolling windows, not calendar weeks.
+
+The **Replies** card shows how quickly members get answers.
+
+| Number | What it tells you |
 | :--- | :--- |
 | **Stickiness** | Average daily active members divided by monthly active members. Between 10% and 25% is typical, and higher means members come back more often. |
 | **Posts answered** | The share of posts that got a reply from someone other than the author. Posts younger than 24 hours are not judged yet. |
 | **Median time to first reply** | The middle value of how long it takes for a post to get its first reply. |
 | **Answered within 24 hours** | The share of posts that got a first reply inside a day. |
 
-**Daily, weekly and monthly active members.** A line chart with three lines. **Daily active** counts members active on each day, **Weekly active** counts the 7 days ending on each date, and **Monthly active** counts the 30 days ending on each date. These are rolling windows, not calendar weeks.
-
 ![Engagement page](/images/portal-settings/insights-reporting/engagment-4.webp)
 
-### Time to First Reply and Participation Tiers
+### Time to First Reply and Who Takes Part
 
 **Time to first reply.** Splits posts by how long they waited for a reply from someone else: **Under 1 hour**, **1 to 4 hours**, **4 to 24 hours**, **1 to 3 days**, **Over 3 days**, and **No reply yet**. Each row shows the number of posts and the share of all posts.
 
-**Participation tiers.** Groups members by how many posts and comments they wrote in the period: **No posts or comments**, **1 to 2**, **3 to 10**, **11 to 50**, and **More than 50**.
+**Who Takes Part.** Groups members by how many posts and comments they wrote in the period: **No posts or comments**, **1 to 2**, **3 to 10**, **11 to 50**, and **More than 50**.
 
 > [!Note]
 > Most communities follow a 90-9-1 shape, where most members read without posting. A large **No posts or comments** tier is normal. Watch whether the tiers above it grow over time.
@@ -134,39 +143,38 @@ Engagement shows how your members behave, not just how many there are.
 
 The Members page is about how new people settle in and who keeps the community going.
 
-### Activation and Member Status
+### Growth and Activation
 
-| Card | What it tells you |
+| Number | What it tells you |
 | :--- | :--- |
-| **Activated within 7 days** | The share of new members who posted, commented, or reacted within 7 days of joining. Members younger than 7 days are not judged yet. |
-| **Time to first post** | The median time from joining to a first post. |
-| **Active members** | Members with an active status right now. |
-| **Pending Members** | Members waiting for approval. |
-| **Blocked members** | Members who are blocked. |
+| **New Members** | Members who joined in the range. |
+| **Total Members** | The member count at the end of the range. |
+| **Activated Within 7 Days** | The share of new members who posted, commented, or reacted within 7 days of joining. Members younger than 7 days are not judged yet. |
+| **Time to First Post** | The median time from joining to a first post. |
 
 ![Members page](/images/portal-settings/insights-reporting/member-6.webp)
 
-### Growth
+### Retention by Join Month
 
-Two charts show how the member base changes. **New Members** is a bar chart of joins per period, and **Total Members** is a line showing the member count at the end of each period. They use separate scales, so a flat total line does not hide a busy sign-up week.
-
-### Top Contributors and Retention Cohorts
-
-**Top contributors.** A ranked table of your most active members. Columns show **Posts**, **Comments**, **Reactions given**, and **Reactions received**. The **Score** is `3 × posts + 2 × comments + 1 × reactions given`, so writing a post counts more than reacting. Click a column heading to re-sort.
-
-**Retention cohorts.** Members are grouped by the month they joined, and each row shows what share of that group was still active in the months after. **M0** is the joining month, so it is always 100%. **M1** is the next month, and so on. A dash means that month has not happened yet. A member counts as active if they contributed, or visited once visits are tracked.
+**Retention by Join Month.** Members are grouped by the month they joined, and each row shows what share of that group was still active in the months after. **M0** is the joining month, so it is always 100%. **M1** is the next month, and so on. A dash means that month has not happened yet. A member counts as active if they contributed, or visited once visits are tracked.
 
 > **Tip:** Read cohorts from left to right. A sharp drop between **M0** and **M1** means newcomers leave soon after joining, so improve your welcome post, onboarding emails, and first space.
 
 ![Top contributors and Retention cohorts](/images/portal-settings/insights-reporting/top-contribution-7.webp)
 
-### At-Risk Members
+### Regulars Going Quiet
 
-Below these panels, the page also lists **at-risk members**: people who were active before but have gone quiet. A member is at risk if they made 5 or more posts and comments in the 60 days before the last 30 days of the range, and nothing at all in those last 30 days. Reach out to them with a message or an invitation to a new discussion.
+The page also lists **Regulars Going Quiet**: people who were active before but have gone quiet. A member is at risk if they made 5 or more posts and comments in the 60 days before the last 30 days of the range, and nothing at all in those last 30 days. Reach out to them with a message or an invitation to a new discussion.
 
 ## Spaces (Pro)
 
-The **Space comparison** table puts every space side by side.
+**Size and Participation** plots every space as a dot. Further right means more members. Higher means a larger share of them took part. A bigger dot means more posts.
+
+**Needs a Look** names spaces that stand out: a large space where few members took part, a space with few answered posts, and the number of spaces with no activity.
+
+![Size and Participation chart beside the Needs a Look card](/images/portal-settings/insights-reporting/insights-reporting-14.webp)
+
+The **All Spaces** table puts every space side by side.
 
 | Column | What it shows |
 | :--- | :--- |
@@ -196,8 +204,7 @@ The Content page shows what your members write about and respond to.
 | **Popular Posts** | Posts created in the range, ranked by the comments and reactions they received in the range. Shows the post title, space, author, comments, and reactions. |
 | **Unanswered posts** | Posts from the last 30 days that nobody but the author has replied to after 24 hours, newest first. This card is not limited by the date range. |
 | **Topics** | Posts per topic. A post with two topics counts once for each. |
-| **Hashtags** | Posts per hashtag. |
-| **Content types** | Posts by kind, such as text, survey, document, or video. |
+| **Content Volume** | Posts, comments, reactions, and comments per post, compared with the previous period. |
 | **Most bookmarked** | The posts members bookmarked most often in the range. |
 
 > **Tip:** Use **Unanswered posts** as a daily to-do list for your moderators and space managers. A quick reply to a first post makes a big difference to whether a new member returns.
@@ -228,16 +235,14 @@ The Moderation page tells you whether reported content is being handled quickly.
 
 | Card | What it shows |
 | :--- | :--- |
+| **Reports Received** | Reports made in the range. |
 | **Open reports** | Reports still open right now. |
-| **Waiting for review** | Content waiting for review right now. |
 | **Time to resolve** | The median time to the last action on reports made in the range. |
 | **Removed after review** | The share of reports that led to a removal. |
 
 ![Moderation page](/images/portal-settings/insights-reporting/moderation-11.webp)
 
-### Reports Received, Outcome, and Most Reported Members
-
-**Reports received.** A stacked bar chart of reports made in each period, split by where they stand now: **Still open**, **Kept** after review, or **Removed**.
+### Outcome and Most Reported Members
 
 **Outcome.** A breakdown of reports in the range by status: **Flagged**, **Pending**, **Ignored**, **Restored**, and **Removed**, with a count and share for each.
 
@@ -253,7 +258,7 @@ The Moderation page tells you whether reported content is being handled quickly.
 | New members rising, **Activated within 7 days** falling | Improve your welcome post and ask newcomers to introduce themselves. |
 | Low **Stickiness** | Post on a regular schedule and add recurring events or threads. |
 | Long **Time to first reply** or many **Unanswered posts** | Assign more [space managers](/assigning-managers) or moderators. |
-| Retention cohorts dropping fast after **M1** | Review your onboarding and your first space's content. |
+| **Retention by Join Month** dropping fast after **M1** | Review your onboarding and your first space's content. |
 | A space with a low **Took part** share | Pin a discussion, ask a question, or merge it into a busier space. |
 | Lesson funnel with a sharp drop | Shorten or split the lesson before the drop. |
 | Rising **Open reports** | Add moderators or review the queue more often. |
