@@ -301,6 +301,7 @@ export default defineConfig({
             ]
           },
           { text: 'Course Certificates', link: '/course-certificates' },
+          { text: 'Course Reviews (Pro)', link: '/course-reviews' },
         ]
       },
       {

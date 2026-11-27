@@ -1,0 +1,111 @@
+---
+title: Course Reviews (Pro)
+description: Let students rate and review your FluentCommunity courses, show star ratings to new visitors, and manage and moderate every review in one place.
+---
+
+# Course Reviews (Pro)
+
+Course reviews let your students tell others whether a course was worth their time. Each student can give one to five stars and add a written review.
+
+The average rating appears on your course cards and course pages, so visitors can compare courses before they join. You decide which courses accept reviews and who can write them. You can also manage every review from one place and spot the courses that need more work.
+
+> [!Note]
+> **Course Reviews** is available in FluentCommunity Pro.
+
+## Enable Reviews for a Course
+
+Reviews are off on every course until you turn them on.
+
+1. Open the course, click edit course, then go to its settings.
+2. In the **General Settings** tab, scroll down to the **Course Reviews** section.
+3. Tick **Enable reviews for this course**.
+4. Under **Who can write a review?**, choose who is allowed to review.
+5. Tick **Show the rating breakdown** if you want students to see the star-by-star counts.
+6. Click **Save Changes** in the top-right corner.
+
+![Course Reviews section with arrows pointing at Enable reviews for this course and Show the rating breakdown](/images/course-and-learning/course-reviews/course-reviews-8.webp)
+
+| Setting | What it does |
+| :--- | :--- |
+| **Who can write a review?** | Choose **Any enrolled student** or **Students who reached the progress below**. |
+| **Ask for a rating at (% course progress)** | The progress at which students are asked to rate the course. The default is 25. Use 100 to wait until the whole course is done. |
+| **Show the rating breakdown** | Shows how many reviews gave each star rating, and lets students filter reviews by stars. Turn it off to show only the average. |
+
+If you turn reviews off later, existing reviews are hidden, not deleted.
+
+::: tip Don't see the Course Reviews section?
+Check that the **Course Module** and its course reviews option are on under **Features & Addons**. Turning reviews off there hides them on every course.
+:::
+
+## Set Defaults for New Courses
+
+You can decide once how every new course should start, so you don't have to set up reviews course by course.
+
+1. Open **Portal Settings**. Under **Course Management**, click **Reviews**.
+2. Click **Settings** in the top-right corner. The **Review Settings** panel opens.
+
+![Reviews page with Reviews underlined in the sidebar and an arrow pointing at the Settings button](/images/course-and-learning/course-reviews/course-reviews-9.webp)
+
+3. Tick **Enable reviews on new courses** if you want reviews on from the start.
+4. Set who can write a review, the progress level, and the rating breakdown.
+5. Click **Save Settings**.
+
+![Review Settings panel with arrows pointing at Enable reviews on new courses and Save Settings](/images/course-and-learning/course-reviews/course-reviews-10.webp)
+
+These defaults apply to new and duplicated courses. Each course can still change them. Only administrators see the **Settings** button.
+
+## How Students Leave a Review
+
+Courses with reviews turned on have two tabs: **Course Info** and **Reviews**.
+
+1. Open the course and click the **Reviews** tab.
+2. Under **Write a review**, choose a star rating. A written review is optional.
+3. Click **Submit Review**.
+
+You can use Markdown in your review, for example to make a word bold.
+
+![Reviews tab with the average rating, star breakdown and student reviews](/images/course-and-learning/course-reviews/course-reviews-3.webp)
+
+Each student gets one review per course. You can edit or delete your own review at any time. If you leave the course, you can still delete your review but not change it.
+
+The **Reviews** tab shows the average rating and the number of reviews. Students can sort reviews by newest, highest, or lowest rating.
+
+### The Rating Prompt
+
+FluentCommunity also asks students at a good moment. When a student reaches the progress you set, they see **How would you rate this course?**
+
+- Choosing **Not now** early in the course makes the prompt wait until the student finishes. It then asks one more time.
+- Choosing **Not now** after finishing stops the prompt for good.
+- A student who is about to see a certificate gets the certificate first.
+
+![Rating prompt asking How would you rate this course](/images/course-and-learning/course-reviews/course-reviews-4.webp)
+
+## Where Ratings Appear
+
+- **Course cards** show the average rating and the number of reviews.
+- **The course page** shows them in the **Reviews** tab.
+- **The lock screen** of a private course can show them to people who haven't joined. See [Course Privacy](/course-privacy#show-lessons-and-reviews-on-the-lock-screen).
+
+![Course cards showing star ratings and review counts](/images/course-and-learning/course-reviews/course-reviews-5.webp)
+
+## Manage All Reviews
+
+Open **Portal Settings** and click **Reviews** under **Course Management** to see reviews across your courses. Course creators see only their own courses.
+
+- **All Reviews** lists each review with the student, course, rating, and date. Search by student or review text, or filter by course and rating.
+- **By Course** shows each course's average, review count, and star breakdown. The lowest averages come first, so you can spot courses that need attention.
+
+Each course also has its own **Reviews** tab in the course management area.
+
+![All Reviews list with search and filters](/images/course-and-learning/course-reviews/course-reviews-6.webp)
+
+![By Course tab with the average rating and breakdown for each course](/images/course-and-learning/course-reviews/course-reviews-7.webp)
+
+## Review Moderation
+
+Reviews follow the same [moderation rules](/content-moderation) as posts and comments.
+
+- A review is held if the member is flagged or the text contains a blocked word.
+- A held review appears in the moderation queue. The student is told it will show once a moderator approves it.
+- Only approved reviews appear on the course and count toward the average.
+- Members can report a review they think is unfair. Reviews written by moderators can't be reported.
