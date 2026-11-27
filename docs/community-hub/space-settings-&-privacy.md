@@ -135,6 +135,10 @@ Deleting a Space is done from the same **⋮ (three-dot)** menu you use to open 
 3. Select **Delete** from the dropdown.
 4. Confirm your choice in the pop-up that appears.
 
+    ![The Warning pop-up asking you to confirm deleting the Space](/images/community-hub/space-settings-privacy/space-delete-confirm.webp)
+
+The Space is removed right away. If it has a lot of posts, you see **Space has been deleted. Its posts will be removed in the background.** You don't have to keep the page open while that happens.
+
 ::: warning This cannot be undone
 Deleting a Space is permanent. Its posts, comments, and member list go with it — so export anything you need first.
 :::

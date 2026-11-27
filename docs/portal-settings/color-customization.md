@@ -28,6 +28,29 @@ When you open the color customizer, you land on the **Light Mode** tab by defaul
 
 ![The Light Mode Color Schema dropdown field](/images/portal-settings/color-customization/2.-Light-Mode-Color-Schema-field.webp)
 
+#### Pre-built Color Presets
+
+The **Color Schema** list has ten ready-made presets:
+
+* Default
+* Sunset Sands
+* Ocean Blue
+* Sky Blue
+* Emerald Essence
+* Midnight Indigo
+* Rose Quartz
+* Mocha
+* Citrus Lime
+* Monochrome
+
+Each preset also has a matching version on the **Dark Mode** tab, such as **Midnight Indigo (Dark)**.
+
+![The Color Schema list showing the Midnight Indigo, Rose Quartz, Mocha, Citrus Lime, and Monochrome presets](/images/portal-settings/color-customization/color-presets-list.webp)
+
+When you pick a preset, the portal preview on the right changes right away, so you can try a few before you click **Save Settings**.
+
+![The portal preview with the Midnight Indigo preset selected](/images/portal-settings/color-customization/color-preset-midnight-indigo-preview.webp)
+
 When you choose **Custom**, three groups of color options become available:
 
 * **Header:** Colors for the top navigation bar and its elements.

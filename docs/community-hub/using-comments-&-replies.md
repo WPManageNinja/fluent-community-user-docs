@@ -57,6 +57,10 @@ On a phone, a post opens as a full page with a back bar at the top.
 
 ![Post popup with the previous and next arrows beside it](/images/community-hub/using-comment-and-replies/using-comment-and-replies-6.webp)
 
+Visitors who aren't logged in see a **Login** button at the right of that top bar on a phone. They can tap it to sign in and then like, comment, or reply.
+
+![A post opened on a phone by a logged-out visitor, with the Login button in the top bar](/images/community-hub/using-comment-and-replies/using-comment-and-replies-7.webp)
+
 ## Advanced Comment Management
 
 FluentCommunity provides advanced options to help maintain community standards and highlight valuable discussions.
