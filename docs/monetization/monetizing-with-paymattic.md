@@ -25,7 +25,7 @@ On the Space you want to monetize, click the **three-dot** button in the top-rig
 
 ![Space Settings option for the desired Space](/images/monetization/monetizing-with-paymattic/1.-Settings-of-desired-Space-scaled.webp)
 
-Set **Privacy** to **Private** and select **Custom Lock Screen**. The **Custom Lock Screen** option only appears once privacy is set to **Private**. Then click the **Lock Screen** option in the top menu.
+Set **Privacy** to **Private** and, under **Lock Screen Type**, select **Custom Lock Screen**, then save. The **Lock Screen Type** options only appear once privacy is set to **Private**. Then click the **Lock Screen** option in the top menu.
 
 ![Space privacy set to Private with Custom Lock Screen selected](/images/monetization/monetizing-with-paymattic/2.-Setup-Space-Privacy-to-Private-scaled.webp)
 
@@ -47,7 +47,7 @@ Open the course you want to monetize — a new one or an existing one. For the f
 
 ### Set the Course to Private
 
-On the course you want to monetize, open its **General Settings**. Set **Privacy** to **Private** and select **Custom Lock Screen** — this option only appears once privacy is set to **Private**. Then click the **Lock Screen** option in the top menu.
+On the course you want to monetize, open its **General Settings**. Set **Privacy** to **Private** and set **Lock Screen Type** to **Custom**, then save — these options only appear once privacy is set to **Private**. Then click the **Lock Screen** option in the top menu.
 
 ![Course privacy set to Private with Custom Lock Screen selected](/images/monetization/monetizing-with-paymattic/5.-Setup-Course-Privacy-to-Private-scaled.webp)
 
@@ -75,7 +75,7 @@ Add the Space or course you want to sell to a Paymattic **payment** form — pay
 
 ![Opening the desired Paymattic form](/images/monetization/monetizing-with-paymattic/8.-Open-desired-Payamttic-Form-scaled.webp)
 
-On the form's **Editor** page, open the **Integrations** tab, expand the **Add New Integration** dropdown, and choose **FluentCommunity Integration**.
+On the form's **Editor** page, open the **Integrations** tab, expand the **Add New Integration** dropdown, and choose **Fluent Community Integration**.
 
 ![Adding the FluentCommunity Integration to a Paymattic form](/images/monetization/monetizing-with-paymattic/9.-Adding-Fluent-Community-Integration--scaled.webp)
 
@@ -86,12 +86,12 @@ A settings popup appears for configuring FluentCommunity. Here's what each optio
 * **Email Address:** Select the field to use as the user's email address.
 * **Full Name (Only for new users):** Use the `{input.customer_name}` shortcode via the **ShortCode Icon**.
 * **Password (Only for new users):** Set a fixed password for every new user, or leave it empty to auto-generate one per user.
-* **Allow the user login automatically after Form submission:** Logs the user into their Paymattic User Dashboard right after submitting.
-* **Send default WordPress welcome email to a user after registration:** Sends a welcome email with login details and a password-reset option.
+* **Allow the user login automatically after Form submission:** Logs new users in right after they submit the form.
+* **Send default WordPress welcome email to user after registration:** Sends a welcome email with login details and a password-reset option.
 * **Join/Enroll space/course on payment success only:** Enrolls users only after payment succeeds. Leave it unchecked and users get access without a successful payment.
 * **Remove from space/course if payment refunded:** Automatically removes users when a payment is refunded.
 * **Remove from space/course if subscription canceled:** Automatically removes users when they cancel a subscription.
-* **Enable conditional logic:** Set conditions on form submission. See the [Paymattic conditional logic guide](https://paymattic.com/docs/how-to-use-conditional-logic-in-form-fields-with-paymattic/); this feature requires the [Paymattic Pro plugin](https://paymattic.com/docs/how-to-install-and-activate-paymattic-in-wordpress/#1-toc-title).
+* **Conditional Logics:** Set conditions on form submission. See the [Paymattic conditional logic guide](https://paymattic.com/docs/how-to-use-conditional-logic-in-form-fields-with-paymattic/); this feature requires the [Paymattic Pro plugin](https://paymattic.com/docs/how-to-install-and-activate-paymattic-in-wordpress/#1-toc-title).
 
 Once configured, click **Create FluentCommunity Feed** to add the feed.
 
@@ -100,7 +100,7 @@ Once configured, click **Create FluentCommunity Feed** to add the feed.
 Your **FluentCommunity Integration Feed** now appears in the list. You can edit it anytime with the **Pencil Icon**, delete it with the **Trash Icon**, or enable/disable it with the **Toggle** button.
 
 > **✨ Note:**
-> To register users in WordPress from Paymattic form entries as well, add a **User Registration** integration feed alongside this one.
+> You don't need a separate **User Registration** feed. If the email doesn't belong to a WordPress user, this feed creates the user before adding them to your Spaces and courses.
 
 ![The added FluentCommunity Integration Feed in Paymattic](/images/monetization/monetizing-with-paymattic/11.-Added-FluentCommunity-Integration-Feed-scaled.webp)
 
