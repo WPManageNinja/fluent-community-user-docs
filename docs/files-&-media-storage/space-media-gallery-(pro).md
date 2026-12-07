@@ -19,9 +19,9 @@ The Media Gallery is **automatic**. There is no separate "upload to gallery" ste
 
 ## Enable the Media Gallery
 
-Go to the **Spaces** section from the FluentCommunity navbar. Open the Space where you want the gallery, click the **three-dot menu** in the top-right corner, and select [**Space Settings**](/space-settings-&-privacy). Scroll down to the **Permissions** section.
+Go to the **Spaces** section from the FluentCommunity navbar. Open the Space where you want the gallery, click the **three-dot menu** in the top-right corner, and select [**Space Settings**](/space-settings-&-privacy). On the **General** tab, scroll down to the **Features Customizations** section.
 
-**Enable Media Gallery:** Find the **Enable Media Gallery for this space** option — marked with a **(Pro Feature)** badge — and check the box to turn the gallery on.
+**Enable Media Gallery:** Find the **Enable Media Gallery for this space** option and check the box to turn the gallery on. Without Pro, this option is disabled and shows a **(Pro Feature)** label.
 
 The Media Gallery is **off by default**. You turn it on per Space, exactly like [the File & Document Library](/the-file-&-document-library-(pro)).
 
@@ -31,7 +31,7 @@ The Media Gallery is **off by default**. You turn it on per Space, exactly like 
 * **Any Logged in users** — any logged-in user of your site can view it.
 * **Public** — anyone can view it, even without logging in.
 
-After configuring, scroll down and click the **Update Info** button to save your changes.
+After configuring, click the **Save Changes** button at the top of the Space Settings to save your changes.
 
 ::: info Privacy note
 Private and secret Spaces always keep their gallery restricted to members, regardless of the access option you pick — the gallery never exposes media from a hidden Space.
@@ -41,10 +41,13 @@ Private and secret Spaces always keep their gallery restricted to members, regar
 
 ## Viewing the Media Gallery
 
-Once enabled, open the Space and go to the **Media Gallery** page. At the top you'll find two tabs:
+Once enabled, open the Space and click **Media** in the Space menu. The **Media Gallery** page opens. At the top you'll find these tabs:
 
 * **Photos** — every image shared in the Space, shown as a responsive thumbnail grid.
 * **Videos** — every video shared in the Space, each shown with a preview thumbnail and a **play badge** so videos are easy to spot.
+* **Audios** — every audio file shared in the Space. This tab appears only when the Space has audio.
+
+Hover over an item and click the **Open post** button to go to the post it was shared in.
 
 ![The Media Gallery page showing the Photos and Videos tabs](/images/files-media-storage/space-media-gallery/photos-and-videos-tabs.webp)
 

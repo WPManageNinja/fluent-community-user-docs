@@ -14,11 +14,11 @@ This guide covers two ways to configure BunnyCDN with FluentCommunity: through t
 
 ## Bunny Settings in FluentCommunity
 
-Navigate to FluentCommunity **Settings**, then click on **Features and Addons** from the left sidebar. Find the [**Media Module**](/the-media-module) and click the **Configure** button next to it.
+Navigate to FluentCommunity **Settings**, then click on **Features & Addons** from the left sidebar. Find the [**Media Module**](/the-media-module) and click the **Configure** button next to it.
 
 ![The Media Module under Features and Addons](/images/files-media-storage/cdn-image-proxy-setup/Features-and-Addon-1-scaled.webp)
 
-A pop-up will appear, showing that you need **API credentials** to connect **FluentCommunity** with **BunnyCDN**. You can find these credentials in your **BunnyCDN account**.
+A pop-up will appear. Under **Storage Location**, select **BunnyCDN**. You'll see that you need **API credentials** to connect **FluentCommunity** with **BunnyCDN**. You can find these credentials in your **BunnyCDN account**.
 
 ![The BunnyCDN configuration pop-up requesting API credentials](/images/files-media-storage/cdn-image-proxy-setup/BunnyCDN-Configure-2-scaled.webp)
 
@@ -123,7 +123,7 @@ Please use the value for `FLUENT_COMMUNITY_CLOUD_STORAGE_S3_REGION` based on the
 
 #### Notes
 
-- If you use both methods, the wp-config.php settings will take precedence over the UI settings.
+- If you use both methods, the wp-config.php settings take precedence. The **Configure Media Storage** window then shows a notice that the settings are defined in wp-config.php and cannot be edited there.
 
 - The UI method is more user-friendly and doesn't require direct file access to your WordPress installation.
 
