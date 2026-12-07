@@ -21,7 +21,7 @@ You only need to set it up here in your FluentCommunity settings, and all the e-
 
 The process involves three main stages:
 
-1. **Set your content to private** — this tells FluentCommunity the content is not public.
+1. **Set your content to private** — this tells FluentCommunity the content is not public and gives you the lock screen options.
 2. **Link a product** — this is the product your customers will buy.
 3. **Configure the lock screen** — this is the sales page your customers will see.
 
@@ -34,12 +34,12 @@ You can only charge for content that isn't public. This first step is the key th
 1. Navigate to the Course or Space you want to sell.
    - For a **Course**, navigate to it and click the **Edit info** link.
    - For a **Space**, go to the Space, click the **⋮** (three-dot) menu, then select **Settings**.
-2. In the **General Settings** tab, scroll down to the **Access Control** section.
-3. Click the [Privacy](/space-settings-&-privacy) dropdown and select **Private** or **Secret**.
+2. In the **General** tab (**General Settings** for a Course), scroll down to the **Access Control** section.
+3. Click the [Privacy](/space-settings-&-privacy) dropdown and select **Private**. The **Lock Screen Type** options used in Step 3 appear only for **Private** content.
 
 ![Setting the content privacy in Access Control](/images/integrations/connecting-with-fluentcart/paywall-3-scaled.webp)
 
-Once you set the privacy, new tabs appear at the top of the settings window, including **Paywalls** and **Lock Screen**. For a deeper look at the privacy options for courses, see [Course Privacy](/course-privacy).
+The **Paywalls** tab is always at the top of the settings window. The **Lock Screen** tab appears once the content is **Private** and its **Lock Screen Type** is set to **Custom** (see Step 3). For a deeper look at the privacy options for courses, see [Course Privacy](/course-privacy).
 
 ![New Paywalls and Lock Screen tabs appear after setting privacy](/images/integrations/connecting-with-fluentcart/paywall-4-scaled.webp)
 
@@ -70,29 +70,31 @@ You can create a new product without ever leaving this screen.
 
 This will *automatically* create a new, simple product in FluentCart for you and link it. After adding your product, it will be listed on the Paywalls page. You have now successfully linked a purchasable product.
 
+From the **⋮** menu next to a paywall you can **View Product**, **Edit Product**, or **Delete Paywall**, and you can copy a variation's **Checkout URL**. When you delete a paywall, you can also choose to remove this Space or Course from the product's integration, so future buyers no longer get access.
+
 ## Step 3: Configure Your Lock Screen
 
 The Lock Screen is your sales page. It's what non-members or logged-out users will see when they try to access your private content. You have two methods to set this up.
 
-To choose your method, go back to the **General Settings** tab.
+To choose your method, go back to the **General** tab (**General Settings** for a Course).
 
 ### Method 1: The Easy Way (Default Lock Screen)
 
 This is the quickest way to get your paywall live. It automatically adds a "Buy Now" section to the standard "This content is private" page.
 
-1. In the **General Settings** tab, find the **Access Control** section.
-2. Set the **Lock Screen Type** to **Default**.
-3. A new checkbox will appear. Check this box: **Show Paywalls in the default lock screen**.
+1. In the **General** tab, find the **Access Control** section.
+2. Set the **Lock Screen Type** to **Default** (**Default Lock Screen** for a Space).
+3. A new checkbox will appear. Check this box: **Show Paywalls in the default lock screen** (**Show Paywalls in Default Lock Screen** for a Space).
 
 ![Enabling paywalls on the default lock screen](/images/integrations/connecting-with-fluentcart/paywall-2-scaled.webp)
 
-That's it. Click **Save Changes & Close**. Your paywall is now active.
+That's it. Click **Save Changes**. Your paywall is now active.
 
-### Method 2: The Custom Builder (Full Visual Control)
+### Method 2: The Custom Builder (Full Visual Control) (Pro)
 
-This method lets you build a custom sales page using a drag-and-drop builder, all without leaving this screen.
+This method lets you build a custom sales page using a drag-and-drop builder, all without leaving this screen. Saving a custom lock screen requires [FluentCommunity Pro](/installation-&-activation).
 
-1. In the **General Settings** tab, set the **Lock Screen Type** to **Custom**.
+1. In the **General** tab, set the **Lock Screen Type** to **Custom** (**Custom Lock Screen** for a Space), then save.
 2. Go to the main **Lock Screen** tab at the top of the settings window.
 3. This opens a visual page builder. On the left side, under **Page Blocks**, you will see a block named **Paywalls**.
 4. Click the **Eye** icon on the Paywalls block from the left sidebar to make it appear.
@@ -100,12 +102,13 @@ This method lets you build a custom sales page using a drag-and-drop builder, al
 ![Adding the Paywalls block in the custom lock screen builder](/images/integrations/connecting-with-fluentcart/paywall-8-scaled.webp)
 
 5. **Customize your paywall:** Click the **Pencil** icon on the Paywall block to edit its content and design.
-   - **Content tab:** Add or edit the description that appears with your product.
-   - **Design tab:** Change the **Button Label** (e.g., from "Buy Now" to "Join" or "Enroll Today"), choose to show or hide the paywall description, and change the colors for the block's **Background Color**, **Text Color**, **Button Label** color, and **Button Background**.
+   - **Paywalls tab:** Choose which of your paywalls (products) the block shows.
+   - **Content tab:** Change the **Button Label** (e.g., from the default "Join" to "Enroll Today") and turn **Show Paywall Description** on or off.
+   - **Design tab:** Change the colors for the block's **Background Color**, **Text Color**, **Button Label** color, and **Button Background**.
 
 ![Editing the paywall block content and design](/images/integrations/connecting-with-fluentcart/paywall-9-scaled.webp)
 
-When you are finished designing your sales page, click **Save Changes & Close**.
+When you are finished designing your sales page, click **Save Changes**.
 
 ## Advanced Customization in FluentCart
 
@@ -126,9 +129,10 @@ Your setup is complete. However, if you are a power user, you can access even mo
 
 From here, you can add advanced rules, such as:
 
-- **Add to Spaces/Courses:** Automatically add the buyer to other Spaces or Courses when they buy this one.
-- **Remove from Spaces/Courses:** Automatically remove the user from the content if they get a refund or their subscription expires.
+- **Add to Spaces / Add to Courses:** Automatically add the buyer to other Spaces or Courses when they buy this one.
+- **Remove From Spaces / Remove From Courses:** Remove the buyer from other Spaces or Courses when the feed runs, for example to move them off a lower tier.
 - **Mark the community profile as verified:** Give your paying customers a "Verified" checkmark on their profile.
-- **Event Trigger:** Change the event that grants access (e.g., from "Order Paid" to "Order Completed").
+- **Remove from selected Courses/Spaces on Refund or Subscription Access Expiration:** Take access away again if the order is refunded or the subscription's access period ends. It is on for the feed that FluentCommunity creates.
+- **Event Trigger:** Change the event that grants access. The default is **Order Paid (Payment / Subscription)**; you can choose others such as **Subscription Activated** or **Subscription Renewed**.
 
 This advanced panel gives you full, granular control over the e-commerce automation, but for most users, the automatic setup is all you will ever need.

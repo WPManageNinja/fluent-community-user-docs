@@ -30,11 +30,13 @@ Once you're there, you'll be ready to create and manage your webhooks.
 To create a new webhook, click the **Add New Webhook** button. A pop-up will appear where you need to enter the details.
 
 - **Title:** Give your webhook a unique title.
-- **Add to Space:** Choose one or multiple [Spaces](/creating-a-new-space) from the dropdown menu to which new users will be added.
-- **Remove from Space:** Select the Spaces you want to remove the user from when the webhook is received.
+- **Add to Spaces:** Choose one or multiple [Spaces](/creating-a-new-space) from the dropdown menu that the user will be added to.
+- **Remove from Spaces:** Select the Spaces you want to remove the user from when the webhook is received.
 - **Add to Courses:** Select [Courses](/course-layouts-&-enrollment) that will be added to the user's list upon receiving the webhook.
 - **Remove from Courses:** From the dropdown menu, select the Courses you want to remove from the user's list when the webhook is received.
-- **Send default WordPress welcome email for new users:** Check this box to send the default WordPress welcome email to newly created users.
+
+  The two Course fields appear only when the Course module is turned on.
+- **Send default WordPress welcome email for new users:** Check this box to send the default WordPress welcome email to newly created users. It is checked by default.
 
 Once you have added the essential details, click the **Add Webhook** button to activate it.
 
@@ -42,13 +44,19 @@ Once you have added the essential details, click the **Add Webhook** button to a
 
 ## Using the Webhook URL
 
-Once your webhook is created, a **Webhook URL** will be generated. Use this URL to send payload data from external applications to your FluentCommunity system.
+Once your webhook is created, a **Webhook URL** will be generated. Your external application sends a **POST** request with form data to this URL whenever it needs to act, for example when a customer buys on another platform or signs up in another tool.
 
-This allows seamless data transfer when:
+The request can include these keys:
 
-- A new user signs up
-- An existing user logs in
-- Any automated action is triggered
+| Key | Required | Used for |
+|---|---|---|
+| `email` | Yes | Finds the user. If no WordPress user has this email, a new user is created. |
+| `first_name` | No | First name of a new user. |
+| `last_name` | No | Last name of a new user. |
+| `user_login` | No | Username of a new user. If it's taken or empty, one is generated. |
+| `user_password` | No | Password of a new user. If empty, a random password is generated. |
+
+New users get your site's default WordPress role. Each call then adds and removes the user from the Spaces and Courses set in the webhook. Incoming webhooks accept up to 20 requests from the same IP address every 5 minutes, counted across all your webhooks.
 
 ![The generated Webhook URL](/images/integrations/incoming-webhook/URL-03-scaled.webp)
 

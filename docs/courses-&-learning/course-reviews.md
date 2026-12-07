@@ -16,7 +16,7 @@ The average rating appears on your course cards and course pages, so visitors ca
 
 Reviews are off on every course until you turn them on.
 
-1. Open the course, click edit course, then go to its settings.
+1. Open the course in **Manage Courses** and click **Edit Info** next to the course title.
 2. In the **General Settings** tab, scroll down to the **Course Reviews** section.
 3. Tick **Enable reviews for this course**.
 4. Under **Who can write a review?**, choose who is allowed to review.
@@ -69,7 +69,7 @@ You can use Markdown in your review, for example to make a word bold.
 
 Each student gets one review per course. You can edit or delete your own review at any time. If you leave the course, you can still delete your review but not change it.
 
-The **Reviews** tab shows the average rating and the number of reviews. Students can sort reviews by newest, highest, or lowest rating.
+The **Reviews** tab shows the average rating and the number of reviews. Students can sort reviews by **Latest**, **Highest rated**, or **Lowest rated**.
 
 ### The Rating Prompt
 
@@ -83,7 +83,7 @@ FluentCommunity also asks students at a good moment. When a student reaches the 
 
 ## Reply to a Student Review
 
-As the course instructor, you can answer a review with one reply.
+As the course instructor (or another course admin), you can answer a published review with one reply.
 
 1. Find the review in the course's **Reviews** tab.
 2. Click **Reply** below it.

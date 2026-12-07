@@ -36,7 +36,7 @@ Go to the **Spaces** section from the FluentCommunity navbar. Open the desired S
 
 **Enable Document Library:** Scroll down to the **Enable File/Document Library for this Space** option. Check the box to activate the feature.
 
-**Document Library Access:** Under **Document Library Access**, you can [choose who can view and download the uploaded documents](/space-settings-&-privacy):
+**Document Library Access:** Under **Document Library Access (View & Download)**, you can [choose who can view and download the uploaded documents](/space-settings-&-privacy):
 
 - Members of this Space: Only members of the Space can access the documents.
 
@@ -44,23 +44,25 @@ Go to the **Spaces** section from the FluentCommunity navbar. Open the desired S
 
 - Public: Anyone can access the documents, even without logging in.
 
-**Who can upload Documents:** Under **Who can upload Documents**, you can choose who can upload documents.
+**Who can upload Documents:** Under **Who can upload the documents?**, you can choose who can upload documents.
 
 - Any Members: All members of the Space can upload documents.
 
 - Admin/Moderators Only: Only Admins and Moderators can upload documents.
 
-After configuring the settings, scroll down and click the **Update Info** button to save your changes.
+By default, only members of the Space can view documents, and only Admins and Moderators can upload them.
+
+After configuring the settings, click the **Save Changes** button at the top of the Space Settings to save your changes.
 
 ![The Document Library settings with access and upload permissions](/images/files-media-storage/the-file-document-library/space-02-settings.webp)
 
 ### Upload a New Document
 
-Once the document feature is enabled, you will see the **Documents** option on the top-left corner of the **Space**. Click on **Documents**.
+Once the document feature is enabled, you will see the **Documents** option in the Space menu at the top right of the **Space**. Click on **Documents**.
 
 ![The Documents option in the Space navigation](/images/files-media-storage/the-file-document-library/space-03-documents-tab.webp)
 
-**Add a New Document:** Now click the **New Document** button.
+**Add a New Document:** Now click the **New Documents** button.
 
 A form will appear where you can enter the following details:
 
@@ -68,15 +70,15 @@ A form will appear where you can enter the following details:
 
 **Title**: Provide a title for the document (optional).
 
-**Description**: Add a short description (optional).
+**Description**: Describe the files (required).
 
-**Upload the File:** Drag and drop the file or click the Upload button to select files from your device. Supported file types include images, PDFs, Excel, CSV, JSON, and other standard document formats.
+**Upload the File:** Drag and drop the file or click the Upload button to select files from your device. You can upload any file type your WordPress site allows, such as images, PDFs, spreadsheets, and CSV files.
 
 **Publishing Options:** By default, the document is published as a post in Space. If you do not want to publish it as a post, uncheck the **Publish as a Post** option. If you don't share the document as a post, it will be stored in the **Document** section, where you can access it anytime.
 
 **Search Documents:** If you have many files in the document library, use the **Search Bar** to quickly find specific documents.
 
-Click the **Update Files** button to upload the document.
+Click the **Upload Files** button to upload the document.
 
 ![The document upload form with title, description, and publishing options](/images/files-media-storage/the-file-document-library/space-05-upload-form.webp)
 

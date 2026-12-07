@@ -1414,7 +1414,7 @@ All notable changes to **FluentCommunity** are documented here, newest first.
 
 :::
 
-## FluentCommunity v1.6.3
+## FluentCommunity v1.6.03
 
 *Released on May 13, 2025*
 
@@ -1619,7 +1619,7 @@ All notable changes to **FluentCommunity** are documented here, newest first.
 
 ## FluentCommunity v1.1.21
 
-*Released on Jan 21, 2024*
+*Released on Jan 21, 2025*
 
 ::: code-group
 
@@ -1631,7 +1631,7 @@ All notable changes to **FluentCommunity** are documented here, newest first.
 
 ## FluentCommunity v1.1.20
 
-*Released on Jan 21, 2024*
+*Released on Jan 21, 2025*
 
 ::: code-group
 
@@ -1769,18 +1769,6 @@ All notable changes to **FluentCommunity** are documented here, newest first.
 ```markdown [🐞 Bug fixes]
 • Post Slug issue fixed for non-latins characters
 • Fixed course URL issue when using custom slug
-```
-
-:::
-
-## FluentCommunity v1.1.10
-
-*Released on Nov 20, 2024*
-
-::: code-group
-
-```markdown [🐞 Bug fixes]
-• Fixed Login issue
 ```
 
 :::
@@ -1953,30 +1941,6 @@ All notable changes to **FluentCommunity** are documented here, newest first.
 ```markdown [🐞 Bug fixes]
 • Fixed Styling issues
 • Fixed FluentCRM Integration Issues
-```
-
-:::
-
-## FluentCommunity v1.0.90
-
-*Released on Nov 07, 2024*
-
-::: code-group
-
-```markdown [✨ Newly Added]
-• Init the all in one community plugin
-```
-
-:::
-
-## FluentCommunity v1.0.90
-
-*Released on Nov 07, 2024*
-
-::: code-group
-
-```markdown [✨ Newly Added]
-• Init the all in one community plugin
 ```
 
 :::

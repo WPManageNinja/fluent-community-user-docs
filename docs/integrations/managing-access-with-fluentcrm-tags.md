@@ -5,7 +5,7 @@ description: Gate access to FluentCommunity Spaces and Courses with FluentCRM ta
 
 # Managing Access with FluentCRM Tags
 
-FluentCommunity can automatically enroll members and students into your **Spaces** and **Courses** based on **FluentCRM tags**. Map a tag to a Space or Course, and anyone who receives that tag joins automatically — remove the tag, and they're removed too.
+FluentCommunity can automatically enroll members and students into your **Spaces** and **Courses** based on **FluentCRM tags**. Map a tag to a Space or Course, and anyone who receives that tag joins automatically — remove the tag, and they're removed too. It works the other way as well: when someone joins a mapped Space or Course, the tag is added to their FluentCRM contact.
 
 > **Use Case:** You sell a membership through FluentCRM and want buyers tagged "Premium" to instantly gain access to your private "Premium Members" Space, without you adding them by hand.
 
@@ -24,13 +24,14 @@ Check the **Enable Access Management with FluentCRM** box to turn on the feature
 
 ### Configure Tags with Spaces and Courses
 
-Once you enable **Access Management**, three more checkboxes appear:
+Once you enable **Access Management**, more checkboxes appear:
 
-* **Create Contact in FluentCRM:** Creates a new contact in FluentCRM when a member who isn't yet in your CRM contacts joins a configured Space or Course.
-* **Create User in WordPress:** Creates a new WordPress user when a configured tag is applied to a CRM contact to add them to a Space or Course.
-* **Send default welcome email:** Sends the default WordPress welcome and password-set email to users created through tagging.
+* **Create contact in FluentCRM (if not exist) when join in the configured spaces / courses:** Creates a new contact in FluentCRM when a member who isn't yet in your CRM contacts joins a configured Space or Course. If it's off, such members aren't tagged.
+* **Create User in WP when you apply a configured tag on a contact to add to the course / space:** Creates a new WordPress user when a configured tag is applied to a CRM contact who isn't a site user yet.
+* **Send default WP welcome email when creating the user by tagging:** Sends the default WordPress welcome and password-set email to users created through tagging. This option appears only when the user-creation option above is checked.
+* **Give mapped spaces and courses to tagged contacts when they register:** When a new WordPress user registers, they get the Spaces and Courses mapped to the tags their FluentCRM contact (same email) already has. Enable this only if your registration forms verify the email address.
 
-Next, map your **FluentCRM tags** to their corresponding **Spaces** or **Courses** by clicking the **Arrow Icon**. Don't forget to check the **Sync this tag with Space/Course access** box so CRM contacts are added to the Spaces or Courses based on the selected tags.
+Next, map your **FluentCRM tags** to their corresponding **Spaces** or **Courses**: each Space and Course is listed with a **Mapped FluentCRM Tag** dropdown. Pick a tag, then check the **Sync this tag with the Space access** (or **Course access**) box so CRM contacts are added to the Spaces or Courses based on the selected tags. Without this box, the mapping only works one way: members who join still get the tag, but applying or removing the tag doesn't change their access, and leaving doesn't remove the tag.
 
 > **✨ Note:**
 > For example, set "New" as the CRM tag for the "Announcement" Space. Now any CRM contact with the "New" tag automatically becomes a member of the Announcement Space.
@@ -41,7 +42,7 @@ When you're done, click the **Save Settings** button to save all your changes.
 
 ## Workaround for Existing Contacts
 
-Access Management only takes effect after a tag is set within it. If a contact already had the tag *before* you configured it in Access Management, they won't be added automatically — they'll only join the Space or Course once the tag is set through Access Management.
+Access Management only takes effect when a tag is applied after you map it. If a contact already had the tag *before* you configured it in Access Management, they won't be added automatically. Use FluentCRM's bulk actions, as shown below, to give them access.
 
 Here's how to add those existing contacts using the same tag. This workaround also lets you perform various other FluentCommunity actions.
 
@@ -59,20 +60,22 @@ Next, open the **Select Action** option, which provides bulk actions for your co
 
 ![The Select Action bulk-action dropdown for filtered contacts](/images/integrations/managing-access-with-fluentcrm-tags/Existing-Contact-Tag-2-scaled.webp)
 
-In the dropdown, you'll find several **FluentCommunity** actions, including:
+In the dropdown, you'll find several **FluentCommunity** actions, each starting with **[FluentCommunity]**:
 
 * Add to Space
-* Remove from Space
+* Remove from a Space
 * Add to Course
 * Remove from Course
 * Add Badge to Profile
 * Remove Badge from Profile
 
+The Course actions appear only when the Course module is on, and the Badge actions only when user badges are on. These actions apply only to contacts who are registered users on your site.
+
 Select the action you want to apply. In this example, we're choosing **Add to Course**. After selecting it, another dropdown appears where you can choose the specific course to add your contacts to.
 
 ![Choosing the Add to Course action and selecting a course](/images/integrations/managing-access-with-fluentcrm-tags/Existing-Contact-Tag-3-scaled.webp)
 
-Finally, click the **Add to Selected Course** button, and all selected contacts are added to the course you chose.
+Finally, click the **Add to selected Course** button, and all selected contacts are added to the course you chose.
 
 ![Confirming contacts added to the selected course](/images/integrations/managing-access-with-fluentcrm-tags/Existing-Contact-Tag-4-scaled.webp)
 

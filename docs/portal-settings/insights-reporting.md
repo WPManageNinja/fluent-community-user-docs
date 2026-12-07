@@ -7,27 +7,29 @@ description: Read every FluentCommunity Insights page — Overview, Engagement, 
 
 Most community owners can tell you how many members they have. Far fewer can tell you how many of them ever posted, which spaces are carrying the place, or who is waiting on a reply. **Insights** is the reporting section that answers those questions.
 
-Insights replaces the old Reports screen. It is organized into seven pages, **Overview**, **Engagement**, **Members**, **Spaces**, **Content**, **Courses**, and **Moderation**, and every page uses the same date range, comparison, and space filters.
+Insights replaces the old Reports screen. It is organized into seven pages, **Overview**, **Engagement**, **Members**, **Spaces**, **Content**, **Courses**, and **Moderation**, and every page uses the same date range, comparison, and space filters. The **Courses** page appears only when the Course module is on, and the **Moderation** page only when Content Moderation is on.
 
 > **Use Case:** You ran a welcome campaign last month and want to know if it worked. Set the range to **Last 30 Days**, check **New Members** and **Active Members** on the Overview page, then open **Engagement** to see whether newcomers moved from reading to posting.
 
 ## How to Open Insights
 
 1. Open your community portal and click **Settings** at the bottom of the left sidebar.
-2. In **Portal Settings**, scroll down to the **Reports** section.
+2. In the **Portal Settings** sidebar, find the **Analytics** section.
 3. Click **Insights**.
+
+You can also open it from your WordPress admin: **FluentCommunity → Insights**.
 
 The page opens on the **Overview** tab. The tabs along the top switch between pages.
 
 
 > [!Note]
-> **Overview** and **Courses** are available in the free plugin. **Engagement**, **Members**, **Spaces**, **Content**, and **Moderation** need FluentCommunity Pro. Without Pro, those pages still appear and show what each card would tell you, so you can see what you are missing before you upgrade.
+> **Overview** and **Courses** are available in the free plugin, except a few cards on them: **Top Contributors** and **Top Posts** on Overview, and **Lesson Funnel** and **Students** on Courses, need Pro. **Engagement**, **Members**, **Spaces**, **Content**, and **Moderation** need FluentCommunity Pro. Without Pro, those pages still appear and show what each card would tell you, so you can see what you are missing before you upgrade.
 
 ![Insights Overview page with the Overview tab and the Needs Attention card underlined](/images/portal-settings/insights-reporting/insights-reporting-15.webp)
 
 ## How Each Page Is Laid Out
 
-Each page opens with one sentence that tells you what changed. Below it are the filters, then a summary card with a few headline numbers. Click a number to see its chart. Plain cards with more detail follow.
+Each page opens with one sentence that tells you what changed. Below it are the filters, then a summary card with a few headline numbers shown as tiles. Each tile has a short line of help text that explains what it counts. Click a tile to see its chart. Plain cards with more detail follow.
 
 ## Filters That Work on Every Page
 
@@ -46,7 +48,7 @@ Weeks follow your WordPress **Week Starts On** setting, so a week means what it 
 
 ### Exporting a Card
 
-Every card has a three-dot menu in its top-right corner. Use it to export the card's table as a **CSV** file.
+Every card has a three-dot menu in its top-right corner. Use **Export CSV** to download the card's table as a CSV file. The same menu can **Refresh** the card, switch between **View as Chart** and **View as Table** where a card has both, and shows when the card was last updated.
 
 > [!Note]
 > Past posts, comments, and reactions are backfilled when Insights is installed. Member visits were never stored before, so visit-based numbers start from the day tracking began and become more useful the longer Insights runs.
@@ -61,7 +63,7 @@ The summary card shows four numbers for the selected period. Click one to see it
 
 | Number | What it counts |
 | :--- | :--- |
-| **Active Members** | Distinct members who were active. It reads **Contributing Members** when visit data isn't available, such as when you filter by one space. |
+| **Active Members** | Distinct members who were active. It reads **Contributing Members** when visit data isn't available, such as when you filter by one space or for dates before visit tracking started. |
 | **New Members** | Members who joined during the period. |
 | **Posts and Comments** | Posts and comments written during the period. |
 | **Posts Answered** | The share of posts that received a reply from someone other than the author. |
@@ -76,9 +78,8 @@ The summary card shows four numbers for the selected period. Click one to see it
 | :--- | :--- |
 | **Unanswered Posts** | Posts from the last 30 days that still have no reply after 24 hours. |
 | **Posts and Comments Waiting for Review** | Content held for approval. |
-| **Open moderation reports** | Reports that are flagged or pending. |
-| **Join Requests Waiting for Approval** | Pending requests to join. |
-| **Members Waiting for Approval** | Pending member profiles. |
+| **Open moderation reports** (Pro) | Reports that are flagged or pending. |
+| **Members Waiting for Approval** | Pending member profiles. When you filter by one space, this row becomes **Join Requests Waiting for Approval** for that space. |
 
 Click a row to jump to the items that need action.
 
@@ -91,8 +92,8 @@ This card follows the members who joined during the range.
 | Number | What it counts |
 | :--- | :--- |
 | **Joined** | New members in the range. |
-| **Came Back** | Those who were active again on a later day. |
-| **Activated Within 7 Days** | Those who posted, commented, or reacted within 7 days of joining. |
+| **Came Back** | Those who were active again on a later day: a visit, post, comment, reaction, lesson, or message. |
+| **Activated Within 7 Days** | Those who posted, commented, reacted, completed a lesson, or sent a message within 7 days of joining. |
 | **Still Active** | Members who joined in the period before and were active in this one. |
 
 ![New Member Journey card](/images/portal-settings/insights-reporting/insights-reporting-13.webp)
@@ -102,6 +103,12 @@ This card follows the members who joined during the range.
 **Top spaces.** The five spaces with the most posts in the range, with the number of members who took part in each. **Contributors** counts members who posted, commented, or reacted.
 
 > **Tip:** A space with many posts but only one or two contributors depends on a single person. Encourage others to join in, or ask that person to invite more members.
+
+### Top Contributors and Top Posts (Pro)
+
+**Top Contributors.** The five members with the highest score in the range. The score is 3 for each post, 2 for each comment, and 1 for each reaction they gave.
+
+**Top Posts.** The five posts created in the range that got the most comments and reactions in the range.
 
 ![Active members, New members and Top spaces](/images/portal-settings/insights-reporting/new-member-3.webp)
 
@@ -124,20 +131,15 @@ The **Replies** card shows how quickly members get answers.
 
 ![Engagement page](/images/portal-settings/insights-reporting/engagment-4.webp)
 
-### Time to First Reply and Who Takes Part
+### Time to First Reply and When Members Are Active
 
 **Time to first reply.** Splits posts by how long they waited for a reply from someone else: **Under 1 hour**, **1 to 4 hours**, **4 to 24 hours**, **1 to 3 days**, **Over 3 days**, and **No reply yet**. Each row shows the number of posts and the share of all posts.
-
-**Who Takes Part.** Groups members by how many posts and comments they wrote in the period: **No posts or comments**, **1 to 2**, **3 to 10**, **11 to 50**, and **More than 50**.
-
-> [!Note]
-> Most communities follow a 90-9-1 shape, where most members read without posting. A large **No posts or comments** tier is normal. Watch whether the tiers above it grow over time.
 
 **When members are active.** A heatmap of posts, comments, reactions, and chat messages by weekday and hour, in your site's timezone. Darker cells mean more activity, and the scale below the grid shows the range. Sign-ups and space creation are not counted.
 
 > **Tip:** Schedule announcements and live events for the darkest cells. That is when the most members are online.
 
-![Reply time, participation and activity heatmap](/images/portal-settings/insights-reporting/participation-5.webp)
+![Time to first reply, the When Members Are Active heatmap and the Replies card on the Engagement tab](/images/portal-settings/insights-reporting/participation-5.webp)
 
 ## Members (Pro)
 
@@ -149,10 +151,17 @@ The Members page is about how new people settle in and who keeps the community g
 | :--- | :--- |
 | **New Members** | Members who joined in the range. |
 | **Total Members** | The member count at the end of the range. |
-| **Activated Within 7 Days** | The share of new members who posted, commented, or reacted within 7 days of joining. Members younger than 7 days are not judged yet. |
+| **Activated Within 7 Days** | The share of new members who posted, commented, reacted, completed a lesson, or sent a message within 7 days of joining. Members younger than 7 days are not judged yet. |
 | **Time to First Post** | The median time from joining to a first post. |
 
 ![Members page](/images/portal-settings/insights-reporting/member-6.webp)
+
+### Who Takes Part
+
+**Who Takes Part.** Groups members by how many posts and comments they wrote in the period: **No posts or comments**, **1 to 2**, **3 to 10**, **11 to 50**, and **More than 50**.
+
+> [!Note]
+> Most communities follow a 90-9-1 shape, where most members read without posting. A large **No posts or comments** tier is normal. Watch whether the tiers above it grow over time.
 
 ### Retention by Join Month
 
@@ -215,13 +224,13 @@ The Content page shows what your members write about and respond to.
 
 The Courses page is free and appears when the Courses module is enabled. Use the **All courses** dropdown to focus on one course.
 
-**Courses.** A table with one row per course and these columns: **Students**, **Enrollments**, **Completions**, **Completion rate**, and **Average progress**.
+**Course Summary.** Four tiles: **Students** (now), **New Enrollments**, **Completions**, and **Average Progress**, compared with the previous period. Click a tile to see its chart.
 
-**Enrollments.** A bar chart of how many students enrolled in each period, compared with the previous period.
+**Courses.** A table with one row per course and these columns: **Students**, **Enrollments**, **Completions**, **Completion Rate**, and **Average Progress**. Completion Rate counts students who have been enrolled for 30 days or more.
 
-**Lesson funnel.** For the selected course, the share of active students who completed each published lesson, in curriculum order and grouped by section. A bar that drops sharply from one lesson to the next shows where students get stuck.
+**Lesson funnel (Pro).** For the selected course (or the one with the most students), the share of active students who completed each published lesson, in curriculum order and grouped by section. A bar that drops sharply from one lesson to the next shows where students get stuck.
 
-**Students.** The 100 most recent enrollments for the selected course, with each student's **Progress**, **Enrolled** date, and **Completed** date.
+**Students (Pro).** The 100 most recent enrollments for the selected course, with each student's **Progress**, **Enrolled** date, and **Completed** date.
 
 > **Tip:** If one lesson loses most of your students, look at its length, video quality, or difficulty. See [Structuring Lessons & Modules](/structuring-lessons-&-modules) for ways to split it up.
 
@@ -229,16 +238,16 @@ The Courses page is free and appears when the Courses module is enabled. Use the
 
 ## Moderation (Pro)
 
-The Moderation page tells you whether reported content is being handled quickly.
+The Moderation page tells you whether reported content is being handled quickly. It appears only when Content Moderation is turned on.
 
 ### Is Moderation Keeping Up?
 
 | Card | What it shows |
 | :--- | :--- |
 | **Reports Received** | Reports made in the range. |
-| **Open reports** | Reports still open right now. |
-| **Time to resolve** | The median time to the last action on reports made in the range. |
-| **Removed after review** | The share of reports that led to a removal. |
+| **Open Reports** | Reports still open right now. |
+| **Time to Resolve** | The median time to the last action on reports made in the range. |
+| **Removed After Review** | The share of reports that led to a removal. |
 
 ![Moderation page](/images/portal-settings/insights-reporting/moderation-11.webp)
 

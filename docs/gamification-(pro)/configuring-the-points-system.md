@@ -23,13 +23,13 @@ Total points = reactions on their published posts
              + reactions on their published comments
 ```
 
-Every reaction is worth **1 point**.
+Every like is worth **1 point** (1 like = 1 point). Bookmarks don't count.
 
 * **Writing a post earns 0 points** on its own. It earns points once other members react to it.
 * **Leaving a comment earns 0 points** on its own. It earns points once other members react to that comment.
-* **Giving a reaction earns the giver nothing.** The point always goes to the author of the reacted content.
+* **Giving a reaction earns the giver nothing.** The point always goes to the author of the reacted content, so a member who likes their own post or comment gets that point.
 * **Removing a reaction removes the point.** Totals follow the current reaction count.
-* **Deleted or unpublished posts and comments stop counting.**
+* **Deleted posts and comments stop counting.** The leaderboard rankings count only published posts and comments.
 
 > [!Note]
 > Point totals do not update instantly. The system recalculates scores about once per hour when a member loads the portal, alongside a daily background refresh. A short delay between a reaction and an updated score is normal.
@@ -40,9 +40,9 @@ To build your gamification ladder:
 
 1. Navigate to **Portal Settings** and open **Features & Addons**.
 2. Find the **Leaderboards Module** and click **Settings**.
-3. Inside the expanded drawer, define your **Leaderboard Levels** across nine rank tiers.
-4. For each tier row, enter a public **Title & Description** (e.g., Space Initiate).
-5. Set the **Minimum Points** required to unlock that specific rank.
+3. In the **Leaderboard / Gamification Settings** drawer, make sure **Enable Leaderboards Module** is checked, then define your **Leaderboard Levels** across nine rank tiers.
+4. For each tier row, enter a public title and tagline under **Title & Description** (e.g., Space Initiate).
+5. Set the **Minimum Points** required to unlock that specific rank. Level 1 is fixed at `0` and can't be changed.
 6. Click **Save Settings** to apply your changes. For the step-by-step walkthrough, see [Setting Up Leaderboards](./setting-up-leaderboards.md).
 
 ![Leaderboard settings drawer showing the nine Leaderboard Levels with their titles, descriptions, and minimum points](/images/gamification/configure-the-point/leaderboard-setting-1.webp)
@@ -67,7 +67,7 @@ Here are the system defaults:
 | 9 | Space Legend | 25,000 |
 
 > [!Tip]
-> One point equals one reaction, so 25,000 points means 25,000 reactions. That is out of reach for a small or new community. If members feel stuck at Level 1 or 2, lower the thresholds. Keep Level 1 at `0` so every new member starts on the ladder.
+> One point equals one reaction, so 25,000 points means 25,000 reactions. That is out of reach for a small or new community. If members feel stuck at Level 1 or 2, lower the thresholds. Level 1 is always `0`, so every new member starts on the ladder.
 
 > **Use Case:** A community of 200 members where good posts collect 5–10 reactions could set the ladder to 0 / 5 / 15 / 40 / 100 / 250 / 600 / 1,500 / 4,000, so an engaged member can realistically reach the top tiers within a year.
 

@@ -25,6 +25,12 @@ Previews are set on a per-lesson basis, from the lesson's own settings.
 
 Once enabled, public users can view that lesson without enrolling in the course. Every other lesson stays restricted to enrolled students.
 
+::: info
+- In a **Secret** course, only invited members can open lessons, including free preview lessons.
+- In a course with a release schedule, a free preview lesson is always open. See [Lesson Drip & Unlock Emails](/lesson-drip-and-unlock-emails).
+- To open **every** lesson to the public instead, use the course setting **Public users can view the lessons without enrolling in the course**. It is available for **Public**, **Self Paced** courses, under **Features Customizations** in the course's **General Settings**.
+:::
+
 ::: tip
 Choose preview lessons that are engaging and clearly demonstrate the value of your course. An introduction, a high-value concept, or a particularly well-produced video all make strong candidates.
 :::

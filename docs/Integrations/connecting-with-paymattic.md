@@ -19,7 +19,7 @@ First, go to the **Settings** of FluentCommunity from the bottom-left corner.
 
 Open the **Features & Addons** tab from the left sidebar and scroll down to the **Recommended Plugins and Addons** section.
 
-Click the **Activate Paymattic** button to automatically set up the **Paymattic (free version)** plugin with your FluentCommunity.
+Click the **Install Paymattic** button to automatically set up the **Paymattic (free version)** plugin with your FluentCommunity. If the plugin is already uploaded but inactive, the button reads **Active Paymattic** and activates it instead. Paymattic is listed here only when FluentCommunity Pro is active.
 
 ::: tip
 To perform all tasks (e.g., using conditional logic, adding the user dashboard, etc.) with FluentCommunity, you need to install and activate the **Paymattic Pro** plugin.
@@ -27,7 +27,7 @@ To perform all tasks (e.g., using conditional logic, adding the user dashboard, 
 
 ![Activate Paymattic from the Recommended Plugins and Addons section](/images/integrations/connecting-with-paymattic/1.-Activate-Paymattic-plugin-scaled.webp)
 
-Now, click the **View Settings** button and it redirects you to the **Paymattic Dashboard**.
+Now, click the **View Settings** button. It opens Paymattic's **Integrations** page with the FluentCommunity integration.
 
 ![The View Settings button](/images/integrations/connecting-with-paymattic/2.-View-Settings-button.webp)
 
@@ -51,7 +51,7 @@ For this example, we use an existing payment form to show the integration proces
 
 ![Opening the desired form in Paymattic](/images/integrations/connecting-with-paymattic/4.-open-desired-form-scaled.webp)
 
-Once you are on the **Editor** page of your desired form, go to the **Integrations** tab, open the **Add New Integration** dropdown list, and select the **FluentCommunity Integration** option.
+Once you are on the **Editor** page of your desired form, go to the **Integrations** tab, open the **Add New Integration** dropdown list, and select the **Fluent Community Integration** option.
 
 ![Adding the FluentCommunity Integration feed](/images/integrations/connecting-with-paymattic/5.-adding-Fluent-Community-Integration-feed-scaled.webp)
 
@@ -60,14 +60,14 @@ A pop-up page will appear with various settings for configuring FluentCommunity.
 - **A. Name:** Set a name of your preference for this feed.
 - **B. Select Spaces or Courses to Enroll:** Select your desired (or all) **Space(s)** and **Course(s)** to set where your users will be added as members/students immediately after form submission.
 - **C. Email Address:** Select the email address field.
-- **D. Full Name (only for new users):** Use the `{input.customer_name}` shortcode by clicking the ShortCode icon.
-- **E. Password (only for new users):** Set a fixed password for every new user, or keep it empty to automatically generate a new password for each user.
-- **F. Allow the user to log in automatically after form submission:** Enable this option and your user will be directly logged into your Paymattic User Dashboard after submitting the form.
-- **G. Send default WordPress welcome email to a user after registration:** Enable this option to send a welcome email notification to your users with login details, including a password reset option.
+- **D. Full Name (Only for new users):** Use the `{input.customer_name}` shortcode by clicking the ShortCode icon.
+- **E. Password (Only for new users):** Set a fixed password for every new user, or keep it empty to automatically generate a new password for each user.
+- **F. Allow the user login automatically after Form submission:** Enable this option to log new users in right after they submit the form.
+- **G. Send default WordPress welcome email to user after registration:** Enable this option to send a welcome email notification to your users with login details, including a password reset option.
 - **H. Join/Enroll space/course on payment success only:** Check this option if you want users to join/enroll in a Space/Course only when the payment is successful. If unchecked, users can access the space/course without a successful payment.
 - **I. Remove from space/course if payment refunded:** Check this option to automatically remove users from a space/course if the payment is refunded.
 - **J. Remove from space/course if subscription canceled:** Check this option to automatically remove users from a space/course if they cancel their subscription.
-- **K. Enable conditional logic:** Enable this toggle if you want to set conditions on the form submission. To learn how to use it, read the [Conditional Logic documentation](https://paymattic.com/docs/how-to-use-conditional-logic-in-form-fields-with-paymattic/). This feature requires the [Paymattic Pro](https://paymattic.com/docs/how-to-install-and-activate-paymattic-in-wordpress/) plugin.
+- **K. Conditional Logics:** Enable this toggle if you want to set conditions on the form submission. To learn how to use it, read the [Conditional Logic documentation](https://paymattic.com/docs/how-to-use-conditional-logic-in-form-fields-with-paymattic/). This feature requires the [Paymattic Pro](https://paymattic.com/docs/how-to-install-and-activate-paymattic-in-wordpress/) plugin.
 
 Once you set up the page, click the **Create FluentCommunity Feed** button and the feed will be added.
 
@@ -89,7 +89,7 @@ Then, paste the shortcode into the **Page/Post** where you want to display your 
 
 ![Pasting the shortcode into the default Paymattic Dashboard](/images/integrations/connecting-with-paymattic/9.-Paste-the-ShortCode-in-default-Paymattic-Dashboard-scaled.webp)
 
-Now, on your front end, you will see your FluentCommunity form like the screenshot below. Your user needs to fill in the form to log into the FluentCommunity Portal.
+Now, on your front end, you will see your FluentCommunity form like the screenshot below. When someone submits it, the feed finds the WordPress user with that email or creates a new one, so you don't need a separate user registration feed.
 
 The Paymattic form user will automatically be added to the **Members** list of the selected **Spaces** and **Courses** of FluentCommunity.
 

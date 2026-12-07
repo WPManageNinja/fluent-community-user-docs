@@ -5,9 +5,9 @@ description: Connect FluentSocket with FluentCommunity to power real-time chat, 
 
 # Connecting with FluentSocket
 
-**FluentSocket** is a high-performance socket server built specifically for the Fluent ecosystem. It's one of the real-time drivers that powers your community's [group chat](/using-group-chat-(pro)) — connecting it lets messages and notifications reach your members the exact moment they happen, with no page refresh required.
+**FluentSocket** is a hosted, high-performance socket service built specifically for the Fluent ecosystem. You can create free credentials at [fluentsocket.com](https://fluentsocket.com/). It's one of the real-time drivers that powers your community's [group chat](/using-group-chat-(pro)) — connecting it lets messages and notifications reach your members the exact moment they happen, with no page refresh required.
 
-> **Use Case:** Your members chat in real time across several Spaces, and you want a self-hosted socket server that keeps conversations instant and reliable without relying on a third-party cloud service.
+> **Use Case:** Your members chat in real time across several Spaces, and you want a socket service built for the Fluent ecosystem that keeps conversations instant and reliable.
 
 This guide walks you through creating a FluentSocket app and connecting it to your community.
 
@@ -49,11 +49,15 @@ Once your app is created, FluentSocket generates unique keys to secure the conne
 
 Now plug your credentials into your WordPress site.
 
+::: tip
+Real-time chat settings require [FluentCommunity Pro](/installation-&-activation) and the **FluentCommunity Chat** add-on.
+:::
+
 1.  Go to your WordPress dashboard and navigate to **FluentCommunity > Settings**.
-2.  Click **Features & Addons** in the left sidebar.
-3.  Find the [Group Chat module](/using-group-chat-(pro)) and click the **Messaging Settings** button.
-4.  Locate the **Enable Real-Time Messaging** toggle and turn it **On**.
-5.  Select **FluentSocket** as your real-time driver.
+2.  Click **Features & Addons** in the left sidebar and scroll to **Recommended Plugins and Addons**.
+3.  Find **FluentCommunity Chat** (see [Group Chat](/using-group-chat-(pro))) and click the **Messaging Settings** button.
+4.  Under **Real-time Chat**, check **Enable Real-time Chat**.
+5.  Under **Socket Provider**, select **Fluent Socket**.
 6.  Paste the **App ID**, **App Key**, and **App Secret** into their respective fields.
 7.  Click the **Save Settings** button.
 

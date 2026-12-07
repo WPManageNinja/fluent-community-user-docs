@@ -9,15 +9,10 @@ description: Connect FluentPlayer with FluentCommunity for branded video and aud
 
 > **Use Case:** You run a course-driven community and want a clean, distraction-free video player that carries your brand colors, remembers where each student left off, and lets only your team upload new videos.
 
-Members can upload videos in popular formats like MP4, M3U8, MPD, WebM, and MOV, and you can play embedded videos from platforms like YouTube, Vimeo, HLS, and DASH. If a format isn't supported, the native player takes over automatically so playback stays smooth.
+Members can upload MP4, WebM, and MOV video files (up to 300 MB each by default), and you can play embedded videos from YouTube, Vimeo, and HLS or DASH streams. If a format isn't supported, the native player takes over automatically so playback stays smooth.
 
-<<<<<<< Updated upstream
 > [!Note]
-> If you don't have FluentPlayer installed yet, install it directly from the community settings. Go to **FluentCommunity > Settings > Features & Addons**, find the **FluentPlayer** module under Recommended Plugins, and click **Install FluentPlayer**.
-=======
-> **✨ Note:**
-> If you don't have FluentPlayer installed yet, install it directly from the community settings. Go to **FluentCommunity > Settings > Features & Addons**, find the **FluentPlayer** module under Recommended Plugins, and click **Install FluentPlayer**. This one-click install needs FluentCommunity Pro; without it, install FluentPlayer from **Plugins → Add New**.
->>>>>>> Stashed changes
+> If you don't have FluentPlayer installed yet, install it directly from the community settings. Go to **FluentCommunity > Settings > Features & Addons**, find **FluentPlayer** under **Recommended Plugins and Addons**, and click **Install FluentPlayer**. This one-click install needs FluentCommunity Pro; without it, install FluentPlayer from **Plugins → Add New**.
 
 ![The FluentPlayer module in the FluentCommunity Features & Addons settings](/images/integrations/connecting-with-fluentplayer/fluent-player-integration-1-scaled.webp)
 
@@ -43,43 +38,44 @@ Once enabled, your community posts start using FluentPlayer, and you unlock the 
 
 Match your videos to your community's look and feel. A live preview at the top of the panel updates as you adjust these settings.
 
-* **Player Skin:** Choose from multiple layouts — **Modern**, **Classic**, **Simple**, **Floating**, or **Minimal**. Use **Modern** for a feature-rich look, or **Minimal** for a distraction-free learning environment.
+* **Skin:** Choose from multiple layouts — **Modern**, **Classic**, **Simple**, **Floating**, or **Minimal**. Use **Modern** for a feature-rich look, or **Minimal** for a distraction-free learning environment.
 * **Brand Color:** Define your community's primary hex color. It applies to key highlights like the progress bar and play button.
 * **Control Bar Color:** Customize the background color of the control bar independently of your brand color.
+* **Play Button Color** and **Play Button Background Color:** Style the large play button separately.
 
-#### Audio Appearance
+#### Audio
 
-With **FluentPlayer Audio** enabled, three extra options control how uploaded audio tracks look:
+Turn on **Enable FluentPlayer Audio** (near the top of the panel) to add an **Audio** tab to the post composer, so members can upload audio files (MP3, WAV, M4A, AAC, OGG, and FLAC) based on their upload permission. The audio player takes its colors from your community's color scheme, in both light and dark mode, so there are no separate audio color or logo settings.
 
-* **Audio Background Color:** The background color shown behind uploaded audio tracks.
-* **Audio Title Color:** The text color used for the audio track's title.
-* **Audio Logo:** Upload a custom logo to display on the audio player.
-
-![FluentPlayer appearance settings showing player skin, brand and control bar colors, and the audio background, title, and logo options](/images/integrations/connecting-with-fluentplayer/player-appearance-audio-settings.webp)
+![FluentPlayer Settings panel with Enable FluentPlayer Audio turned on, the live preview, and the Skin, Brand Color, Control Bar Color, and Play Button color settings](/images/integrations/connecting-with-fluentplayer/player-appearance-audio-settings.webp)
 
 ### Step 3: Configure the Player Controls
 
 This section gives you full control over how members interact with your videos. Toggle each setting on or off to suit your needs.
 
-#### **Player Controls**
+#### **Controls**
 
+* **Progress Bar**, **Forward**, **Backward**, **Current Time**, **Playback Speed**, and **Settings Menu:** Show or hide each of these parts of the control bar. Some controls aren't available on every skin.
 * **Play/Pause:** The standard button to start or stop the video.
 * **Volume:** Let members adjust or mute the sound.
 * **Fullscreen:** Let members expand the video to fill their screen for immersive viewing.
 * **Picture in Picture:** Let the video pop out into a small floating window so members can keep watching while browsing other areas of your community.
 * **Captions Toggle:** Let members turn subtitles on or off, if your video includes caption files.
 
-#### **Playback Behaviors**
+#### **Behaviors**
 
 * **Muted Autoplay:** Start the video automatically as soon as it loads, with the sound muted — great for social feed environments.
-* **Save Play Position:** Remember exactly where a member left off, so the video resumes from that spot when they return.
+* **Save Play Position:** Remember exactly where a member left off, so the video resumes from that spot when they return. This option requires **FluentPlayer Pro**.
 * **Hide Top Controls:** Remove the top bar of the player for a cleaner look.
 * **Hide Center Controls:** Hide the large play/pause buttons in the middle of the screen.
 * **Hide Bottom Controls:** Remove the timeline and bottom bar completely — useful for background videos or restrictive course environments.
+* **Load Strategy:** Choose when the player loads: **Visible** (when scrolled into view), **Play** (only on click), **Idle** (during browser idle time), or **Eager** (immediately on page load).
+
+With the **Minimal** skin, the **Controls** section, **Muted Autoplay**, and the three Hide options are not shown.
 
 #### **Sharing and Audio**
 
-These options are off until you turn them on.
+These switches sit near the top of the panel, below **Enable FluentPlayer Audio**. They are off until you turn them on.
 
 * **Share button:** Adds a share button to feed, upload and lesson players. It shares the link to the post or lesson.
 * **Audio mini-player:** Keeps audio playing in a small floating bar when the player scrolls out of view.
@@ -94,7 +90,7 @@ These options are off until you turn them on.
 
 The most powerful part of this integration is controlling how videos are added to your community.
 
-* **Enable Video Upload:** Turn this on to allow video files to be uploaded directly into community posts. Use the **Who Can Upload?** option to restrict uploads to **Admins only**, **Admins and Moderators**, or **Everyone**.
+* **Enable Video Upload:** Turn this on to allow video files to be uploaded directly into community posts. Use the **Who Can Upload Videos** option to restrict uploads to **Admins**, **Admins and Moderators**, or **Everyone**.
 
 > [!Note]
 > If you have a large community, we recommend restricting uploads to Admins or Moderators to save your server's storage space.

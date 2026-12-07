@@ -9,18 +9,22 @@ The Media Module controls where FluentCommunity stores the images, videos, and f
 
 ## Access Media Settings
 
-Go to the FluentCommunity **Settings** and select the **Features & Addons** section from the left sidebar. Find the **Media Module** option and click the **Configure** button to open its settings.
+Go to the FluentCommunity **Settings** and select the **Features & Addons** section from the left sidebar. Find the **Media Module** option and click the **Configure** button next to it. The button also shows the storage you use now, for example **Configure (local)**. The **Configure Media Storage** window opens.
 
 ![The Media Module option under Features & Addons](/images/files-media-storage/the-media-module/Media-Module-1-scaled.webp)
 
-Under **Community Media Storage**, you can choose from four storage options:
+Under **Storage Location**, you can choose from four storage options:
 
 1. Server Storage
-2. Cloudflare R2 Storage
-3. Amazon S3 Storage
+2. Cloudflare R2 (Recommended)
+3. Amazon S3
 4. BunnyCDN
 
-**Server Storage:** This option saves your content to the Fluent-Community folder located within the WordPress Uploads directory on your site.
+::: tip
+Changing the media storage requires the [FluentCommunity Pro version](/installation-&-activation). Without Pro, your files are stored on your server, and clicking **Configure** shows an upgrade prompt.
+:::
+
+**Server Storage:** This option saves your content to the `fluent-community` folder inside the WordPress uploads directory on your site.
 
 ![The Server Storage option in Community Media Storage](/images/files-media-storage/the-media-module/Media-Module-2.webp)
 

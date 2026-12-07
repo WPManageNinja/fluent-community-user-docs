@@ -95,23 +95,21 @@ Now access FluentCommunity and go to **Settings > Features & Addons**. Here you 
 
 ![The Media Module section under Features & Addons](/images/files-media-storage/connecting-cloudflare-r2/Media-Module-1-1-scaled.webp)
 
-Next, select **Cloudflare R2** and enter the credentials you collected from your Cloudflare account in the earlier steps of this guide.
-
-**Cloudflare Account ID:** Input your Cloudflare Account ID.
+Next, under **Storage Location**, select **Cloudflare R2 (Recommended)** and enter the credentials you collected from your Cloudflare account in the earlier steps of this guide.
 
 **Cloudflare Access Key:** Paste the Access Key you got earlier from your Cloudflare API token.
 
 **Cloudflare Secret Key:** Enter the Secret Key from your Cloudflare API token.
 
-**Cloudflare Bucket Name:** Enter the name of the R2 bucket you created.
-
 **Cloudflare Bucket Public URL:** Provide the Public R2.dev Bucket URL.
+
+**Cloudflare Endpoint URL:** Paste the S3 API URL you copied from your bucket's settings. It includes your Account ID and bucket name, for example `https://<account-id>.r2.cloudflarestorage.com/<bucket-name>`.
 
 **Bucket Sub-Folder (Optional):** If you'd like to organize files within a specific subfolder in your bucket, specify the subfolder name here.
 
 Once all fields are filled in correctly, click the **Save Settings** button to store your configuration.
 
-![The completed Cloudflare R2 configuration in FluentCommunity](/images/files-media-storage/connecting-cloudflare-r2/Media-Module-2-1-scaled.webp)
+![The Cloudflare R2 fields in the Configure Media Storage dialog](/images/files-media-storage/connecting-cloudflare-r2/Media-Module-2-1-scaled.webp)
 
 ### Additional Configuration (Optional)
 
@@ -136,7 +134,7 @@ define('FLUENT_COMMUNITY_CLOUD_STORAGE_SUB_FOLDER', 'your-subfolder-name'); // O
 ```
 
 ::: tip Note
-Defining these values in wp-config.php will override any settings configured in the FluentCommunity plugin's admin panel.
+Defining these values in wp-config.php will override any settings configured in the FluentCommunity plugin's admin panel. The **Configure Media Storage** window then shows a notice that the settings are defined in wp-config.php and cannot be edited there.
 :::
 
 #### Troubleshooting Common Issues

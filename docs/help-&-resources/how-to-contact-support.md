@@ -34,7 +34,7 @@ To ensure our support engineers can help you efficiently, please include the fol
 * **A Detailed Description:** Explain the issue you are facing, what you were trying to do, and what you expected to happen.
 * **Steps to Reproduce:** Provide a step-by-step list of the actions you took that led to the issue.
 * **Screenshots or Screencasts:** A picture is worth a thousand words. Please include screenshots of the problem area. A short screen recording is even better.
-* **Your Site's Status:** It's helpful to include your PHP version and WordPress version.
+* **Your Site's Status:** It's helpful to include your PHP version, WordPress version, and your FluentCommunity and FluentCommunity Pro versions (shown in **Plugins → Installed Plugins**).
 
 > **Note:**
 > Providing detailed information upfront will significantly speed up the support process and reduce the back-and-forth communication needed to diagnose the problem.
@@ -46,5 +46,5 @@ Before contacting support, make sure you've checked these resources:
 * **FAQ:** [Frequently Asked Questions](/frequently-asked-questions) - Common questions and answers
 * **Troubleshooting:** [Troubleshooting Common Issues](/troubleshooting-common-issues) - Solutions to frequent problems
 * **Documentation:** Browse our complete documentation for step-by-step guides
-* **Admin Dashboard:** [Admin Dashboard](/admin-dashboard) - Check your plugin status and version
+* **Admin Dashboard:** [Admin Dashboard](/admin-dashboard) - Check your portal and license status
 

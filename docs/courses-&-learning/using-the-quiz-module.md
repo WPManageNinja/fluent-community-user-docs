@@ -21,8 +21,8 @@ At the end of a module on "Social Media Marketing," add a short quiz with multip
 
 To use quizzes, you first need to create a new course or edit an existing one. If you're not sure how to make a course, see [Creating Your First Course](/creating-your-first-course).
 
-1. Open your course editor.
-2. Click the **Add New** button.
+1. Open your course's **Lessons** tab.
+2. Click the **Add New** button on the section where the quiz belongs.
 3. Select **Quiz** from the dropdown menu.
 
 ![Selecting Quiz from the Add New dropdown in the course editor](/images/course-and-learning/using-the-quiz-module/add-new-course-1-scaled.webp)
@@ -38,7 +38,8 @@ The right side of the quiz editor holds your settings panel. This is your contro
 
 * **Enable Video Embed:** Show a video at the top of your quiz page.
 * **Enable Comments:** Allow students to leave comments or ask questions below the quiz.
-* **Set a passing grade:** Turn this on to require a specific score to pass. Enter the required percentage (for example, type `80` for 80%).
+* **Set a passing grade:** Turn this on to require a specific score to pass. Enter the required percentage, from 10 to 100 (for example, type `80` for 80%).
+    * **Enforce pass to continue:** Appears once a passing grade is set. Students must reach the passing grade before they can move on to the next lesson.
 * **Limit attempts:** Turn this on to cap how many times a student can take the quiz. Enter the number of attempts, for example `3`. You can still give an individual student extra attempts.
 * **Set a time limit:** Turn this on to give students a fixed number of minutes, for example `20`. The timer runs on your server, so closing the browser tab doesn't give anyone extra time. When time runs out, whatever the student has answered is submitted.
 
@@ -48,8 +49,8 @@ The right side of the quiz editor holds your settings panel. This is your contro
 * **Quiz Layout:** A long quiz on a single page can feel like a wall of questions. Choose between **All at once**, the classic single page, and **One by one**, which shows one question per screen with a progress bar and **Previous** / **Next** buttons. This only changes how the quiz looks, grading works the same way either way, and the result page still lists every question so students can review the whole quiz.
 * **Shuffle answer options:** Shows each question's answer choices in a random order for every student.
 * **Shuffle question order:** Shows the questions themselves in a random order for every student. Turn on either shuffle setting and students stop being able to memorize where the right answer sits, your own editing order in the builder stays exactly as you left it.
-* **Featured media:** Paste a video URL (YouTube, Vimeo) into the **Embed** tab, or paste code into the **Custom HTML Code** tab to place a video at the top of the quiz.
-* **Lesson Duration:** Enter the expected time in minutes and seconds it will take a student to complete the quiz.
+* **Featured media:** With **Enable Video Embed** on, paste a video URL (YouTube, Vimeo) on the **Oembed** tab, or paste an iframe code on the **HTML Code** tab to place a video at the top of the quiz.
+* **Lesson Duration:** Shown with the featured media. Enter the expected time in minutes and seconds it will take a student to complete the quiz.
 * **Featured Image:** Click **Upload Image** to add a thumbnail graphic for your main course page.
 * **Documents & Files:** Drag and drop extra materials, like PDF study guides, for students to download before they start.
 
@@ -96,6 +97,7 @@ FluentCommunity supports nine question types, so you can match the format to wha
 * **Fill in the Blank:** Your question text includes one or more blanks. Students type the missing word or phrase directly into each blank.
 * **Ordering:** Give students a list of items in the wrong order. They drag and drop the items into what they believe is the correct sequence.
 * **Matching:** Give students two columns of items. They pair each item on the left with the item it matches on the right.
+* **Image Matching:** Like Matching, but students pair images with labels.
 * **Rating Scale:** Students pick a number on a scale, for example 1 to 5. Set the **From** and **To** numbers and add a label for the lowest and highest end, such as "Not helpful" and "Very helpful". There is no right answer and it does not count toward the score, so it works well for asking what students thought of a lesson.
 * **Written Answer:** Open or exact-match text, students type a free-form response instead of picking from options. Choose the **Grading Mode**:
     * **Open (any answer accepted):** Any written answer is accepted.
@@ -120,7 +122,8 @@ For **Single Choice** and **Multiple Choice** questions, toggle **Image options*
 It is easy to organize your quiz layout directly from the editor.
 
 * **Reorder Answers:** Grab and move answer choices up or down to change their order.
-* **Edit or Delete:** Click the **three-dot menu** next to any question to edit its text, temporarily disable it, or delete it permanently.
+* **Reorder Questions:** Use the up and down arrows on a question to move it.
+* **Edit or Delete:** Click the **three-dot menu** next to any question and choose **Edit** or **Delete**. To take a question offline without deleting it, edit it and turn off its **Enabled** toggle.
 * **Duplicate a Question:** Click the **three-dot menu** and select **Duplicate**. This instantly copies the question and its exact answers. The new copy will glow so you spot it instantly, letting you tweak just a few words for your next question.
 
 ![Managing questions with the three-dot menu](/images/course-and-learning/using-the-quiz-module/manage-question-6-scaled.webp)

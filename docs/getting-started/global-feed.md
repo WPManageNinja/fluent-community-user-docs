@@ -17,12 +17,12 @@ Let's explore the key areas of this page:
 
     This bar provides access to your main community modules and personal account options.
 
-    * **Main Navigation:** Quickly jump to the different parts of your community: **Feed**, **Spaces**, **Courses**, **Members**, and **Leaderboard**.
+    * **Main Navigation:** Quickly jump to the different parts of your community, such as **Feed**, **Spaces**, **Courses**, **Members**, and **Leaderboard** *(Pro)*. The items shown depend on the features you have turned on and on your menu settings.
     * **Action Icons (Right Side):**
-        * **Light/Dark Mode:** Click the sun/moon icon to instantly toggle the community's appearance between light mode and dark mode.
-        * **Search:** Click the magnifying glass icon to search the entire community.
+        * **Search:** Click the **Search...** box (or press **Ctrl+K** / **⌘K**) to search the entire community. See [Global Search & Command Palette](/global-search).
+        * **Color Theme:** Click the sun/moon icon and choose **Light**, **Dark** or **System** to change the community's appearance. This icon appears when the admin turns on **Enable Dark Mode** in **Settings → Customizations**.
         * **Notifications:** The bell icon lights up when you have new notifications (like replies, follows, or invites).
-        * **Messages:** The chat bubble icon takes you to your private messages.
+        * **Messages:** The chat bubble icon takes you to your private messages. It appears only when the FluentCommunity Chat add-on *(Pro)* is installed.
         * **Profile Menu:** Click your own profile avatar in the top-right corner to access your profile, account settings, or log out.
 
 2.  **The Left Sidebar (Navigation & Groups)**
@@ -36,11 +36,13 @@ Let's explore the key areas of this page:
         * Courses (e.g., "Learn Python")
         * Custom Links (e.g., "Link 1," "Link 2")
     * This group system allows you to organize your community's navigation in a way that makes the most sense for your members.
-    * **Settings:** At the very bottom, members will find icons to access their **Settings** *(if they are an admin)*.
+    * **Settings:** At the very bottom, admins will find a **Settings** link to the portal settings.
 
 3.  **The Main Feed (Center Column)**
 
     This is the primary content area where all discussions appear.
+
+    * **Getting Started Checklist:** Admins see a **Getting started** card with setup steps, such as adding your logo, choosing a brand color, setting up spaces and writing a welcome post. You can close it with the **X** button.
 
     * **Create Post Box:** At the very top, you'll find the "Create Post" box. This is your tool for sharing updates, asking questions, and starting a new discussion. You can add a title, write your content, and select which Space to post in. *(For a detailed guide on all the posting options, please see the "Creating a New Post" documentation.)*
     * **Feed Controls:**
@@ -52,6 +54,8 @@ Let's explore the key areas of this page:
 
     This sidebar helps members discover popular and recent content, keeping them engaged.
 
-    * **Complete Your Profile:** New members will often see a prompt, like "Complete your profile (60%)", with a button. Clicking this encourages you to fill out your profile details, which helps other members get to know you.
+    * **Trending Posts:** This widget lists popular posts, including posts pinned to the sidebar.
     * **Recent Activities:** This widget shows a live feed of the very latest actions in the community, such as new posts or comments.
+
+    Members whose profile is not complete also see a **Complete your profile (40%)** button in the feed header, above the right sidebar. Clicking it opens the profile editor, so other members can get to know them.
 <VideoEmbed id="1nrHk0FgCwE" title="How to Boost Engagement Inside Your Community (Module 4)" />

@@ -16,14 +16,15 @@ The Notification Center bell keeps members updated while they're inside your com
 
 1. Go to **Portal Settings → Features & Addons → Advanced Features & Addons**.
 2. Scroll down to the **Recommended Plugins and Addons** panel.
-3. Find **FluentNotify** *"Send browser push notifications to your community members for comments, replies and mentions"* and click **Install FluentNotify**.
+3. Find **FluentNotify** *"Send browser push notifications to your community members for comments, replies and mentions"* and click **Set up FluentNotify**.
+4. The **Push Notification Settings** panel opens. Click **Install FluentNotify** in it. (If FluentNotify is already installed but inactive, the button reads **Activate FluentNotify**.)
 
-![Install FluentNotify button](/images/portal-settings/push-notifications-with-firebase/install-fluentnotify-1.webp)
+![The Set up FluentNotify button on the FluentNotify card](/images/portal-settings/push-notifications-with-firebase/install-fluentnotify-1.webp)
 
 > [!INFO]
 > If the one-click install button doesn't work on your server, download the FluentNotify plugin zip directly and upload it under **Plugins → Add New → Upload Plugin** in your WordPress admin: **[Download FluentNotify](https://fluentapi.wpmanageninja.com/addons/download/fluent-notify/latest.zip)**.
 
-Once it finishes installing, the button changes to **View Settings**.
+The one-click install needs FluentCommunity Pro. Without it, the panel shows a **Get FluentNotify** link so you can download and install the plugin yourself. Once FluentNotify is installed, the button on the **FluentNotify** card changes to **View Settings**.
 
 ![The same panel after installation](/images/portal-settings/push-notifications-with-firebase/view-settings-2.webp)
 
@@ -38,6 +39,16 @@ Click **View Settings** to open the **Push Notification Settings** panel. It's a
 4. **Ready to send** — choose what members get notified about.
 
 Click **Open FluentNotify Settings** to jump straight into FluentNotify's full **Settings** screen and work through the remaining steps.
+
+### Community Push Settings
+
+Once FluentNotify is connected, the same **Push Notification Settings** panel (**Features & Addons → FluentNotify → View Settings**) shows the community's own push options instead of the setup steps:
+
+* **Enable push notifications for this community:** When off, this community sends no push notifications. FluentNotify keeps working for everything else. On by default.
+* **Default Member Preferences:** The push defaults for members who haven't set their own: **Notify when someone comments on their post**, **Notify when someone replies to their comment**, **Notify when someone mentions them**, and **Notify when someone also comments on a post they commented on**. All are on by default. A member who changes a setting keeps their choice.
+* **Prompt Placements:** Where the **Never Miss a Reply** prompt appears: the feed sidebar, the profile sidebar, the notification preferences page, and the notifications dropdown. All four are on by default.
+
+Click **Save Settings** to apply.
 
 ![The Push Notification Settings](/images/portal-settings/push-notifications-with-firebase/enable-the-push-service-3.webp)
 
@@ -196,7 +207,7 @@ Click **Save** to apply.
 
 Even after an administrator connects Firebase and a member has **Push** checked under [Global Notifications](/in-app-notification-settings#global-notifications), nothing actually arrives until the member also grants their browser's notification permission, that's a separate, one-time step per device.
 
-A **Never Miss a Reply** prompt handles it: it appears on the member's own profile page with a **Turn On Push Notifications** button. Clicking it triggers the browser's native permission dialog, once the member allows it, push notifications start arriving for whichever events they have enabled.
+A **Never Miss a Reply** prompt handles it: it appears in the places you picked under **Prompt Placements** (by default the feed sidebar, the profile sidebar, the notification preferences page, and the notifications dropdown) with a **Turn On Push Notifications** button. Clicking it triggers the browser's native permission dialog, once the member allows it, push notifications start arriving for whichever events they have enabled.
 
 ![The Never Miss a Reply prompt with a Turn On Push Notifications button on a member's profile page](/images/portal-settings/push-notifications-with-firebase/turn-on-notification-settings-15.webp)
 

@@ -31,10 +31,10 @@ Now that the chat system is active, you can choose exactly which Spaces should h
 ![Group Chat](/images/community-hub/using-group-chat/group-chat-3.webp)
 
 3.  **Find the Toggle:**
-    * Ensure you are on the **General Settings** tab.
+    * Ensure you are on the **General** tab.
     * Scroll down to the bottom section labeled **Others**.
-    * Look for the **Group Chat?** heading.
-4.  **Turn it On:** Check the box that says **"Enable group chat for this space members"**.
+    * Look for the **Space Chat** heading. It only appears when the FluentCommunity Chat add-on is active.
+4.  **Turn it On:** Check the box that says **"Enable chat for this space's members"**.
 5.  **Save:** Click the **Save Changes** button at the top right to apply the setting.
 
 ![Group Chat](/images/community-hub/using-group-chat/group-chat-4.webp)

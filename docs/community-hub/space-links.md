@@ -25,10 +25,10 @@ Space Links allows you to add custom navigation links inside any Space. Each lin
 
 ![Space Settings](/images/community-hub/space-links/space-2.webp)
 
-3. Click the **Space Links** tab at the top of the settings panel.
-4. Click the **Add New Link** button.
+3. Click the **Menu** tab at the top of the settings panel.
+4. Click the **Add New** button above **Primary Menu** (the tab bar) or **Secondary Links** (the sub bar).
 
-![Add New Links](/images/community-hub/space-links/add-new-links-3.webp)
+![The Add New button on the Space Settings Menu tab](/images/community-hub/space-links/add-new-links-3.webp)
 
 A popup form appears. Fill in the following fields:
 
@@ -43,11 +43,13 @@ You can optionally add an icon beside the link name:
 
 **URL**: The destination address for the link. Use a full URL including `https://` for external links, or a relative path for internal pages.
 
-**Open in New Tab**: Toggle this on if the link should open in a new browser tab. Recommended for external URLs so members don't lose their place in the community.
+**Open this link in a new tab**: Checked by default. Recommended for external URLs so members don't lose their place in the community.
+
+The form also has **Placement**, **Enable this link**, and **Visibility** options. See [Space Menu Manager](./space-menu-manager.md) for details.
 
 5. Click **Save** to add the link.
 
-The link now appears in the Space's navigation bar for all members.
+The link now appears in the Space's navigation for the members allowed to see it.
 
 > [!Note]
 > Only Space Admins and Site Admins can add, edit, or delete Space Links. Regular members see the links but cannot manage them.
@@ -56,14 +58,14 @@ The link now appears in the Space's navigation bar for all members.
 
 ## Managing Existing Links
 
-To edit or remove a link, return to **Space Settings → Space Links**. Each saved link in the list has action controls:
+To edit or remove a link, return to **Space Settings → Menu**. Each saved link in the list has action controls:
 
-- **Edit**: Click the edit button to reopen the form and update any field.
-- **Delete**: Click the delete button to permanently remove the link from the Space.
+- **Edit**: Click the edit (pencil) icon to reopen the form and update any field, then click **Save**.
+- **Delete**: Open the link's edit panel and click **Delete** to permanently remove the link from the Space.
 
-Click **Save Changes** after any edits to apply them.
+Changes on the Menu tab save right away; there is no separate Save Changes button.
 
-![Edit or Delete](/images/community-hub/space-links/edit-or-delete-5.webp)
+![The edit (pencil) icon next to a custom link on the Menu tab](/images/community-hub/space-links/edit-or-delete-5.webp)
 
 ## How Links Appear to Members
 

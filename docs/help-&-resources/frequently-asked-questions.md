@@ -18,7 +18,7 @@ FluentCommunity is a WordPress plugin that lets you build a fully featured onlin
 
 **What is the difference between the free and Pro versions?**
 
-The free version includes core community features: Spaces, posts, comments, reactions, mentions, courses, polls, hashtags, bookmarks, and push notifications. FluentCommunity Pro adds advanced features including Direct Messaging, group chat, quizzes, leaderboards, badges, level-up automation, file storage integrations, email template customization, analytics, SEO/sitemap tools, and more.
+The free version includes core community features: Spaces, posts, comments, reactions, mentions, courses, polls, hashtags, bookmarks, and push notifications. FluentCommunity Pro adds advanced features including Direct Messaging and group chat (through the FluentCommunity Chat add-on), quizzes, leaderboards, badges, level-up automation, cloud storage integrations, custom CSS and JavaScript, the Pro Insights reports, SEO/sitemap tools, and more. Basic Insights reports are included in the free plugin.
 
 **Does FluentCommunity work with any WordPress theme?**
 
@@ -26,13 +26,14 @@ Yes. FluentCommunity renders inside its own portal page and is largely independe
 
 **What are the minimum server requirements?**
 
-- WordPress 6.0 or higher (fully tested up to WordPress 7.1)
+- WordPress 6.0 or higher (tested up to WordPress 7.2)
 - PHP 7.4 or higher (PHP 8.0+ recommended)
 - MySQL 5.7+ or MariaDB 10.3+
+- Pretty permalinks turned on (**Settings → Permalinks** in WordPress)
 
 **Is FluentCommunity compatible with page builders like Elementor or Divi?**
 
-FluentCommunity does not use WordPress page builders for its community portal. However, you can embed community elements on standard WordPress pages using shortcodes, and the plugin does not conflict with page builders used elsewhere on your site.
+FluentCommunity does not use WordPress page builders for its community portal, and it does not provide shortcodes. To show a regular WordPress page inside the community layout, use the **FluentCommunity Page Template** (or the FluentCommunity frame block). See [Theme Compatibility](/theme-compatibility). The plugin does not conflict with page builders used elsewhere on your site.
 
 
 ## Installation & Activation
@@ -47,7 +48,7 @@ Yes. FluentCommunity Pro is an add-on that requires the free FluentCommunity plu
 
 **Where do I enter my Pro license key?**
 
-After activating FluentCommunity Pro, go to **WordPress Admin → FluentCommunity → Settings** and find the License section. Enter your license key and click **Activate**.
+After activating FluentCommunity Pro, go to **WordPress Admin → FluentCommunity** and click **License Management**. Enter your license key and click **Verify License**.
 
 **Can I run FluentCommunity on a local/staging environment?**
 
@@ -55,7 +56,7 @@ Yes. License activations support staging environments. Check your license terms 
 
 **How do I run the Setup Wizard after initial setup?**
 
-Go to **WordPress Admin → FluentCommunity** and look for the Setup Wizard option in the dashboard. If it no longer appears, you can manually configure your portal under **FluentCommunity → Portal Settings**.
+You can't. The Setup Wizard appears only until you complete it once, and there is no option to start it again. Change the same settings in the portal settings instead (**FluentCommunity → Settings**), and change your portal URL with the **Change Community URL** link on the FluentCommunity [Admin Dashboard](/admin-dashboard).
 
 
 ## Spaces
@@ -73,11 +74,11 @@ Spaces can be set to:
 
 **Can I restrict access to a Space behind a payment?**
 
-Yes. Set the Space to Private or Secret, then use the **Paywalls** tab in Space Settings to link a FluentCart or Paymattic product (Paymattic requires FluentCommunity Pro). See [Connecting with FluentCart](/connecting-with-fluentcart).
+Yes. Set the Space to Private or Secret, then use the **Paywalls** tab in Space Settings to link a FluentCart product. Paywalls need FluentCart. You can also add members to a Space after a Paymattic payment through the Paymattic integration (requires FluentCommunity Pro), which you set up on the Paymattic form. See [Connecting with FluentCart](/connecting-with-fluentcart) and [Connecting with Paymattic](/connecting-with-paymattic).
 
 **Can I add navigation links inside a Space?**
 
-Yes. In **Space Settings → Space Links**, you can add custom links that appear in the Space's navigation bar. See [Space Links](/space-links).
+Yes. In the **Menu** tab of Space Settings, you can add custom links that appear in the Space's navigation bar. See [Space Links](/space-links).
 
 **How many Spaces can I create?**
 
@@ -92,7 +93,7 @@ By default, any member of a Space can create posts. Admins can restrict posting 
 
 **Can members schedule posts?**
 
-Scheduling posts requires FluentCommunity Pro and is currently available to Admins only. Members with Admin role can schedule a post using the calendar icon in the post editor.
+Scheduling posts requires FluentCommunity Pro and is available to community admins and moderators, and to admins and moderators of the Space. They can schedule a new post with the **Schedule post** (calendar) icon in the post editor. The scheduled time must be at least 30 minutes from now.
 
 **Does post privacy follow the Space privacy setting?**
 
@@ -100,7 +101,7 @@ Yes. Posts inherit the visibility of the Space they are published in. There are 
 
 **Can I pin a post to the top of a Space?**
 
-Yes. Click the three-dot menu on any post and select **Pin Post**. Pinned posts stay at the top of the Space feed. After a member has seen a long pinned post once, it is shortened with a **Show More** link. See [Pinned Posts](/posts-&-discussions#pinned-posts).
+Yes. Space admins and moderators can click the three-dot menu on a post and select **Pin to top**. Pinned posts stay at the top of the Space feed. After a member has seen a long pinned post once, it is shortened with a **Show More** link. See [Pinned Posts](/posts-&-discussions#pinned-posts).
 
 **What media types can members embed in posts?**
 
@@ -111,22 +112,25 @@ Members can embed images, videos (via URL or upload), links with previews, GIFs 
 
 **What roles are available in FluentCommunity?**
 
-- **Admin**: Full access to all settings and content.
-- **Moderator**: Can moderate content and manage members within a Space.
-- **Manager**: Pro role with elevated permissions for managing Spaces and members.
+Each Space has three roles:
+
+- **Admin**: Manages the Space, its settings and its members.
+- **Moderator**: Can edit and delete posts and comments within the Space.
 - **Member**: Standard community member.
+
+With FluentCommunity Pro you can also add **Managers** in **Settings → Managers**, with community-wide roles: **Community Admin (All Access)**, **Space Moderator**, **Course Admin** and **Course Creator**. WordPress administrators always have full access.
 
 **How do I change a member's role?**
 
-Go to the member's profile, click the three-dot menu, and select **Change Role**. See [Assigning User Roles](/assigning-user-roles).
+Open the Space's **Members** list, click the three-dot menu next to the member, select **Change Membership**, and pick a new **Membership Role**. See [Assigning User Roles](/assigning-user-roles).
 
 **Can I ban or remove a member from a Space?**
 
-Yes. From the member's profile or the Space member list, use the three-dot menu to remove or ban the member. See [Moderating Chat Users (Pro)](/moderating-chat-users-(pro)).
+Yes. To remove someone from one Space, open the Space's **Members** list, click the three-dot menu next to the member and select **Remove Member**. To block a member across the whole community, an admin can use **Ban Member** on the member's profile, optionally deleting their content. See [Content Moderation](/content-moderation).
 
 **Can members message each other privately?**
 
-Yes, with FluentCommunity Pro. Direct Messaging must be enabled by an Admin in the portal settings. See [Direct Messaging (Pro)](/direct-messaging-(pro)).
+Yes, with FluentCommunity Pro. An admin installs the **FluentCommunity Chat** add-on from **Settings → Features & Addons**. See [Direct Messaging (Pro)](/direct-messaging-(pro)).
 
 
 ## Gamification
@@ -141,7 +145,7 @@ The leaderboard requires FluentCommunity Pro.
 
 **How do badges work?**
 
-Admins create badges and assign them manually to members, or set rules to award them automatically based on points, activity, or level. See [Creating & Assigning Badges](/creating-&-assigning-badges).
+Admins create badges and assign them manually to members. To award badges automatically, use a FluentCRM automation with the **Add Badge To User** action, for example after the **User Level (Leaderboard) Upgraded** trigger. There are no built-in automatic badge rules. See [Creating & Assigning Badges](/creating-&-assigning-badges).
 
 **What triggers a level-up?**
 
@@ -152,34 +156,26 @@ Level-ups are triggered when a member reaches a configured point threshold. Admi
 
 **Is the course feature free or Pro?**
 
-<<<<<<< Updated upstream
-Courses are included in the free plugin. You can create courses, sections and lessons, and enroll students. FluentCommunity Pro adds quizzes, certificates, course reviews and lesson-level drip.
+Courses are included in the free plugin. You can create courses, sections and lessons, and enroll students. FluentCommunity Pro adds quizzes, certificates, course reviews, lesson previews, welcome banners, the Modern layout and lesson-level drip.
 
 **Is the quiz module free or Pro?**
 
 Quizzes need FluentCommunity Pro.
-=======
-Courses are included in the free plugin. Some course features, such as quizzes, lesson previews, certificates, and welcome banners, require FluentCommunity Pro.
-
-**Is the quiz module free or Pro?**
-
-Quizzes require FluentCommunity Pro.
->>>>>>> Stashed changes
 
 **Can I sell access to a course?**
 
-Yes. Set the course to Private, then link a FluentCart or Paymattic product via the Paywalls tab in course settings (Paymattic requires FluentCommunity Pro). See [Connecting with FluentCart](/connecting-with-fluentcart).
+Yes. Set the course to Private, then link a FluentCart product in the **Paywalls** tab of the course settings. You can also enroll students after a Paymattic payment through the Paymattic integration (requires FluentCommunity Pro). See [Connecting with FluentCart](/connecting-with-fluentcart).
 
 **Can I preview lessons before enrolling?**
 
-Yes, with FluentCommunity Pro. Admins can mark specific lessons as preview-accessible so visitors can sample course content before purchasing. See [Enabling Lesson Previews](/enabling-lesson-previews).
+Yes, with FluentCommunity Pro. Admins can turn on **Free Preview Lesson** for specific lessons so visitors can sample course content before purchasing. See [Enabling Lesson Previews](/enabling-lesson-previews).
 
 
 ## Files & Media Storage
 
 **Where are uploaded files stored by default?**
 
-Files are stored on your local WordPress server by default. You can switch to Amazon S3, Cloudflare R2, or BunnyCDN for cloud storage. See [Using the Local Server](/using-the-local-server).
+Files are stored on your local WordPress server by default. With FluentCommunity Pro you can switch to Amazon S3, Cloudflare R2, or BunnyCDN for cloud storage. See [Using the Local Server](/using-the-local-server).
 
 **Is the file library free or Pro?**
 
@@ -194,7 +190,7 @@ Partly. With FluentCommunity Pro and Amazon S3 or Cloudflare R2, document downlo
 
 **What notification types does FluentCommunity support?**
 
-FluentCommunity supports in-app notifications, email notifications, and push notifications (browser-based). In-app, email and push notifications are all available in the free plugin.
+FluentCommunity supports in-app notifications, email notifications, and push notifications (browser-based). In-app, email and push notifications are all available in the free plugin. Push notifications also need the free FluentNotify plugin.
 
 **How do I customize email notification templates?**
 
@@ -228,7 +224,7 @@ Yes. The migration tool copies your courses, lessons, students and progress. You
 
 **Will my existing members and content be preserved after migration?**
 
-For BuddyPress and BuddyBoss, the migration tool imports members, groups (as Spaces), and activity data. Review the migration guide for your platform to understand what is and isn't included before running the migration on a live site.
+For BuddyPress and BuddyBoss, the migration tool imports members, groups (as Spaces), and activity data. The WP-CLI command deletes all existing FluentCommunity data before it imports. Review the migration guide for your platform to understand what is and isn't included before running the migration on a live site.
 
 
 ## Billing & Licensing

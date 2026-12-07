@@ -20,10 +20,11 @@ You can open search in two ways:
 
 ## Jump to a Page
 
-Before you type anything, the box shows quick links grouped under **Jump to**, **Your Spaces** and **Actions**.
+Before you type anything, the box shows quick links grouped under **Recent searches**, **Jump to**, **Your spaces** and **Actions**.
 
-* **Jump to** opens main pages such as **Feed**, **Spaces**, **Courses**, **Members** and **Bookmarks**.
-* **Your Spaces** lists the spaces you have joined.
+* **Recent searches** lists your last few searches, with a **Clear recent searches** option.
+* **Jump to** opens up to five main pages, such as **Feed**, **Spaces**, **Courses**, **Members**, **Leaderboard** and **Bookmarks**. Pages for features that are turned off are left out.
+* **Your spaces** lists up to four of the spaces you have joined.
 * **Actions** has shortcuts such as **Edit my profile**, **Notification settings** and **Switch to dark mode**.
 
 Use the **Up** and **Down** arrow keys to move through the list, **Enter** to open the highlighted item, and **Esc** to close the box.
@@ -33,7 +34,9 @@ Use the **Up** and **Down** arrow keys to move through the list, **Enter** to op
 
 ## Search Your Community
 
-Type a word or phrase to search. Results are grouped by type, and the words you typed are highlighted in each result.
+Type at least two characters to search. Results are grouped by type, and the words you typed are highlighted in each result.
+
+If you open search while you are inside a space, the search is limited to that space, shown as a **#space name** chip in the box. Click the **X** on the chip, or press **Backspace** in an empty box, to search all spaces again.
 
 The **All** tab shows a few results of each type. Posts, comments, people, spaces, courses and individual lessons can all appear. Select **See all posts** to see more.
 
@@ -53,7 +56,7 @@ Click a tab to see only one type of result.
 * **Comments** shows matching comments.
 * **People**, **Spaces** and **Courses** show members, spaces and courses.
 
-Use the **Sort** menu to change the order of post results. **Relevance** is the default. You can also sort by newest or by most popular.
+On the **All**, **Posts** and **Comments** tabs, use the **Sort** menu to change the order of results. **Relevance** is the default. You can also sort by **Latest** or **Popular**.
 
 ![Screenshot of the Posts tab, listing only posts that match the search](/images/getting-started/global-search/global-search-posts-tab.webp)
 

@@ -15,8 +15,8 @@ A member profile is each user's personal identity page inside your community. It
 
 Any logged-in member can quickly edit their own profile details from the community portal.
 
-1.  Navigate to the FluentCommunity dashboard and click on the **Member** section.
-2.  From the dropdown, select your name to access your profile page.
+1.  In the community portal, click your avatar at the top right.
+2.  Click your name at the top of the menu to open your profile page.
 
 ![Edit Member Profile](/images/community-hub/managing-user-profile/edit-profile-1.webp)
 
@@ -26,10 +26,15 @@ Any logged-in member can quickly edit their own profile details from the communi
 
 This will open the profile editor, where a member can change their:
 
-* **Profile Picture & Cover Photo:** Upload new images to personalize their page.
-* **Name, Username & Bio:** Keep profile identity details clear and up to date.
-* **Contact & Website Info:** Add relevant public profile details.
-* **Social Links:** Connect personal websites and social media accounts.
+* **First Name & Last Name**
+* **Email:** Editable only if your site allows members to change their email in [Privacy Settings](/privacy-settings).
+* **Website URL**
+* **Headline:** A short tagline (up to 60 characters) shown on the members list.
+* **Short Bio**
+* **Social Links:** Connect social media accounts.
+* **Community Account Username:** Shown only if your site lets members customize their username in Privacy Settings.
+
+Click **Save Changes** when you're done. The **Profile Picture** and **Cover Photo** are changed directly on the profile header, with the **Add Photo** / **Change** and **Upload Cover** / **Change Cover** buttons.
 
 ![Edit Profile](/images/community-hub/managing-user-profile/edit-profile-3.webp)
 
@@ -42,7 +47,7 @@ You can moderate a member without leaving their profile. Open the member's profi
 From this card you can:
 
 * **Verified member:** Show a verified mark next to the member's name.
-* **Require approval:** Hold the member's new posts and comments until an admin approves them.
+* **Require approval (Pro):** Hold the member's new posts and comments until an admin approves them. Shows only when [Content Moderation](/content-moderation) is enabled, and isn't available for admins and moderators.
 * **Badges (Pro):** Add or remove [badges](/creating-&-assigning-badges).
 * **Admin note:** Keep a private note about the member. Only admins can read it. Click **Add** or **Edit**, then **Save Note**.
 * **Ban Member:** Stop the member from using the community.
@@ -90,19 +95,24 @@ Swipe down to close it, or swipe up to open the full profile.
 
 As an administrator, you have additional controls for every user profile from the WordPress dashboard.
 
-1.  Navigate to **FluentCommunity → Members**.
-2.  Find the user you want to manage and click **Edit**.
+1.  Navigate to **FluentCommunity → Members** and click the member's name to open their profile.
+2.  Click **Edit Profile** at the top right.
 
-This opens the admin profile editor, where you can update member details and apply admin-only actions.
+This opens the profile editor. Site admins also see an **Admin Actions** section at the bottom.
+
+::: tip
+To change only a member's status, click the **three-dot (...)** menu on their row in the Members directory, choose **Active**, **Pending**, or **Blocked**, and click **Update Status**.
+:::
 
 ### Administrative Actions
 
 From the back-end, you can perform several exclusive actions:
 
-* **Verify Account:** Mark trusted members or team accounts as verified.
-* **Change Access Status:** Set member status to **Active**, **Pending**, or **Blocked**.
-* **Manage Username & Profile Data:** Review and update profile data when needed for consistency or moderation.
-* **Assign Badges (Pro):** If Gamification is enabled, manually assign badges to recognize contribution and role. Learn more about [creating and assigning badges](/creating-&-assigning-badges).
+* **Account Verification:** Check **Mark this account as verified** for trusted members or team accounts.
+* **Moderate Posts and Comments (Pro):** Check **Require approval for new posts and comments** to hold this member's content for review. Shows only when Content Moderation is enabled.
+* **Profile Badges (Pro):** Manually assign badges to recognize contribution and role. Learn more about [creating and assigning badges](/creating-&-assigning-badges).
+* **Access Status:** Set member status to **Active**, **Pending**, or **Blocked**. A member who isn't Active can't access the portal.
+* **Community Account Username:** Change the member's username when needed.
 
 ![Administration Action](/images/community-hub/managing-user-profile/admin-actions-4.webp)
 

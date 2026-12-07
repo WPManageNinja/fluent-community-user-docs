@@ -27,6 +27,10 @@ You can install FluentCommunity directly from your WordPress dashboard or by upl
 
 If you have purchased FluentCommunity Pro, you will receive a `.zip` file from your [WPmanageninja Account](https://wpmanageninja.com/account/) dashboard.
 
+::: info Pro needs the free plugin
+FluentCommunity Pro is an add-on to the free FluentCommunity plugin. Install and activate the free plugin (Option A) too, and keep both plugins on the same version.
+:::
+
 1.  From your WordPress dashboard, navigate to **Plugins → Add New**.
 2.  Click the **Upload Plugin** button at the top of the page.
 3.  Click **Choose File** and select the FluentCommunity Pro `.zip` file you downloaded.
@@ -37,6 +41,7 @@ After installation, you need to activate FluentCommunity:
 
 1.  From your WordPress dashboard, navigate to **Plugins → Installed Plugins**.
 2.  Find FluentCommunity Pro in the list and click **Activate**.
+3.  Go to **FluentCommunity** in your WordPress admin and click **License Management**. Enter your license key and click **Verify License**.
 
 Congratulations! FluentCommunity is now installed and activated on your site.
 

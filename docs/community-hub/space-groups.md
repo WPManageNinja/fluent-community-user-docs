@@ -9,7 +9,7 @@ FluentCommunity allows you to organize your spaces into groups, making it easier
 
 ## Create a Space Group
 
-Go to your FluentCommunity. Then, go to **Settings** and select **Space Group** from the left sidebar.
+Go to your FluentCommunity. Then, go to **Settings** and select **Space Groups** from the left sidebar. The page is titled **All Space Groups**.
 
 ![The Space Group section in Settings](/images/community-hub/space-groups/Group-Settings--scaled.webp)
 
@@ -41,10 +41,10 @@ Once you've filled in the details and set the visibility, click the **Create** b
 
 ### Managing Space Groups
 
-**Reorganize Communities:** You can easily reorganize the [spaces](/creating-a-new-space) or communities within a group by dragging and dropping them into the desired order.
+**Reorganize Communities:** You can easily reorganize the [spaces](/creating-a-new-space) or communities within a group by dragging and dropping them into the desired order. To move a space to another group, open the space's menu, choose **Move**, pick the group under **Move to a Different Group**, and click **Move Space**.
 
-**Edit/Delete Group:** To change the details of a group, click the **Edit Info** button next to the group. This will allow you to update the title, slug, description, or visibility settings.
+**Edit/Delete Group:** Open the group's **⋮ (three-dot)** menu. Choose **Edit Group Info** to update the title, slug, description, or visibility settings, then click **Update Info**. The same menu also has **Add new space**, to create a space directly inside the group.
 
-If you want to delete the group, simply click the **Delete** button next to the group name.
+If you want to delete the group, choose **Delete Group** from the same menu. A group that still contains spaces can't be deleted, so move its spaces to a different group first.
 
 That's how you can efficiently create and manage your Space Groups to keep your community organized.

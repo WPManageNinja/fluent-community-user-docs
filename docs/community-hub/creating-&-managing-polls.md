@@ -21,17 +21,17 @@ Polls are a quick way to connect with your community and gather their feedback. 
 
 ### Configure Your Poll
 
-* **Topic Section:** Give your poll a topic name.
-* **Subject Section:** Enter your poll question or any text content you want to share.
-* **Topic:** If you're creating the poll from within a specific Space, a **Topic Add** button lets you attach a topic you've previously saved for that Space.
+* **Title (optional):** Give your poll post a short title.
+* **Text area:** Enter your poll question or any text content you want to share.
+* **Topic (Pro):** If the selected Space has topics, a topic picker lets you attach one of that Space's topics.
 * **Poll Options:** Add as many poll options as you like. To remove one, click the **cross (X)** icon next to it.
 * **Add More:** Click the **Add More** button to add another option.
-* **Poll Settings:** Check the **User can choose multiple options** checkbox to let members select more than one answer.
-* **End Date:** Set how long the poll stays open. Click the date field and pick your desired date from the calendar.
-* **Select Space:** Choose which Space to post your poll in. This option appears only when you create a poll from the Global Feed — it won't show when you start from within a specific Space.
-* **Send announcement email to space member:** Check this box to email every member of the selected Space when the poll goes live, so no one misses the chance to vote.
+* **Poll Settings:** Check the **Users can choose multiple options** checkbox to let members select more than one answer.
+* **End Date:** Optional. Click the date field and pick the date and time the poll closes. Leave it blank to keep the poll open with no end.
+* **Posting in: Select Space:** Choose which Space to post your poll in. This option appears only when you create a poll from the Global Feed — it won't show when you start from within a specific Space.
+* **Send announcement email to space members (Pro):** Space admins and moderators can check this box to email every member of the selected Space about the poll, so no one misses the chance to vote. The email goes out about 5 minutes after you post.
 * **Post:** Click the **Post** button to publish your poll.
-* **Cancel:** Click **Cancel** to discard the poll.
+* **cancel:** Click **cancel** in the **Poll Options** header to remove the poll from your post.
 
 ![The poll creation options panel](/images/community-hub/creating-and-managing-polls/Poll-options-scaled.webp)
 

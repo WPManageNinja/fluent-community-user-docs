@@ -11,17 +11,17 @@ Managers are the trusted users who help you oversee your Spaces and courses. Flu
 Manager roles require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
 :::
 
-> **Use Case:** You've brought on a community volunteer to keep discussions healthy in one Space. Assign them the **Space Moderator** role so they can edit or remove inappropriate posts without gaining full control over your community settings.
+> **Use Case:** You've brought on a community volunteer to keep discussions healthy. Assign them the **Space Moderator** role so they can edit or remove inappropriate posts without gaining full control over your community settings.
 
 > **✨ Note:**
 > Only the WordPress Admin can assign the Manager role for the community.
 
 ## Manager Roles and Permissions
 
-Open **FluentCommunity > Settings**, then click **Managers** in the left sidebar. You'll find four Manager roles, each with its own permissions:
+Open **FluentCommunity > Settings**, then click **Managers** in the left sidebar. The page is titled **Community Managers**. You'll find four Manager roles, each with its own permissions. These roles apply across the whole community, not to one Space:
 
-* **Space Admin:** Full access to manage Space settings, add or remove members, and control content management.
-* **Space Moderator:** Monitors interactions and content within a Space, with the ability to edit or delete inappropriate posts and comments.
+* **Community Admin (All Access):** Full access to manage the community, its Spaces and settings, members, and content. Selecting it includes all the other roles.
+* **Space Moderator:** Monitors interactions and content across Spaces, with the ability to edit or delete inappropriate posts and comments.
 * **Course Admin:** Manages course settings and content, oversees enrollments, and monitors user engagement in courses.
 * **Course Creator:** Designs and develops course materials, controls course structure and learning objectives, sets enrollment options, and manages access permissions for courses.
 
@@ -31,15 +31,20 @@ Open **FluentCommunity > Settings**, then click **Managers** in the left sidebar
 
 ![The Managers page with the Add Manager button](/images/community-hub/assigning-managers/Managers-1-scaled.webp)
 
-2.  In the popup, select the WordPress user you want to assign from the **Users** dropdown.
-3.  Choose the appropriate **Community Management Role** for that user.
+2.  In the popup, select the WordPress user you want to assign from the **User** dropdown.
+3.  Under **Space Management Roles**, check the role or roles for that user. **Community Admin (All Access)** covers everything, and **Course Admin** includes **Course Creator**.
+4.  Click **Add Manager**.
+
+::: tip
+For course editor access, the selected user needs the WordPress Contributor role or higher.
+:::
 
 ![The Add Manager popup with user and role selection](/images/community-hub/assigning-managers/MAnager-2.webp)
 
 ## How to Manage Existing Managers
 
-* To change a role, click the **Edit** button next to the manager's name.
-* To remove a manager, click the **Delete** button next to their name.
+* To change a role, click the **Edit** button next to the manager's name, then click **Update Role**.
+* To remove a manager, click the **Remove** button next to their name.
 
 ![The Managers list with Edit and Delete buttons](/images/community-hub/assigning-managers/Managers-3-scaled.webp)
 

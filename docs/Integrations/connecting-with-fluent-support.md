@@ -29,6 +29,16 @@ To use this integration, make sure the following are in place:
 - **Fluent Support** is installed and active on the same site.
 - You have **administrator access** to your WordPress dashboard.
 
+::: tip
+The course custom fields, workflows, and the ticket widget below come from **Fluent Support Pro**. The support portal inside your community and the **Create Support Ticket** option work with the free Fluent Support plugin.
+:::
+
+## Show the Support Portal Inside Your Community
+
+In Fluent Support, open **Settings**. Under **Customer Portal**, choose **FluentCommunity Portal** and save. Your members' support portal then opens inside the community at `yoursite.com/portal/support/`, and ticket links in emails point there. Copy the **FluentCommunity Portal URL** shown below the option and add it to your community menu (see [Menu Settings](/menu-settings)) so members can find it.
+
+In the same settings, check **Create Support Tickets from FluentCommunity** (off by default) to give community moderators who are also support agents a **Create Support Ticket** item in the menu of community posts and comments. It turns that post or comment into a ticket for its author.
+
 ## Let Members Pick Their Course on a Ticket
 
 This step adds a special field to your support portal so customers can select the exact FluentCommunity course they need help with when they submit a ticket.

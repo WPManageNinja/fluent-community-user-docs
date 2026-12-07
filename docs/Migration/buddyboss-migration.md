@@ -8,7 +8,7 @@ description: Step-by-step guide to migrate your BuddyBoss community — groups, 
 This guide walks you through migrating your BuddyBoss community data into FluentCommunity. Both the **UI method** (recommended for most sites) and the **WP-CLI method** (recommended for large communities) are covered.
 
 ::: warning Back Up Before You Start
-Create a **complete backup** of your WordPress files and database before running any migration. The CLI migration in particular may overwrite existing FluentCommunity data.
+Create a **complete backup** of your WordPress files and database before running any migration. The CLI migration deletes all existing FluentCommunity data before it imports.
 :::
 
 
@@ -23,7 +23,9 @@ Create a **complete backup** of your WordPress files and database before running
 | Group Activity / Posts | Space Feed Posts |
 | Comments & Reactions | Comments & Reactions |
 | General "What's New" Activity | Main Community Feed |
-| Avatars (avatar-based profile pictures) | Profile Pictures |
+| Group privacy (Public, Private, Hidden) | Space privacy (Public, Private, Secret) |
+| Group avatars and cover images | Space logos and cover photos |
+| Uploaded profile pictures and cover photos | Profile pictures and cover photos |
 
 ## What Does NOT Get Migrated
 
@@ -31,7 +33,6 @@ Create a **complete backup** of your WordPress files and database before running
 - Member connections (friends list)
 - bbPress forum data
 - Custom profile types and field data
-- Uploaded profile pictures and space cover images (avatar-based images do migrate)
 - BuddyBoss theme settings and configurations
 - Data from third-party BuddyBoss add-ons
 
@@ -40,13 +41,15 @@ Create a **complete backup** of your WordPress files and database before running
 
 ### Step 1: Open the Migration Tool
 
-Go to your FluentCommunity portal on the front end. Click the **Settings** button in the bottom-right corner of the screen. In the settings menu, select **Manage Migration** from the left sidebar. You will see the **Migrate Data from Other Plugins** section with the **BuddyBoss Module** option. Click on it to begin.
+Go to your FluentCommunity portal on the front end. Click **Settings** at the bottom of the left sidebar. In the settings menu, select **Manage Migrations** from the left sidebar. This menu item appears only while BuddyBoss is active, and only for WordPress administrators. You will see the **Migrate Data from other plugins** section with the **BuddyBoss** card. Click on it to begin.
 
 ![FluentCommunity BuddyBoss Migration - Open migration tool](/images/migration/buddyboss/buddyboss-migration-1.webp)
 
 ### Step 2: Map Groups and Start Migration
 
-Once inside the BuddyBoss Module, you can map BuddyBoss Groups to specific existing Spaces in FluentCommunity. Mapped groups will appear under the designated Space after migration.
+Once inside the BuddyBoss migration, choose a **FluentCommunity Menu Group** (space group) for each BuddyBoss group. Each group becomes a new Space with the same name, created under the menu group you pick. Choose **No Menu Group** to leave it ungrouped.
+
+If you ran the migration before, you can check **Restart Migration** to start again instead of continuing from the last stage. With it checked, you can also check **Delete Current Data** and type `DELETE` to remove all current FluentCommunity data first.
 
 When ready, click **Start Migrating Data** to begin. FluentCommunity will copy all your BuddyBoss data across.
 
@@ -68,7 +71,7 @@ wp fluent_community migrate_from_bb
 ```
 
 ::: warning
-The CLI migration may overwrite or reset existing FluentCommunity data before importing BuddyBoss data. Always take a full site backup before running this command.
+The CLI migration deletes **all** existing FluentCommunity data before importing BuddyBoss data. It asks you to confirm first; add `--yes` to skip the prompt. Always take a full site backup before running this command.
 :::
 
 This command migrates:
@@ -89,7 +92,7 @@ All posts, reactions, and comments from BuddyBoss are now visible in the corresp
 
 ### Spaces Preview
 
-All BuddyBoss Groups now appear as Spaces in FluentCommunity. Groups you mapped to existing Spaces during setup appear under those designated Spaces.
+All BuddyBoss Groups now appear as Spaces in FluentCommunity, under the menu groups you chose during setup.
 
 ![FluentCommunity BuddyBoss Migration - Spaces preview](/images/migration/buddyboss/buddyboss-migration-5.webp)
 

@@ -96,3 +96,5 @@ Members choose their own theme from the **sun icon** in the top header. The menu
 * **System:** Follow the device's own setting. The portal switches between Light and Dark with the member's device, even during the day.
 
 ![The theme switcher menu in the header, listing Light, Dark, and System](/images/portal-settings/color-customization/theme-switcher-system-option.webp)
+
+The theme switcher is only available when dark mode is turned on. To control it, go to **Portal Settings → Customizations** and find **Enable Dark Mode** under **Appearance & Navigation**. When it is checked, **Default Theme Mode** sets the theme new members see first: **Light** (the default), **Dark**, or **System**. Members can still change it at any time. Click **Save Settings** to apply.

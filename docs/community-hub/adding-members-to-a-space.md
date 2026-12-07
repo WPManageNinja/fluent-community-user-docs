@@ -9,8 +9,8 @@ FluentCommunity makes it easy to build your audience inside each **Space**. Whet
 
 Before you start, make sure:
 
-- You are logged into your WordPress dashboard.
-- You have **Administrator** or **Moderator** privileges for the Space you want to manage.
+- You are logged in to your community.
+- You are a **Space Admin** of the Space you want to manage, or a community admin. Space Moderators can't add members, so they don't see the **Add Member** button.
 
 ::: tip Looking for roles instead?
 This guide covers *adding* people. To change someone's role or remove them from a Space, see [Assigning User Roles](/assigning-user-roles).
@@ -31,7 +31,7 @@ To start managing your community, you first need to access the dedicated member 
 
 Here, you will see a list of everyone currently in the Space. You can use the search bar to quickly find existing members, and you can easily see each person's role (like Admin or Moderator) displayed directly under their name.
 
-Use the sort dropdown above the list to choose a field **Joining Date**, **Last Activity**, or **Name**. Then click the direction arrow next to it to flip between ascending and descending. For example, switch **Joining Date** to ascending to surface your longest-standing members first. Your choice is saved and restored the next time you open this list.
+Use the sort dropdown above the list to choose a field: **Joining Date**, **Last Activity**, or **Display Name**. Then click the direction arrow next to it to flip between ascending and descending. For example, switch **Joining Date** to ascending to surface your longest-standing members first. Your choice is saved and restored the next time you open this list.
 
 > [!Note]
 > For a course-type Space, this same tab is labeled **Students** and offers the identical sort-and-direction control.
@@ -41,14 +41,14 @@ Use the sort dropdown above the list to choose a field **Joining Date**, **Last 
 
 ## Step 2: Add New Members
 
-Click the **Add Member** button to open the invitation menu. From here, you can choose one of the following four tabs based on your needs. Adding an existing user is free. Bulk import, CSV import, and CRM Tag require FluentCommunity Pro.
+Click the **Add Member** button to open the invitation menu. From here, you can choose one of the following four tabs based on your needs. Adding one existing user at a time is free. Adding several users at once, bulk import, CSV import, and CRM Tag require FluentCommunity Pro. The **CRM Tag** tab only appears when FluentCRM is active on your site.
 
 ### Method A: WP Users (Add Existing Site Users)
 
 This is the perfect method if the person you want to add already has an account on your WordPress website.
 
 1. Click the **WP Users** tab.
-2. Search for the user's name or email in the **Users** field.
+2. Search for the user's name or email in the **Users** field. You can select more than one user (Pro). If you type an email that isn't registered yet, you can click **Send Email Invitation** instead (Pro).
 3. Select the **Membership Role** you want to give them (e.g., Member, Moderator, or Admin).
 4. Click **Add as member**.
 
@@ -73,7 +73,7 @@ All users imported using this method will automatically be added with the standa
 If you have an external directory of users you want to enroll (such as a spreadsheet exported from another platform), you can add them all simultaneously via a CSV upload.
 
 1. Click the **CSV Import** tab at the top of the Add Member sliding panel.
-2. Upload your file. Once processed, the panel displays the file name along with the total count of recognized contacts.
+2. Upload your file (columns: Name, Email, Username). You can click **Sample CSV** to download a template. Once processed, the panel displays the file name along with the total count of recognized contacts.
 3. Review the data preview columns underneath to ensure they map correctly — **Name**, **Email**, and **Username**.
 4. Configure your user account creation settings using the onboarding options:
 
@@ -89,8 +89,8 @@ If you have an external directory of users you want to enroll (such as a spreads
 If you use [FluentCRM](/managing-access-with-fluentcrm-tags), you can automatically pull in contacts based on the tags they have in your CRM.
 
 1. Click the **CRM Tag** tab.
-2. Select the specific FluentCRM Tag from the dropdown menu (e.g., "Subscriber" or "VIP").
-3. If these contacts do not have user accounts on your website yet, check the box that says **Create WordPress accounts for contacts without an existing account**.
-4. Click **Add Members**.
+2. Select the specific tag in the **FluentCRM Tag** dropdown (e.g., "Subscriber" or "VIP").
+3. If these contacts do not have user accounts on your website yet, check the box that says **Create WordPress accounts for contacts without an existing account**. You can also check **Send default WordPress welcome email for new users**.
+4. Click **Add Members**. All contacts with the tag are added with the **Member** role.
 
 ![Adding members by FluentCRM tag](/images/community-hub/adding-members-to-a-space/add-member-7-scaled.webp)

@@ -5,7 +5,7 @@ description: Walk through the FluentCommunity Setup Wizard — name your communi
 
 # The Setup Wizard
 
-After activating FluentCommunity for the first time, you will be automatically guided through our quick Setup Wizard. This simple 3-step process is the easiest and fastest way to configure the essential settings for your new community.
+After activating FluentCommunity, open the **FluentCommunity** menu in your WordPress admin and you will be guided through our quick Setup Wizard. It appears until you complete it once. This simple 3-step process is the easiest and fastest way to configure the essential settings for your new community.
 
 Don't worry, you can change any of these settings later!
 
@@ -42,11 +42,14 @@ This final step helps you configure your community's privacy and enable powerful
 
 * **Who can access your portal:** This is a crucial privacy setting. You can choose:
     * **Everyone (public):** Anyone can visit your community and see public content.
-    * **Logged-in users only:** This makes your community private. Only registered members can access it.
-* **Integrated Marketing Automation:** Check this box to enable a deep integration with FluentCRM. This allows you to run powerful automations, send onboarding emails, and segment your members.
-* **Reliable Email delivery with FluentSMTP:** Check this box to ensure your community's emails (like notifications, password resets, etc.) are delivered reliably. We highly recommend using the free FluentSMTP plugin to connect your site to a dedicated email service.
-* **Get Feature Update via email:** Enter your name and email to subscribe to our newsletter. We'll send you helpful tips, tricks, and news about new features to help you grow your community.
-* **Help improve the product...:** Check this box to help us make FluentCommunity better by sharing non-sensitive usage data.
+    * **Only Logged In Users:** This makes your community private. Only registered members can access it.
+* **Integrated Marketing Automation:** Check this box to install FluentCRM. This allows you to run powerful automations, send onboarding emails, and segment your members.
+* **Reliable Email delivery with FluentSMTP:** Check this box to install FluentSMTP and make sure your community's emails (like notifications, password resets, etc.) are delivered reliably. We highly recommend using the free FluentSMTP plugin to connect your site to a dedicated email service.
+* **Monetize your courses and spaces with FluentCart:** Check this box to install FluentCart, so you can sell access to courses and spaces.
+* **Get Feature Updates via email:** Enter your name and email and keep **Subscribe to feature updates email newsletter** checked to get helpful tips, tricks, and news about new features to help you grow your community.
+* **Help to improve the product...:** Check this box to help us make FluentCommunity better by sharing non-sensitive data like member and space counts.
+
+The FluentCRM, FluentSMTP and FluentCart boxes are checked by default and only appear when that plugin isn't already installed. Uncheck any plugin you don't want installed.
 
 Click **Save & Finish** to complete the setup.
 

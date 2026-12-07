@@ -27,7 +27,7 @@ Open the Space you want to monetize, click the **three-dot** button in the top-r
 
 ![Space Settings option in the three-dot menu of a Space](/images/monetization/monetizing-your-spaces/Space-1-scaled.webp)
 
-Set **Privacy** to **Private** and select **Custom Lock Screen**. The **Custom Lock Screen** option only appears once privacy is set to **Private**. With that in place, click the **Lock Screen** option in the top menu.
+Set **Privacy** to **Private** and, under **Lock Screen Type**, select **Custom Lock Screen**, then save. The **Lock Screen Type** options only appear once privacy is set to **Private**. With that in place, click the **Lock Screen** option in the top menu.
 
 ![Space privacy set to Private with Custom Lock Screen selected](/images/monetization/monetizing-your-spaces/Space-2-scaled.webp)
 
@@ -51,14 +51,14 @@ In Fluent Forms, create a new payment form with the fields you need plus a [**Pa
 > **✨ Note:**
 > To use the FluentCommunity Integration Feed, first [activate the FluentCommunity module](/connecting-with-fluent-forms) in Fluent Forms.
 
-Open the form's **Settings & Integration** tab, choose **Configure Integration** from the left sidebar, click **Add New Integration**, and select **FluentCommunity Integration Feed**.
+Open the form's **Settings & Integration** tab, choose **Configure Integration** from the left sidebar, click **Add New Integration**, and select **FluentCommunity Integration**.
 
 ![Adding a new FluentCommunity Integration Feed in Fluent Forms](/images/monetization/monetizing-your-spaces/FFIntegration-1-scaled.webp)
 
 Now map the fields for your feed:
 
 * **Name:** A label for the feed so you can identify it later.
-* **Select Space or Course to Enroll:** Pick the Space members should be added to. Both Secret Spaces and Secret Courses appear in this list as well.
+* **Select Spaces or Courses to Enroll:** Pick the Space members should be added to. You can pick more than one, and Secret Spaces and Courses appear in this list as well.
 
 **Map Fields**
 
@@ -66,14 +66,14 @@ Now map the fields for your feed:
 
 **For New Users Outside WordPress**
 
-* **Full Name:** Map the name field for new users. Shortcodes are supported here.
-* **Password:** Map a password field so users can set a login password for your community. Shortcodes work here too.
+* **Full Name (Only for new users):** Map the name field for new users. Shortcodes are supported here.
+* **Password (Only for new users):** Map a password field so users can set a login password for your community. Shortcodes work here too. Leave it empty to auto-generate a password.
 
 **Additional Options**
 
-* **Allow the user to login automatically after form submission:** Logs users in immediately after they submit the form.
-* **Send Welcome Emails:** Sends WordPress's default welcome email to new users after registration.
-* **Conditional Logic:** Apply conditions to control when this feed runs, for more targeted enrollment.
+* **Allow the user login automatically after Form submission:** Logs new users in immediately after they submit the form.
+* **Send default WordPress welcome email to user after registration:** Sends WordPress's default welcome email to new users after registration.
+* **Conditional Logics:** Apply conditions to control when this feed runs, for more targeted enrollment.
 
 Click **Save Feed** to store your configuration.
 

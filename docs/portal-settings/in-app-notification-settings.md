@@ -43,7 +43,7 @@ To clear a single notification without opening it, move your mouse over the row 
 
 ## The Tabs
 
-The panel splits alerts into **Recent**, **Mentions**, and **Following**, plus an **Unread** filter in the panel header that narrows any of them down to what's new, so members can cut through the noise.
+The panel splits alerts into four tabs, **Recent**, **Unread**, **Mentions**, and **Following**, so members can cut through the noise.
 
 ### Recent
 
@@ -51,9 +51,9 @@ The default view: everything, newest first, read and unread together. This is th
 
 ### Unread
 
-Turn on the **Unread** filter in the panel header to hide everything you've already opened, leaving just what's new. 
+Click the **Unread** tab to hide everything you've already opened, leaving just what's new. 
 
-Once you've caught up, this view empties out, which makes it the fastest way to work through a backlog without re-reading things you've already handled. Turn it off to bring back the full list.
+Once you've caught up, this view empties out, which makes it the fastest way to work through a backlog without re-reading things you've already handled. Click **Recent** to bring back the full list.
 
 ![The Notification Center filtered to unread notifications only](/images/portal-settings/in-app-notification-settings/notifications-unread-tab.webp)
 
@@ -110,13 +110,16 @@ These apply across every space and group the member belongs to. Each event is a 
 | Someone replies to my comment | ✓ | ✓ |
 | Someone mentions me | ✓ | ✓ |
 | Someone also comments on a post I commented on | | ✓ |
-| Weekly digest | ✓ | |
+| Weekly digest on *(day)* | ✓ | |
+| An admin sends an announcement | ✓ | |
+
+The weekly digest row names the day the digest goes out. The **An admin sends an announcement** row appears only when **Email Announcement on Post** is turned on in [Email Settings](/customizing-email-templates-(pro)). If a member unchecks it, they can use **Choose spaces** to keep announcement emails from selected spaces only, or **Turn on again** to get them from every space. The **Someone also comments on a post I commented on** row is push-only, so it only shows when push notifications are set up.
 
 The **Push** column only appears once [Push Notifications with Firebase (Pro)](./push-notifications-with-firebase.md) is set up and enabled for the community — until then, members see the **Email** column alone. It's how members personalize their own push notifications.
 
 An administrator sets the community-wide push defaults while configuring FluentNotify, those defaults apply to every member who hasn't made their own choice yet. The moment a member changes a Push checkbox here for themselves, their choice takes over and the community default no longer applies to that event for them.
 
-Below the table, **Email sending frequency for one-to-one messages** sets how often unread direct-message emails go out: **Hourly**, **Daily**, **Weekly**, or **Disable**. 
+Below the table, **Email sending frequency for one-to-one messages** sets how often unread direct-message emails go out: **Community Default**, **Hourly**, **Daily**, **Weekly**, or **Disable**. 
 
 This option only appears when email notifications for one-to-one messages are enabled in the messaging settings. See [Direct Messaging (Pro)](/direct-messaging-(pro)) documentation.
 
@@ -124,18 +127,20 @@ This option only appears when email notifications for one-to-one messages are en
 
 ### New Posts Notifications
 
-Below the global options, **New Posts Notifications** lets members subscribe to new posts **per space**, rather than all-or-nothing. Spaces are listed in a **Space / Notification** table, grouped by space group, with a dropdown on each row:
+Below the global options, **New Posts Notifications** lets members subscribe to new posts **per space**, rather than all-or-nothing. Spaces are listed in a **Space / Email me about** table, grouped by space group, with a dropdown on each row:
 
 | Option | What the member receives |
 | :--- | :--- |
-| **Email Disabled** | No email for new posts in that space. |
-| **Notify only for Admin Posts** | Email only when an admin posts in that space. |
-| **Notify for all posts** | Email for every new post in that space. |
+| **No new-post emails** | No email for new posts in that space. |
+| **Posts by space admins** | Email only when a space admin posts in that space. |
+| **All new posts** | Email for every new post in that space. |
+
+To change every space at once, use the **Set all spaces** dropdown above the table.
 
 Click **Save Changes** to apply.
 
 > [!Tip]
-> Members who find a busy space noisy don't have to mute the whole community, switching that one space to **Notify only for Admin Posts** keeps announcements coming while dropping the day-to-day chatter.
+> Members who find a busy space noisy don't have to mute the whole community, switching that one space to **Posts by space admins** keeps announcements coming while dropping the day-to-day chatter.
 
 ![The New Posts Notifications table](/images/portal-settings/in-app-notification-settings/new-posts-notifications.webp)
 
@@ -144,7 +149,7 @@ Click **Save Changes** to apply.
 
 If your address is connected through [FluentCRM](/connecting-with-fluentcrm) and gets marked **Bounced**, **Complained**, or **Spammed**, FluentCommunity pauses notification emails to that address and shows its status right here on this screen.
 
-Click **Re-confirm My Email Address** to send yourself a fresh double opt-in email. Confirming it clears the flag and notification emails resume.
+Click **Re-confirm my email address** to send yourself a fresh double opt-in email. Confirming it clears the flag and notification emails resume.
 
 > [!Note]
 > These preferences are the member's own. Administrators set the community-wide defaults and choose which emails exist at all. See [Connecting with FluentSMTP](/connecting-with-fluentsmtp) for the sending setup and [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)) for branding those messages.

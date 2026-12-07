@@ -47,11 +47,19 @@ Once your app is created, Pusher generates a set of unique security keys. You'll
 
 Now plug your Pusher credentials into your community settings to bring your chat to life.
 
+::: tip
+Real-time chat settings require [FluentCommunity Pro](/installation-&-activation) and the **FluentCommunity Chat** add-on.
+:::
+
 1.  Go to your WordPress dashboard and navigate to **FluentCommunity > Settings**.
-2.  Click **Features & Addons** in the left sidebar, locate the [Group Chat module](/using-group-chat-(pro)), and click the **Messaging Settings** button.
-3.  Find the **Enable Real-Time Messaging** toggle and switch it **On**.
-4.  From the driver dropdown menu, select **Pusher**.
+2.  Click **Features & Addons** in the left sidebar, scroll to **Recommended Plugins and Addons**, find **FluentCommunity Chat** (see [Group Chat](/using-group-chat-(pro))), and click the **Messaging Settings** button.
+3.  Under **Real-time Chat**, check **Enable Real-time Chat**.
+4.  Under **Socket Provider**, select **Pusher**.
 5.  Paste your **App ID**, **App Key**, **App Secret**, and **Cluster** into their matching fields.
-6.  Click the **Save Settings** button at the bottom of the screen.
+6.  Click the **Save Settings** button at the bottom of the panel.
 
 ![The FluentCommunity messaging settings with Pusher selected as the driver](/images/integrations/connecting-with-pusher/pusher-realtime-chat-5-scaled.webp)
+
+::: info
+The **Socket Provider** list also has a **Custom** option for a self-hosted, Pusher-compatible server such as Soketi. It adds **Host**, **Port**, and **Scheme** fields. If your socket settings are defined in `wp-config.php`, the panel shows a notice and the credential fields can't be changed there.
+:::

@@ -9,7 +9,7 @@ By default, FluentCommunity stores all uploaded files—such as images in posts,
 
 ## How Local Server Storage Works
 
-When a user uploads a file, it is saved into your WordPress site's `wp-content/uploads` directory. This is the simplest storage method and requires no extra configuration to get started.
+When a user uploads a file, it is saved into the `fluent-community` folder inside your WordPress site's `wp-content/uploads` directory. This is the simplest storage method and requires no extra configuration to get started.
 
 **Advantages:**
 * **Zero-Configuration:** It works out of the box as soon as you install FluentCommunity.
@@ -28,4 +28,4 @@ Local server storage is a perfect solution for:
 * Sites with generous hosting plans that offer plenty of storage space and bandwidth.
 
 > **✨ Note:**
-> For larger, media-heavy communities, we highly recommend connecting to a dedicated third-party storage provider like Amazon S3 or Cloudflare R2 to optimize performance and save server space. These options are covered in the following guides.
+> For larger, media-heavy communities, we highly recommend connecting to a dedicated third-party storage provider like Amazon S3 or Cloudflare R2 to optimize performance and save server space. Cloud storage requires FluentCommunity Pro. These options are covered in the following guides.

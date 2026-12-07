@@ -19,7 +19,9 @@ The sitemap is generated and updated automatically by FluentCommunity, so no man
 
 1.  Navigate to **FluentCommunity → Settings**.
 2.  Click the **Tools** tab.
-3.  Open the **Sitemap Configuration** page.
+3.  Find the **Sitemap Configuration** section. It shows your **Sitemap URL**.
+
+Without Pro, this section shows an upgrade notice instead. If your portal is not public, it says no sitemap entry will be generated.
 
 ![The Sitemap Configuration page under Tools](/images/portal-settings/sitemaps-and-seo/fluentcommunity-sitemap-scaled.webp)
 
@@ -27,21 +29,21 @@ The sitemap is generated and updated automatically by FluentCommunity, so no man
 
 To protect your members' privacy, the sitemap includes only public-facing content:
 
-* **Public Spaces**
-* **Public Courses (Pro)**
+* **Spaces** set to **Public** or **Private** (only the Space's landing page is listed, not the posts inside a private Space)
+* **Courses** set to **Public** or **Private** (the course landing page)
+* **Lessons** of published, public courses
 * **Public Posts & Discussions**
-* **Public Space Pages (Pro)** — published pages set to *Everyone who can view the space*, inside public Spaces. See [Space Pages (Pro)](/space-pages-(pro)).
-* **Member Profiles** (only if the member's profile visibility is set to public)
+* **Public Space Pages** — published pages set to *Everyone who can view the space*, inside public Spaces. See [Space Pages (Pro)](/space-pages-(pro)).
 
 > [!Note]
-> All Private and Secret content is automatically excluded from the sitemap to protect your members and any sensitive data.
+> Secret Spaces and courses, and the posts inside private Spaces, are automatically excluded from the sitemap. Member profiles are never listed, and profile pages tell search engines not to index them.
 
 ### How It Works
 
 FluentCommunity generates a standard XML file at a dedicated URL, which looks something like this:
 
 ```
-https://yourdomain.com/portal/site-map/index.xml
+https://yourdomain.com/portal/site-maps/index.xml
 ```
 
 This URL is fully compatible with all major search engines and SEO tools.
@@ -51,6 +53,7 @@ This URL is fully compatible with all major search engines and SEO tools.
 Once the sitemap is generated, you can use its URL in a few ways:
 
 * **Submit to search engines:** Copy the sitemap URL and submit it directly to Google Search Console and Bing Webmaster Tools.
+* **Default WordPress sitemap:** If you use the sitemap built into WordPress, your community sitemap is included in it automatically.
 * **Use with SEO plugins:** If you use Rank Math or Yoast SEO, find the setting for **Additional Sitemaps** or **External Sitemaps** and paste your FluentCommunity sitemap URL there. This tells your SEO plugin to include your community content in its main index.
 
 > **Troubleshooting:**
@@ -90,12 +93,12 @@ For your community content to be indexed, your portal must be publicly accessibl
 
 ### Make Your Portal Public
 
-Go to the **FluentCommunity Dashboard** and scroll down to [**Portal Access Settings**](/portal-access-settings). Under Portal Access, select the **Everyone** option. Once your portal is public, your sitemap becomes active and your site is ready to be indexed by search engines.
+Go to **Portal Settings → General** and scroll down to [**Portal Access Settings**](/portal-access-settings). Under Portal Access, select the **Everyone** option. Once your portal is public, your sitemap becomes active and your site is ready to be indexed by search engines.
 
 ![Setting Portal Access to Everyone](/images/portal-settings/sitemaps-and-seo/XML-sitemap-01-scaled.webp)
 
 ### Configure the Sitemap
 
-Navigate to the **Tools** section under **Portal Settings**. Here you'll see that your portal's sitemap is already created and configured automatically. You can view it from the **Sitemap URL**, which is now ready and easily indexable by Google.
+Navigate to the **Tools** section under **Portal Settings**. Here you'll see that your portal's sitemap is already created and configured automatically (FluentCommunity Pro). You can view it from the **Sitemap URL**, which is now ready and easily indexable by Google.
 
 ![The automatically created sitemap and its URL](/images/portal-settings/sitemaps-and-seo/sitemap-created-02-scaled.webp)

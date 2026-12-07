@@ -32,7 +32,7 @@ Activate the badge framework from your administrator settings dashboard to start
 
 Once you enable the module, you can build out your community's active badge directory using the configuration modal:
 
-1. Click the **Add New** button at the top right of the **User Badge Settings** drawer.
+1. Click the **Add New** button next to the **User Badges** heading in the **User Badge Settings** drawer. The **Edit Badge** popup opens.
 2. Configure the following custom badge parameters:
    * **Title:** Enter the public name of the badge (e.g., *Admin*, *Dev*, *Marketer*, or *Super Active*).
    * **Badge Graphic / Icon:** Click the icon box next to the title field to select your badge visual. A popover window will appear with four tabs for selecting or uploading your design:
@@ -40,12 +40,12 @@ Once you enable the module, you can build out your community's active badge dire
      * **Shape:** Choose from a library of pre-made geometric vector outlines.
      * **Custom SVG:** Paste raw **SVG** code elements for crisp rendering of complex custom logos.
      * **Custom Image:** Upload local raster image files directly from your computer.
-   * **Show Label on Badge:** Check this box if you want the written title text to display directly inside the stylized capsule layout.
-   * **Color & Background Color:** Click the color picker box to customize the precise text color and background block fill using the color field or the hex preset swatches.
+   * **Show Label on Badge:** Checked by default. Keep it checked if you want the written title text to display directly inside the stylized capsule layout.
+   * **Color & Background Color:** Shown only while **Show Label on Badge** is checked. Click the color picker box to customize the precise text color and background block fill using the color field or the hex preset swatches.
 ::: tip
 Leave these color parameters empty if you prefer the badge to automatically inherit clean default UI styling.
 :::
-3. Click **Save** to add the reward to your permanent inventory list.
+3. Click **Save**. The badge is saved to your list right away.
 
 ![Custom Badge](/images/gamification/creating-assign-badges/emoji-3.webp)
 
@@ -61,14 +61,16 @@ Manage your existing badge catalog directly from your master inventory table:
 
 ## Assigning Badges to Members
 
-Currently, badges are assigned manually by administrators through the member management interface.
+Badges are assigned manually by community administrators from the member's profile.
 
 1. Go to the **Members** tab in your community navigation.
 2. Select the specific member you wish to recognize to open their **Profile → My Profile** .
 3. Scroll down to the **Admin Actions** section.
 4. Locate the **Profile Badges** dropdown menu.
-5. Select the desired badge from your created list.
+5. Select one or more badges from your created list.
 6. Click **Save Changes** at the bottom of the page.
+
+> **💡 Tip:** For a quicker route, open the member's profile and use the **Quick Actions** card (visible only to admins). Next to **Badges**, click **Add** to give a badge, or click the **x** on a badge to remove it.
 
 > **💡 Tip:** Assigned badges are updated in real-time. Once saved, the badge will immediately appear on the member's profile card, highlighting their status to the rest of the community.
 

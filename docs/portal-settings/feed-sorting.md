@@ -15,9 +15,9 @@ The setting below is the **portal-wide default** for your whole community. Indiv
 
 ## Customize the Feed Sorting
 
-To customize how posts are sorted, go to your **FluentCommunity Dashboard**. From the left sidebar, select **Portal Settings** and click on the **Customization** section.
+To customize how posts are sorted, go to your **FluentCommunity Dashboard**. From the left sidebar, select **Portal Settings** and click on the **Customizations** section.
 
-Now, scroll down until you find the **Feed Sorting** option. Here, you can choose which sorting options you want to enable for your community feed.
+Now, scroll down to the **Feed & Posts** section. Here, you can choose how your community feed is sorted.
 
 ### Default Feed Sort By
 
@@ -31,7 +31,7 @@ From the dropdown menu, select the default sorting option you'd like to apply. A
 - **Alphabetical**: Organizes posts by title in A-Z order.
 - **Unanswered**: Shows posts with no replies or engagement.
 
-If you want to **disable** the feed sorting feature for your community, simply check the box next to **Disable Feed Sort By Option**.
+If you want to **disable** the feed sorting feature for your community, simply check the box next to **Disable Feed Sort By Options**. Everyone then sees the default sort and cannot change it.
 
 Once you're done, click the **Save Settings** button to apply the changes.
 
@@ -39,7 +39,7 @@ Once you're done, click the **Save Settings** button to apply the changes.
 
 ## Sorting Spaces and Courses
 
-Spaces and courses have their own sort settings in the same **Customization** section. You can pick the **default sort** members see on the Spaces and Courses listings, and turn the sort dropdown **off** to lock everyone to one order. 
+Spaces and courses have their own sort settings in the same **Customizations** section, under **Members, Spaces & Courses**. Use **Default Spaces Sort By** and **Default Courses Sort By** to pick the order members see (**Featured Order**, **Alphabetical**, **Latest Spaces** or **Latest Courses**, and **Oldest Spaces** or **Oldest Courses**). Check **Disable Spaces Sort By Options** or **Disable Courses Sort By Options** to lock everyone to that order. 
 
 To set a custom order by drag and drop, see [Re-arranging Spaces & Courses](/rearranging-spaces-&-courses).
 
@@ -53,6 +53,6 @@ That's it.
 
 ## Reviewing Unlisted Posts (Pro)
 
-Moderators and admins get one more option in the same **Sort by** dropdown: **Unlisted**. Selecting it filters the feed down to only unlisted posts the ones hidden from regular feeds and listings. 
+Moderators and admins get a second group in the same dropdown, under **Sort by**: **Visibility**. It has **All**, **Published**, **Unlisted**, **In Review**, and **Scheduled**. Pick **Unlisted** to filter the feed down to only unlisted posts, the ones hidden from regular feeds and listings, so you can review them all in one place. Members also get this filter on their own profile, for their own posts.
 
-So, you can review them all in one place. The active sort shows an "(Unlisted)" tag next to the field name (for example, "Latest (Unlisted)"), and FluentCommunity remembers this choice for the next time you open that feed. See [Content Moderation](/content-moderation) for the full moderator workflow.
+The active filter shows next to the sort name (for example, "Latest (Unlisted)"), and FluentCommunity remembers this choice for the next time you open that feed. See [Content Moderation](/content-moderation) for the full moderator workflow.

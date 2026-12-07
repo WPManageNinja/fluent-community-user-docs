@@ -43,7 +43,7 @@ Ask the user for each item. Do not assume.
 1. **Title** — becomes the `# H1` and the sidebar label. Record as `TITLE`.
 2. **Section folder** — show the options and pick one:
    ```bash
-   ls docs/    # community-hub, courses-&-learning-(pro), files-&-media-storage,
+   ls docs/    # community-hub, courses-&-learning, files-&-media-storage,
                # for-developers, gamification-(pro), getting-started, help-&-resources,
                # integrations, migration, monetization, portal-settings
    ```

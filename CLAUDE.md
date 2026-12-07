@@ -49,7 +49,7 @@ For a full pass over those, use the `audit-fluentcommunity-docs` skill.
 
 ## Structure & conventions
 
-- **Content lives in `docs/`** (`srcDir: 'docs'`), organized into category folders that mirror the sidebar sections: `getting-started/`, `community-hub/`, `courses-&-learning-(pro)/`, `gamification-(pro)/`, `files-&-media-storage/`, `portal-settings/`, `monetization/`, `integrations/`, `migration/`, `help-&-resources/`, `for-developers/`.
+- **Content lives in `docs/`** (`srcDir: 'docs'`), organized into category folders that mirror the sidebar sections: `getting-started/`, `community-hub/`, `courses-&-learning/`, `gamification-(pro)/`, `files-&-media-storage/`, `portal-settings/`, `monetization/`, `integrations/`, `migration/`, `help-&-resources/`, `for-developers/`.
 - **File naming is significant.** Article filenames are kebab-case and deliberately preserve `&`, `(`, `)`, and spaces-as-hyphens to match the sidebar `link` values exactly (e.g. `add-custom-links-(pro).md`, `space-settings-&-privacy.md`). `cleanUrls: true` means links omit the `.md` extension. A page's URL is `/<folder>/<filename-without-.md>`.
 - **The sidebar is hand-maintained** in `.vitepress/config.mts` (the `themeConfig.sidebar` array). Adding a new article is a two-step task: create the `.md` file AND add a matching `{ text, link }` entry under the correct section. A file with no sidebar entry is effectively orphaned. Nested sub-sections use `collapsed: true`.
 - **Frontmatter** on each article is `title` + `description` (the description feeds SEO/meta). The homepage `docs/index.md` uses `layout: home` with `hero`/`features` blocks.

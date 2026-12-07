@@ -21,7 +21,11 @@ Create a **complete backup** of your WordPress files and database before running
 | Group Members | Space Members |
 | Group Activity / Posts | Space Feed Posts |
 | Comments & Reactions | Comments & Reactions |
-| Avatars (avatar-based profile pictures) | Profile Pictures |
+| General activity (outside groups) | Main Community Feed |
+| Favorites | Likes |
+| Group privacy (Public, Private, Hidden) | Space privacy (Public, Private, Secret) |
+| Group avatars and cover images | Space logos and cover photos |
+| Uploaded profile pictures and cover photos | Profile pictures and cover photos |
 
 ## What Does NOT Get Migrated
 
@@ -29,16 +33,15 @@ Create a **complete backup** of your WordPress files and database before running
 - Member connections (friends list)
 - bbPress forum data
 - Custom profile types and field data
-- Uploaded profile pictures and space cover images *(avatar-based images do migrate)*
 - BuddyPress theme settings and configurations
 - Data from third-party BuddyPress add-ons
 
 
 ## Manage Migration Settings
 
-To migrate your BuddyPress data into FluentCommunity, start by navigating to your FluentCommunity portal on the front end. Click the **Settings** button in the bottom-right corner of the screen.
+To migrate your BuddyPress data into FluentCommunity, start by navigating to your FluentCommunity portal on the front end. Click **Settings** at the bottom of the left sidebar.
 
-In the settings menu, select **Manage Migration** from the left sidebar. You will find the **Migrate Data from Other Plugins** section with the **BuddyPress Module** option. Click on it to initiate the migration process.
+In the settings menu, select **Manage Migrations** from the left sidebar. This menu item appears only while BuddyPress is active, and only for WordPress administrators. You will find the **Migrate Data from other plugins** section with the **BuddyPress** card. Click on it to initiate the migration process.
 
 ![Manage Migration settings and BuddyPress Module](/images/migration/buddypress/buddypress-migration-1.webp)
 
@@ -49,11 +52,13 @@ Once you access the BuddyPress Module, you will see the migration options and th
 1. **Groups to Spaces**: BuddyPress Groups will be added to FluentCommunity as Spaces.
 2. **Members Migration**: All Group Members in BuddyPress will automatically become members of the corresponding Spaces in FluentCommunity. All BuddyPress Members will be imported into FluentCommunity.
 3. **Posts and Interactions**: All Posts from BuddyPress will be migrated to FluentCommunity. Comments and reactions associated with these posts will also be migrated.
-4. **Profile Pictures and Avatars**: Uploaded profile and space pictures will **not** migrate. However, if a profile includes an avatar as the profile picture, it will migrate successfully.
+4. **Profile Pictures and Cover Photos**: Uploaded profile pictures, member cover photos, group avatars and group cover images stored on your server are copied over. Gravatar images are not copied.
 
 ## Start the Migration
 
-On the migration screen, you can map BuddyPress Groups to specific existing Spaces in FluentCommunity. Mapped groups will appear under the designated Space after migration.
+On the migration screen, choose a **FluentCommunity Menu Group** (space group) for each BuddyPress group. Each group becomes a new Space with the same name, created under the menu group you pick. Choose **No Menu Group** to leave it ungrouped.
+
+If you ran the migration before, you can check **Restart Migration** to start again instead of continuing from the last stage. With it checked, you can also check **Delete Current Data** and type `DELETE` to remove all current FluentCommunity data first.
 
 When ready, click **Start Migrating Data** to begin. FluentCommunity will copy all your BuddyPress data across with just a few clicks.
 
@@ -74,7 +79,7 @@ All posts, reactions, and comments have been successfully migrated from BuddyPre
 
 ### Space Preview
 
-All BuddyPress Groups have been migrated to the Spaces section of FluentCommunity. Groups you mapped to specific Spaces during setup will appear under those designated Spaces.
+All BuddyPress Groups have been migrated to the Spaces section of FluentCommunity, under the menu groups you chose during setup.
 
 ![Space preview after migration](/images/migration/buddypress/buddypress-migration-5.webp)
 

@@ -37,7 +37,7 @@ Click **Settings** to configure your subscription payment plans. For a full brea
 
 ![General settings for the Paymattic subscription field](/images/monetization/collecting-recurring-payments/3.-General-settings-of-subscription-field.webp)
 
-With the subscription field set up, open the **Integrations** tab, expand the **Add New Integration** dropdown, and add the **FluentCommunity Integration**.
+With the subscription field set up, open the **Integrations** tab, expand the **Add New Integration** dropdown, and add the **Fluent Community Integration**.
 
 ![Adding the FluentCommunity Integration to a Paymattic subscription form](/images/monetization/collecting-recurring-payments/4.-Adding-Fluent-Community-Integration--scaled.webp)
 
@@ -48,12 +48,12 @@ A settings popup appears for configuring FluentCommunity. Here's what each optio
 * **Email Address:** Select the field to use as the user's email address.
 * **Full Name (Only for new users):** Use the `{input.customer_name}` shortcode via the **ShortCode Icon**.
 * **Password (Only for new users):** Set a fixed password for every new user, or leave it empty to auto-generate one per user.
-* **Allow the user login automatically after Form submission:** Logs the user into their Paymattic User Dashboard right after submitting.
-* **Send default WordPress welcome email to a user after registration:** Sends a welcome email with login details and a password-reset option.
+* **Allow the user login automatically after Form submission:** Logs new users in right after they submit the form.
+* **Send default WordPress welcome email to user after registration:** Sends a welcome email with login details and a password-reset option.
 * **Join/Enroll space/course on payment success only:** Enrolls users only after payment succeeds. Leave it unchecked and users get access without a successful payment.
 * **Remove from space/course if payment refunded:** Automatically removes users when a payment is refunded.
 * **Remove from space/course if subscription canceled:** Automatically removes users when they cancel a subscription.
-* **Enable conditional logic:** Set conditions on form submission. See the [Paymattic conditional logic guide](https://paymattic.com/docs/how-to-use-conditional-logic-in-form-fields-with-paymattic/); this feature requires the [Paymattic Pro plugin](https://paymattic.com/docs/how-to-install-and-activate-paymattic-in-wordpress/#1-toc-title).
+* **Conditional Logics:** Set conditions on form submission. See the [Paymattic conditional logic guide](https://paymattic.com/docs/how-to-use-conditional-logic-in-form-fields-with-paymattic/); this feature requires the [Paymattic Pro plugin](https://paymattic.com/docs/how-to-install-and-activate-paymattic-in-wordpress/#1-toc-title).
 
 Once configured, click **Create FluentCommunity Feed** to add the feed.
 

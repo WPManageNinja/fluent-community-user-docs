@@ -11,11 +11,11 @@ This guide will walk you through the easy steps to set up Amazon S3 with FluentC
 
 ## Steps to Configure Amazon S3
 
-First, navigate to the **Settings** of your FluentCommunity. From the left sidebar, click on **Features & Addons**, then select [**Media Module**](/the-media-module) **Settings**.
+First, navigate to the **Settings** of your FluentCommunity. From the left sidebar, click on **Features & Addons**, then click the **Configure** button next to [**Media Module**](/the-media-module).
 
 ![The Features & Addons section with the Media Module settings](/images/files-media-storage/connecting-amazon-s3/Features-and-Addons-01-scaled.webp)
 
-Next, you'll see all the available cloud storage options. Click on **Amazon S3** from the menu, and the required fields to connect FluentCommunity with Amazon S3 will appear.
+Next, you'll see all the available storage options under **Storage Location**. Click on **Amazon S3**, and the required fields to connect FluentCommunity with Amazon S3 will appear.
 
 To set up the connection, you'll need the following credentials:
 
@@ -27,7 +27,7 @@ To set up the connection, you'll need the following credentials:
 
 - Amazon S3 Location
 
-- Bucket Sub Folder (Optional)
+- Bucket Sub-Folder (Optional)
 
 You can find these credentials in your Amazon S3 account. In the next section, we'll walk you through how to retrieve them step by step.
 
@@ -147,7 +147,7 @@ Now, go to the FluentCommunity Media Storage Settings and select **Amazon S3**. 
 
 - Amazon S3 Location: Select the region from the dropdown that matches the one you used when creating your bucket.
 
-- Bucket Sub Folder (Optional): If you created a subfolder for file uploads, provide its name. Otherwise, leave it empty.
+- Bucket Sub-Folder (Optional): If you created a subfolder for file uploads, provide its name. Otherwise, leave it empty.
 
 Finally, click the **Save Settings** button. Your Amazon S3 will now be successfully connected with FluentCommunity, and all media files will be stored in Amazon S3.
 
@@ -171,7 +171,7 @@ Replace the placeholder values with your actual Amazon S3 credentials and inform
 
 #### Notes
 
-- If you use both methods, the wp-config.php settings will take precedence over the UI settings.
+- If you use both methods, the wp-config.php settings take precedence. The **Configure Media Storage** window then shows a notice that the settings are defined in wp-config.php and cannot be edited there.
 
 - The UI method is more user-friendly and doesn't require direct file access to your WordPress installation.
 
