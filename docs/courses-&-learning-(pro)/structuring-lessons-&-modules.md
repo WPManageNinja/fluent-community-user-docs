@@ -85,6 +85,25 @@ Once you are finished adding content to your lesson, click **Save**, then **Back
 
 ![The lesson content editor with a paragraph block and an embedded video](/images/course-and-learning/structure-course/add-content-to-your-lesson-6.webp)
 
+### Show a Featured Image on a Lesson
+
+A featured image gives a lesson without a video or other media a visual opening.
+
+1. In the lesson editor, open the **Lesson** tab on the right.
+2. Click **Set featured image** and choose your image.
+3. Tick **Show the featured image**.
+4. Click **Save**.
+
+![Screenshot of the lesson settings with arrows pointing at Set featured image and Show the featured image](/images/course-and-learning/structure-course/lesson-featured-image-setting.webp)
+
+The image appears below the lesson title only when the lesson has no media embed.
+
+### Lessons Without Content
+
+A lesson you haven't filled in yet shows the message **This lesson has no content yet.** As an admin, you can click **Add Content** there to start writing.
+
+![Screenshot of an empty lesson with an arrow pointing at the Add Content button](/images/course-and-learning/structure-course/lesson-empty-add-content.webp)
+
 > [!Note]
 > The section and lesson list students see on a course page is laid out more compactly on phones and small screens, so the module structure stays easy to scan while taking a course on mobile.
 
