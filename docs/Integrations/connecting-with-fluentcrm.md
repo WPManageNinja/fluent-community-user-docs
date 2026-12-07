@@ -53,10 +53,15 @@ A pop-up page will appear with all the popular pre-built funnel templates, where
 Go to **Community** from the left sidebar and all the Triggers for FluentCommunity will appear:
 
 - **Joined in a Space:** Automation starts when a user joins a Space in FluentCommunity.
-- **Enrolled in a Course:** Automation starts when a user enrolls in a Course in FluentCommunity.
+- **Enrolled in a course:** Automation starts when a user enrolls in a Course in FluentCommunity.
+- **Completed a course:** Automation starts when a student completes a Course.
+- **Section/Topic Completed:** Automation starts when a student completes a section of a Course. You can target specific sections.
+- **Lesson Completed:** Automation starts when a student completes a lesson. You can target specific lessons.
 - **User Level (Leaderboard) Upgraded (Pro):** Automation starts when a user upgrades to a level in the FluentCommunity leaderboard.
 - **Left from a Space (Pro):** Automation starts when a user leaves a Space in FluentCommunity.
-- **Unenrolled from a Course (Pro):** Automation starts when a user unenrolls from a Course in FluentCommunity.
+- **Unenrolled from a course (Pro):** Automation starts when a user unenrolls from a Course in FluentCommunity.
+
+The Course triggers appear only when the Course module is turned on.
 
 Once you select your desired Trigger, click the **Continue** button. You can also give a **Title** to your automation in the **Internal Label** field for easy referencing later — if you leave it blank, the title is set automatically based on your chosen trigger.
 
@@ -79,12 +84,16 @@ A pop-up page will appear with the primary Action blocks to choose from:
 - **Add to Space:** Choose the Space where users will be added once the automation starts.
 - **Change Space Membership Status:** Change a user's Space membership status (Active, Pending, or Blocked) when the automation starts.
 - **Remove from Space:** Select the Space the user will be removed from after the automation starts.
-- **Remove Courses:** Select the Course(s) the users will be removed from after the automation starts.
-- **Enroll to Course:** Choose the Course(s) where the users will be added once the automation starts.
 - **Add Badge To User:** Add [badges](/creating-&-assigning-badges) to the user profile of community members once the automation starts.
-- **Reset Course Progress (Pro):** Reset a contact's progress in the courses you select. The contact stays enrolled and starts again from the beginning. It only resets courses where the contact is a student.
+- **Remove Community Badge:** Remove selected badges from the member's profile.
+- **Add or Remove Verification Sign (Blue Badge) To User:** Add or remove the verified checkmark on the member's profile.
+- **Enroll to Courses:** Choose the Course(s) where the users will be added once the automation starts.
+- **Remove Courses:** Select the Course(s) the users will be removed from after the automation starts.
+- **Reset Course Progress:** Reset a contact's progress in the courses you select. The contact stays enrolled and starts again from the beginning. It only resets courses where the contact is a student.
 
-To find it, click the **Plus** icon, choose **Add Action / Goal**, and search for **course**. **Reset Course Progress** is listed under the **Community** group.
+The three Course actions appear only when the Course module is turned on.
+
+To find **Reset Course Progress**, click the **Plus** icon, choose **Add Action / Goal**, and search for **course**. **Reset Course Progress** is listed under the **Community** group.
 
 ![The FluentCRM action picker filtered to courses, with an arrow pointing at Reset Course Progress under the Community group](/images/integrations/connecting-with-fluentcrm/fluentcrm-reset-course-progress-action.webp)
 
@@ -96,15 +105,15 @@ Apart from the actions shown above, FluentCRM comes with many other actions. To 
 
 ## 2. All Contacts
 
-You can add or remove users directly from the **Contacts** of FluentCRM to the Spaces of FluentCommunity.
+You can add or remove users directly from the **Contacts** of FluentCRM to the Spaces and Courses of FluentCommunity. These bulk actions require [FluentCommunity Pro](/installation-&-activation), and they only apply to contacts who are registered users on your site.
 
 First, go to **All Contacts** under the **Contacts** section from the FluentCRM navbar.
 
-Select contacts either individually by clicking the checkboxes or all at once by clicking the icon before the Email column. Then, click the **Dropdown Arrow** of the **Select Action** field, and choose the desired action for FluentCommunity.
+Select contacts either individually by clicking the checkboxes or all at once by clicking the icon before the Email column. Then, click the **Dropdown Arrow** of the **Select Action** field, and choose the desired action for FluentCommunity. The FluentCommunity actions start with **[FluentCommunity]**: Add to Space, Remove from a Space, Add to Course, Remove from Course, Add Badge to Profile, and Remove Badge from Profile.
 
 ![Bulk action on All Contacts](/images/integrations/connecting-with-fluentcrm/9.-All-Contacts-Bulk-Action.webp)
 
-After selecting the desired action, select the **Space/Course** where you want to add or remove the contacts using the dropdown list. Finally, click the **Add to Selected Space** or **Add to Selected Course** button.
+After selecting the desired action, select the **Space/Course** where you want to add or remove the contacts using the dropdown list. Finally, click the matching button, such as **Add to selected Space** or **Add to selected Course**.
 
 ![Add to selected Space button](/images/integrations/connecting-with-fluentcrm/10.-Add-to-selected-Space-button-scaled.webp)
 
@@ -142,6 +151,11 @@ Click the **+ Add** button to start filtering. You will get two options for Flue
 This allows you to directly select specified Space/Course members to include or exclude as recipients using the dropdown arrow. You can add more filters by clicking **+ Add**, add filters against an existing filter by clicking **+ OR**, and delete any existing filter by clicking the **Trash** icon.
 
 ![Selecting recipients by Advanced Filter](/images/integrations/connecting-with-fluentcrm/12.-Selecting-Email-Campaigns-Recipients-by-Advanced-Filter.webp)
+
+## Community Data in FluentCRM
+
+- **Community tab on the contact profile:** In FluentCRM, each contact's profile has a **Community** section with a link to their community profile and the Spaces they belong to. Contacts who aren't registered site users show a notice instead.
+- **FluentCommunity smart codes (Pro):** FluentCRM's smart code list gets a **FluentCommunity** group to insert the contact's Space and course names in emails. Automations started by a Space or course trigger also get the current Space or course name and link.
 
 ## Suppressing Emails to Bounced or Complained Contacts
 

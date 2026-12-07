@@ -31,14 +31,14 @@ Edit and add the fields your members need, then go to **Settings & Integrations*
 
 ![Opening Settings & Integrations for the form](/images/integrations/connecting-with-fluent-forms/ff-2-scaled.webp)
 
-From the left sidebar, click **Configure Integration**, then click **Add New Integration**. From the dropdown, select the **FluentCommunity Integration Feed**.
+From the left sidebar, click **Configure Integration**, then click **Add New Integration**. From the dropdown, select **FluentCommunity Integration**.
 
 ![Selecting the FluentCommunity Integration Feed](/images/integrations/connecting-with-fluent-forms/FFIntegration-1-scaled.webp)
 
 Now you'll see the **FluentCommunity Integration Feed**. Configure it step by step:
 
 - **Name:** Provide a name for your feed to easily identify it later.
-- **Select Space or Course to Enroll:** Use the dropdown to select the Space or Course where members will be added. Both Secret Spaces and Secret Courses appear in the list for selection.
+- **Select Spaces or Courses to Enroll:** Use the dropdown to select one or more Spaces or Courses where members will be added. Each item is labelled **(Space)** or **(Course)**, and Secret Spaces and Courses appear in the list too.
 
 **Map Fields**
 
@@ -46,13 +46,16 @@ Now you'll see the **FluentCommunity Integration Feed**. Configure it step by st
 
 **For New Users Outside WordPress**
 
-- **Full Name:** Map the name field for new users. You can also use shortcodes for mapping.
-- **Password:** Link the password field from the form to allow users to set a login password for your community. You can also use shortcodes for mapping the password.
+These settings apply only when the email address doesn't belong to a registered WordPress user. Existing users are simply added to the selected Spaces and Courses.
+
+- **Full Name (Only for new users):** Map the name field for new users. You can also use shortcodes for mapping.
+- **Password (Only for new users):** Link the password field from the form to allow users to set a login password for your community. You can also use shortcodes for mapping the password. Leave it empty to auto-generate a password.
 
 **Additional Options**
 
-- **Allow the user to log in automatically after form submission:** Check this box to log users in automatically after form submission.
-- **Send Welcome Emails:** Check this box to send WordPress's default welcome email to new users after registration.
+- **Allow the user login automatically after Form submission:** Check this box to log new users in automatically after form submission.
+- **Send default WordPress welcome email to user after registration:** Check this box to send WordPress's default welcome email to new users after registration.
+- **Conditional Logics:** Run the feed only when the submission matches conditions you set.
 
 Click the **Save Feed** button to save your configuration.
 

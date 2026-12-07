@@ -10,7 +10,7 @@ FluentCommunity sends a lot of email on your behalf — new comment alerts, comm
 That's where **FluentSMTP** comes in. FluentSMTP is a free WordPress mailer plugin that routes your site's outgoing email through a trusted email service — Amazon SES, SendGrid, Mailgun, Google Workspace, Microsoft 365, and many more. The result is much better deliverability and full visibility into what's being sent.
 
 ::: tip
-FluentCommunity does **not** have a separate FluentSMTP setting or connection to configure. FluentSMTP works at the WordPress level for your entire site. Once it's installed and connected, every email FluentCommunity sends automatically goes through it — no extra wiring needed.
+FluentCommunity does **not** have a separate FluentSMTP setting or connection to configure. FluentSMTP works at the WordPress level for your entire site. Once it's installed and connected, every email FluentCommunity sends automatically goes through it — no extra wiring needed. The one place they meet: FluentCommunity's **From Email** field lists the sender addresses of your FluentSMTP connections (see below).
 :::
 
 ## How the Two Work Together
@@ -41,14 +41,15 @@ Once this connection is active, all WordPress email — including everything Flu
 
 While FluentSMTP handles delivery, FluentCommunity controls how your emails look and who they appear to come from. You configure this on the FluentCommunity email settings page.
 
-Go to your **FluentCommunity** settings and open the **Mailing Settings** section. Here you'll find:
+Go to your **FluentCommunity** settings, open **Email Settings** in the left sidebar, and find the **Mailing Settings** section. Here you'll find:
 
 * **From Name:** The name your emails are sent from — for example, your community or brand name.
-* **From Email:** The address your emails are sent from. Use a valid address that matches your domain and your FluentSMTP connection — this keeps deliverability high and avoids spam filters.
-* **Reply-to Name (optional):** The name used for the reply-to address.
-* **Reply-to Email (optional):** Where replies should go if a member responds to a notification email.
+* **From Email:** The address your emails are sent from. When FluentSMTP is active and has at least one connection, this field becomes a dropdown of the sender emails of your FluentSMTP connections, so you can only pick an address FluentSMTP can send from. Otherwise, type a valid address that matches your domain — this keeps deliverability high and avoids spam filters.
+* **Reply to Name (Optional):** The name used for the reply-to address.
+* **Reply to Email (Optional):** Where replies should go if a member responds to a notification email.
 * **Email Footer:** Your own text, shown below the line that tells members why they got the email. It appears only after you change the default. Include your business name and address for compliance. You can also use the smartcodes below to insert dynamic links.
 * **Logo for Email Header:** Upload a logo to brand the top of your emails.
+* **Disable powered by FluentCommunity in the email footer (Pro):** Removes the FluentCommunity credit from the footer.
 
 The footer supports the same double-brace **smartcodes** used in [email templates](/customizing-email-templates-(pro)):
 
@@ -67,8 +68,8 @@ When you're done, click **Save Settings**.
 
 Just below the Mailing Settings, the **Email Notification Settings** control the default emails sent to your community members. Individual members can override these for their own preferences — see [In-App Notification Settings](/in-app-notification-settings).
 
-* **Email on new comment:** Send an email to the author when a new comment is added to their post.
-* **Email on comment reply:** Email authors when someone replies to their comments.
+* **Email on New Comment:** Send an email to the author when a new comment is added to their post.
+* **Email on Comment Reply:** Email authors when someone replies to their comments.
 * **Email Announcement on Post:** Give admins and moderators the option to send an email when they post in a Space.
 * **Enable Weekly Digest Email:** Send members a weekly roundup of community activity. Members can turn their own digest on or off.
 * **Digest day & time:** Choose which day (e.g. Every Tuesday) and the approximate time (e.g. 09:00) the digest emails start sending.
