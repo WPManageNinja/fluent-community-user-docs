@@ -30,9 +30,9 @@ FluentCommunity is packed with features designed to help you build and manage yo
 * **Spaces:** These are the heart of your community. Create unlimited public, private, or secret spaces to organize discussions by topic, group, or access level. Learn more about [creating spaces](/creating-a-new-space) and [space settings](/space-settings-&-privacy).
 * **Posts & Discussions:** A rich activity feed where members can create posts, share updates, ask questions, and interact with each other through comments, replies, and reactions. Explore [creating posts](/creating-&-editing-posts) and [using comments](/using-comments-&-replies).
 * **Member Profiles:** Customizable member profiles and a complete member directory, allowing users to connect and learn more about each other. Learn about [managing profiles](/managing-user-profiles) and [the member directory](/the-member-directory).
-* **Courses (LMS):** A built-in Learning Management System that lets you create and offer courses with lessons and quizzes directly within your community. Get started with [creating your first course](/creating-your-first-course).
-* **Gamification:** Boost engagement with a powerful gamification system. Award points for activities, create badges, and display leaderboards to encourage participation. Learn about [configuring the points system](/configuring-the-points-system).
-* **Powerful Integrations:** FluentCommunity works seamlessly with the entire Fluent Ecosystem (FluentCRM, Fluent Forms, Fluent Support, Paymattic) for unparalleled automation and power. Explore the [Fluent ecosystem](/fluent-ecosystem).
+* **Courses (LMS):** A built-in Learning Management System that lets you create and offer courses with sections and lessons directly within your community. Quizzes, certificates and course reviews need FluentCommunity Pro. Get started with [creating your first course](/creating-your-first-course).
+* **Gamification (Pro):** Boost engagement with a powerful gamification system. Award points for activities, create badges, and display leaderboards to encourage participation. Learn about [configuring the points system](/configuring-the-points-system).
+* **Powerful Integrations:** FluentCommunity works seamlessly with the Fluent Ecosystem (FluentCRM, FluentCart, Fluent Forms, Paymattic) for unparalleled automation and power. Explore the [Fluent ecosystem](/fluent-ecosystem).
 
 ## What Makes FluentCommunity Different?
 

@@ -17,13 +17,13 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Access Control**: The privacy setting that determines who can view a Space and its content. The three levels are **Public**, **Private**, and **Secret**. Configured in **Space Settings → Privacy**. See also: [Space Settings & Privacy](/space-settings-&-privacy).
 
-**Actions (Automation)**: Outcomes triggered by an automation rule. Examples: *Add to Space*, *Remove from Space*, *Assign Badge*. Used in FluentCRM's Automation Builder after a Trigger fires. See also: [Connecting with FluentCRM](/connecting-with-fluentcrm).
+**Actions (Automation)** *(Pro)*: Outcomes triggered by an automation rule. Examples: *Add to Space*, *Remove from Space*, *Add Badge To User*. Used in FluentCRM's Automation Builder after a Trigger fires. See also: [Connecting with FluentCRM](/connecting-with-fluentcrm).
 
 **Activity Feed**: A chronological stream of community events — new posts, comments, reactions, and member joins. Displayed on the Global Feed and within individual Spaces.
 
-**Add-ons**: Optional feature modules that extend FluentCommunity beyond its core set. Enabled or disabled individually from the **Features & Modules** section in the admin dashboard.
+**Add-ons**: Optional feature modules that extend FluentCommunity beyond its core set. Enabled or disabled individually from **Settings → Features & Addons** in the portal settings.
 
-**Admin Dashboard**: The command center for managing your community. Accessible from **FluentCommunity** in the WordPress admin menu. Contains sections for Portal Settings, Modules, Courses, and analytics.
+**Admin Dashboard**: The command center for managing your community. Accessible from **FluentCommunity** in the WordPress admin menu. Contains links to Insights, Members, Space Groups, Manage Courses, Settings and Documentation. See also: [Admin Dashboard](/admin-dashboard).
 
 **Admin (Space Admin)**: A member role with full control over a specific Space — managing members, editing settings, and moderating content. Distinct from the WordPress-level Site Admin. See also: [Assigning User Roles](/assigning-user-roles).
 
@@ -33,24 +33,22 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Badge** *(Pro)*: A visual achievement symbol awarded to members for reaching milestones or being manually assigned by an admin. Displayed on member profiles and in the leaderboard. See also: [Creating & Assigning Badges](/creating-&-assigning-badges).
 
-**Badge Notification**: An in-app alert sent to a member when they earn a new badge.
-
 **Blank Template**: A Setup Wizard template that creates an empty community with no pre-configured Spaces. Best for experienced users who want full control from the start. See also: [The Setup Wizard](/the-setup-wizard).
 
-**Block Member**: An admin or moderator action that permanently removes a user's ability to participate in a specific Space.
+**Block User** *(Pro)*: An option on another member's profile menu. Blocking a user hides their posts from your feed and stops them from interacting with you. Available when the Follower Module is on. Separately, admins can **Ban Member** from a member's profile, which blocks that member across the whole community.
 
 **BuddyPress**: A WordPress plugin for community features. FluentCommunity includes a migration tool to import BuddyPress Groups, memberships, and activity posts. See also: [BuddyPress Migration](/buddypress-migration).
 
 
 ## C
 
-**Classic Layout**: One of two Course presentation styles. Displays lessons in a traditional sidebar-list format. Chosen in **Course Settings → Layout**. See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
+**Classic Layout**: The default Course presentation style. Chosen in the course's **Course Layout** setting. See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
 
 **Comment**: A response to a Post or another Comment within a Space. Supports mentions, reactions, and nested replies.
 
 **Community Name**: The public-facing name of your portal. Set during the Setup Wizard and editable in **Portal Settings**.
 
-**Community Slug**: The URL path for your community portal (e.g., `yourdomain.com/community`). Set in **Portal Settings → Change Community URL**.
+**Community Slug**: The URL path for your community portal (e.g., `yourdomain.com/portal`). Set in the Setup Wizard and changed with the **Change Community URL** link on the FluentCommunity [Admin Dashboard](/admin-dashboard).
 
 **Community URL**: The full web address where your community portal is accessible. Composed of your domain and the Community Slug.
 
@@ -60,17 +58,17 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Course**: A structured learning container made up of Modules and Lessons. Each Course can have its own enrollment settings, layout, and access control. See also: [Creating Your First Course](/creating-your-first-course).
 
-**Course Layout**: The visual presentation style of a Course. Choose between **Classic Layout** (sidebar list) or **Modern Layout** (card-based). See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
+**Course Layout**: The visual presentation style of a Course. Choose between **Classic** (the default) or **Modern** *(Pro)*, which shows each lesson's featured image or video thumbnail. See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
 
 **Course Space**: A Space type dedicated to housing a Course. When selected as the Space Type during creation, it activates course-specific settings and the course content tab.
 
-**Cover Photo**: A banner image displayed at the top of a Space page. Recommended size: 1600×500px.
+**Cover Photo**: A banner image displayed at the top of a Space page. Set with the **Featured Image** field in the Space settings. Recommended size: 1600×500px.
 
 
 
 ## D
 
-**Dark Mode**: A display preference that switches the community interface to a dark color scheme. Controlled by the member's profile settings.
+**Dark Mode**: A display preference that switches the community interface to a dark color scheme. Members pick **Light**, **Dark** or **System** from the color theme icon in the header. The icon appears when an admin turns on **Enable Dark Mode** in **Settings → Customizations**.
 
 **Default Post Sort By**: A Space-level setting that controls how Posts are ordered for all members when they first load the Space. It overrides the portal-wide default set in [Feed Sorting](/feed-sorting), whose options are *New Activity*, *Latest*, *Oldest*, *Popular*, *Likes*, *Alphabetical*, and *Unanswered*.
 
@@ -78,29 +76,23 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Discussion Space**: The standard Space type for community discussions, posts, and comments. The default type when creating a new Space.
 
-<<<<<<< Updated upstream
-**Drip Content** *(Pro)*: Course content that opens over time instead of all at once. A **Structured** Course opens it a set number of days after each student enrolls. A **Scheduled** Course opens it on fixed dates. See also: [Lesson Drip & Unlock Emails (Pro)](/lesson-drip-and-unlock-emails).
-=======
-**Drip Content**: A Course enrollment mode that releases lessons on a time-based schedule after a student enrolls, rather than all at once.
->>>>>>> Stashed changes
+**Drip Content**: Course content that opens over time instead of all at once. A **Structured** Course opens each section a set number of days after a student enrolls. A **Scheduled** Course opens sections on fixed dates. Giving each lesson its own date, and lesson unlock emails, need FluentCommunity Pro. See also: [Lesson Drip & Unlock Emails (Pro)](/lesson-drip-and-unlock-emails).
 
 
 ## E
 
 **Email Digest**: A periodic email summary of community activity sent to members based on their notification preferences.
 
-**Email Notifications**: Alerts delivered to a member's email address for community events such as replies, mentions, and badge awards. Managed via email template settings. See also: [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)).
+**Email Notifications**: Alerts delivered to a member's email address for community events such as comments, replies, and announcements. Managed in **Settings → Email Settings**. See also: [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)).
 
-**Enrollment**: The act of a student gaining access to a Course. Enrollment type options include *Open* (free), *Paid* (via Paymattic), and *Manual* (admin-assigned). See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
+**Enrollment**: The act of a student gaining access to a Course. Who can enroll is set by the course **Privacy** (*Public*, *Private* or *Secret*). Selling access uses a paywall (FluentCart) or an integration such as Paymattic *(Pro)*. See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
 
-**Enrollment Type**: The rule that governs how students gain access to a Course. Set per Course in **Course Settings**.
+**Enrollment Type**: The rule that governs when course content opens: **Self Paced** (everything is available at once), **Structured** (sections drip relative to each student's enrollment date) or **Scheduled** (the course starts on a set date and sections drip from it). Set per Course in **Course Settings**.
 
 
 ## F
 
-**Featured Image**: A large banner image used for a Space or Post. Used as the Open Graph image when sharing links on social media. Recommended size: 1200×630px.
-
-**Featured Members**: A widget on the Space sidebar that highlights selected members. Configured in Space settings.
+**Featured Image**: The banner image at the top of a Space. Recommended size: 1600×500px. It is used as the social sharing image only when no Thumbnail / Open Graph Image is set.
 
 **Filter (WordPress Hook)**: A type of WordPress hook that intercepts and modifies data before it is used. Used by developers to customize FluentCommunity output.
 
@@ -148,7 +140,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Link Space** *(Pro)*: A Space type that redirects members to an external URL instead of displaying community content. Useful for linking to external resources in the sidebar.
 
-**Lock Screen**: The screen shown to non-members when they visit a Private or Secret Space. Can be customized with a message, image, and call-to-action button. See also: [Customizing the Lockscreen](/customizing-the-lockscreen).
+**Lock Screen**: The screen shown to non-members when they visit a Private Space or Course. A custom lock screen with your own message, image, and call-to-action button needs FluentCommunity Pro. See also: [Customizing the Lockscreen](/customizing-the-lockscreen).
 
 
 ## M
@@ -161,7 +153,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Mention**: A way to tag another community member in a Post or Comment using `@username`. The tagged user receives a mention notification.
 
-**Modern Layout** *(Pro)*: A card-based Course presentation style. Chosen in **Course Settings → Layout**. See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
+**Modern Layout** *(Pro)*: A Course presentation style that shows each lesson's featured image or embedded video thumbnail. Chosen in the course's **Course Layout** setting. See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
 
 **Module**: A self-contained feature component that can be enabled or disabled independently in the admin dashboard. Examples: Gamification, Courses, File Library, Group Chat.
 
@@ -177,7 +169,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 ## O
 
-**Open Graph Image**: The image shown when a Space or Post URL is shared on social media. Uses the Featured Image if set. Recommended size: 1200×630px.
+**Open Graph Image**: The image shown when a Space or Course URL is shared on social media. Set with the **Thumbnail / Open Graph Image** field. Recommended size: 1200×630px. If it is empty, the Space's Featured Image is used.
 
 
 ## P
@@ -190,7 +182,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Portal**: The community frontend — the pages and interface that members interact with. Configured via **Portal Settings** in the admin dashboard.
 
-**Portal Settings**: The admin section for configuring community-wide settings: branding, URL, notification behavior, email templates, and analytics.
+**Portal Settings**: The admin section for configuring community-wide settings, such as general settings, customizations, email settings, features and add-ons, menus and moderation.
 
 **Post**: The primary content unit within a Space. Members create Posts to start discussions, share updates, or ask questions. Supports rich text, images, and file attachments.
 
@@ -201,19 +193,19 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 ## Q
 
-**Quiz Module** *(Pro)*: An assessment tool that lets instructors add multiple-choice or open-ended questions to Course Lessons. See also: [Using the Quiz Module](/using-the-quiz-module).
+**Quiz Module** *(Pro)*: An assessment tool that lets instructors add quizzes to Courses, with question types such as single choice, multiple choice, true / false, written answer, fill in the blank and ordering. See also: [Using the Quiz Module](/using-the-quiz-module).
 
 
 ## R
 
-**Right Sidebar**: The secondary sidebar on the community frontend. Displays discovery widgets such as Leaderboards, Featured Members, and Recent Activity.
+**Right Sidebar**: The secondary sidebar on the community frontend. On the Global Feed it shows discovery widgets such as Trending Posts and Recent Activities.
 
 **Role**: A permission level assigned to a community member. The three built-in roles are **Member**, **Moderator**, and **Admin**. Roles are per-Space, not site-wide. See also: [Assigning User Roles](/assigning-user-roles).
 
 
 ## S
 
-**Secret (Space)**: The strictest access level. The Space does not appear in the directory and is accessible only via a direct link or invitation.
+**Secret (Space)**: The strictest access level. The Space does not appear in the directory, and only invited members can view and post.
 
 **Server-Rendered Page** *(Pro)*: A public post, Space listing, or course page whose content is included in the HTML the server sends, so search engines and link-preview bots that don't run JavaScript still see the real content. Active automatically for logged-out visitors when the portal is public. See [Sitemaps & SEO](/sitemaps-&-seo).
 
@@ -236,7 +228,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 ## T
 
-**Trigger (Automation)**: An event in FluentCommunity that starts an automation workflow in FluentCRM. Examples: *User Joins a Space*, *User Completes a Course*, *User Levels Up*. See also: [Connecting with FluentCRM](/connecting-with-fluentcrm).
+**Trigger (Automation)**: An event in FluentCommunity that starts an automation workflow in FluentCRM. Examples: *Joined in a Space*, *Completed a course*, *User Level (Leaderboard) Upgraded* *(Pro)*. See also: [Connecting with FluentCRM](/connecting-with-fluentcrm).
 
 **Thumbnail**: A smaller preview image for a Space or Post. Used in directory listings and feed previews.
 
