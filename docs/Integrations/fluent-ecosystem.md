@@ -16,7 +16,7 @@ In the following articles, we will explore how to connect and use these key inte
 * **Connecting with FluentCRM:** Automate your email marketing by tagging users and triggering funnels based on their community activity.
 * **Connecting with Fluent Forms:** Create custom registration forms and automatically enroll users into specific Spaces or Courses.
 * **Connecting with Fluent Support:** Provide your support agents with instant context by displaying a user's community and course details directly within their support tickets.
-* **Connecting with Paymattic:** Monetize your community for free by selling access to your premium Spaces and Courses with a powerful, flexible payment solution.
+* **Connecting with Paymattic:** Monetize your community by selling access to your premium Spaces and Courses with a powerful, flexible payment solution (requires FluentCommunity Pro).
 
 **Get Started:**
 - Learn about [creating spaces](/creating-a-new-space) to organize your community

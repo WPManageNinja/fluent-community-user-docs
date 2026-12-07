@@ -11,8 +11,13 @@ description: Connect FluentPlayer with FluentCommunity for branded video and aud
 
 Members can upload videos in popular formats like MP4, M3U8, MPD, WebM, and MOV, and you can play embedded videos from platforms like YouTube, Vimeo, HLS, and DASH. If a format isn't supported, the native player takes over automatically so playback stays smooth.
 
+<<<<<<< Updated upstream
 > [!Note]
 > If you don't have FluentPlayer installed yet, install it directly from the community settings. Go to **FluentCommunity > Settings > Features & Addons**, find the **FluentPlayer** module under Recommended Plugins, and click **Install FluentPlayer**.
+=======
+> **✨ Note:**
+> If you don't have FluentPlayer installed yet, install it directly from the community settings. Go to **FluentCommunity > Settings > Features & Addons**, find the **FluentPlayer** module under Recommended Plugins, and click **Install FluentPlayer**. This one-click install needs FluentCommunity Pro; without it, install FluentPlayer from **Plugins → Add New**.
+>>>>>>> Stashed changes
 
 ![The FluentPlayer module in the FluentCommunity Features & Addons settings](/images/integrations/connecting-with-fluentplayer/fluent-player-integration-1-scaled.webp)
 

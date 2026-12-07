@@ -42,7 +42,7 @@ The course is locked for everyone. Only members you add manually (or through aut
 When you select **Private**, you get two **Lock Screen** options for what non-members see:
 
 * **Default:** Shows FluentCommunity's standard lock screen.
-* **Custom:** Lets you design your own lock screen. Once selected, open the **Lock Screen** tab from the top menu to access all the customization options.
+* **Custom:** Lets you design your own lock screen (requires FluentCommunity Pro). Once selected, open the **Lock Screen** tab from the top menu to access all the customization options.
 
 ![Choosing a Custom lock screen type for a private course](/images/course-and-learning/course-privacy/5.-Custom-lock-screen-type-for-Private-Group-scaled.webp)
 

@@ -7,6 +7,10 @@ description: Design certificates in a visual editor, award them automatically wh
 
 Course Certificates give your students something to keep and something to show. You design the certificate once in a visual editor. FluentCommunity awards it the moment a student finishes the course, and gives every certificate a public verification page that anyone can check.
 
+::: tip
+Course Certificates require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** You run a paid course called "Build a Community People Love." A student finishes the last lesson, and a certificate with their name appears straight away. They download it as a PDF, add it to LinkedIn, and a future employer clicks the link to confirm it is real.
 
 ## What You Get

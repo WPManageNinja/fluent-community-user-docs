@@ -7,6 +7,10 @@ description: Monetize your Spaces and courses in FluentCommunity using Paymattic
 
 [Paymattic](https://paymattic.com/docs/paymattic-introduction/) is a WordPress plugin for building payment and donation forms, and it integrates directly with FluentCommunity. The approach mirrors the Fluent Forms flow: you set a Space or course to **Private**, add a custom **Lock Screen** with a **Call to Action** button, and point that button at a Paymattic form. When someone pays, the FluentCommunity integration enrolls them automatically.
 
+::: tip
+The Paymattic integration and the Lock Screen editor require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** You sell access to a premium "Developer Space" and an "Advanced Programming" course. You build one Paymattic form that enrolls buyers into both, then link that form to each Lock Screen so paying customers get instant access.
 
 ## Monetize a Space with Paymattic

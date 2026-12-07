@@ -58,9 +58,9 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Core Modules**: The foundational features of FluentCommunity that are always active. Distinct from Add-ons, which are optional.
 
-**Course** *(Pro)*: A structured learning container made up of Modules and Lessons. Each Course can have its own enrollment settings, layout, and access control. See also: [Creating Your First Course](/creating-your-first-course).
+**Course**: A structured learning container made up of Modules and Lessons. Each Course can have its own enrollment settings, layout, and access control. See also: [Creating Your First Course](/creating-your-first-course).
 
-**Course Layout** *(Pro)*: The visual presentation style of a Course. Choose between **Classic Layout** (sidebar list) or **Modern Layout** (card-based). See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
+**Course Layout**: The visual presentation style of a Course. Choose between **Classic Layout** (sidebar list) or **Modern Layout** (card-based). See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
 
 **Course Space**: A Space type dedicated to housing a Course. When selected as the Space Type during creation, it activates course-specific settings and the course content tab.
 
@@ -78,7 +78,11 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Discussion Space**: The standard Space type for community discussions, posts, and comments. The default type when creating a new Space.
 
+<<<<<<< Updated upstream
 **Drip Content** *(Pro)*: Course content that opens over time instead of all at once. A **Structured** Course opens it a set number of days after each student enrolls. A **Scheduled** Course opens it on fixed dates. See also: [Lesson Drip & Unlock Emails (Pro)](/lesson-drip-and-unlock-emails).
+=======
+**Drip Content**: A Course enrollment mode that releases lessons on a time-based schedule after a student enrolls, rather than all at once.
+>>>>>>> Stashed changes
 
 
 ## E
@@ -87,9 +91,9 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Email Notifications**: Alerts delivered to a member's email address for community events such as replies, mentions, and badge awards. Managed via email template settings. See also: [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)).
 
-**Enrollment** *(Pro)*: The act of a student gaining access to a Course. Enrollment type options include *Open* (free), *Paid* (via Paymattic), and *Manual* (admin-assigned). See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
+**Enrollment**: The act of a student gaining access to a Course. Enrollment type options include *Open* (free), *Paid* (via Paymattic), and *Manual* (admin-assigned). See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
 
-**Enrollment Type** *(Pro)*: The rule that governs how students gain access to a Course. Set per Course in **Course Settings**.
+**Enrollment Type**: The rule that governs how students gain access to a Course. Set per Course in **Course Settings**.
 
 
 ## F
@@ -213,7 +217,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Server-Rendered Page** *(Pro)*: A public post, Space listing, or course page whose content is included in the HTML the server sends, so search engines and link-preview bots that don't run JavaScript still see the real content. Active automatically for logged-out visitors when the portal is public. See [Sitemaps & SEO](/sitemaps-&-seo).
 
-**Self-Paced** *(Pro)*: A Course enrollment mode where students progress through lessons at their own speed with no time restrictions.
+**Self-Paced**: A Course enrollment mode where students progress through lessons at their own speed with no time restrictions.
 
 **Setup Wizard**: A guided onboarding flow that configures your community name, template, and initial settings during the first install. See also: [The Setup Wizard](/the-setup-wizard).
 
@@ -227,7 +231,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Space Slug**: The URL-friendly version of a Space's title, used in its web address (e.g., `/community/general-discussion`).
 
-**Space Type**: The functional classification of a Space. Options: **Discussion Space**, **Course Space** *(Pro)*, **Link Space** *(Pro)*.
+**Space Type**: The functional classification of a Space. Options: **Discussion Space**, **Course Space**, **Link Space** *(Pro)*.
 
 
 ## T

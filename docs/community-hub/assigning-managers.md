@@ -7,6 +7,10 @@ description: Assign and manage Managers in FluentCommunity to give trusted users
 
 Managers are the trusted users who help you oversee your Spaces and courses. FluentCommunity's Manager settings let you assign these roles, control exactly what each person can do, and edit or remove them as your team changes.
 
+::: tip
+Manager roles require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** You've brought on a community volunteer to keep discussions healthy in one Space. Assign them the **Space Moderator** role so they can edit or remove inappropriate posts without gaining full control over your community settings.
 
 > **✨ Note:**

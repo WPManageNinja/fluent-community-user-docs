@@ -23,11 +23,15 @@ The video is embedded directly in the lesson, with a **Learn more about embeds**
 > **Use Case:** You can embed a main lesson video from YouTube at the top of the lesson, followed by a written summary and key takeaways below it.
 
 > [!Note]
-> The **Enable Comments** checkbox on the same **Lesson** tab controls whether students can comment on the lesson, and **Free Preview Lesson** lets non-enrolled visitors view it without joining the course.
+> The **Enable Comments** checkbox on the same **Lesson** tab controls whether students can comment on the lesson, and **Free Preview Lesson** (Pro) lets non-enrolled visitors view it without joining the course.
 
 If a video fails to play, for example because the URL is invalid, the provider blocks embedding, or the connection drops, the player now shows a clear error message in its place instead of a blank box or an embed that spins forever. Students see right away that something's wrong rather than assuming the lesson is broken.
 
 ## Adding Documents & Files
+
+::: tip
+Lesson documents and files require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
 
 Providing downloadable resources can significantly enhance the value of your course.
 

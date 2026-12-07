@@ -7,6 +7,10 @@ description: Enable and use the Follower module in FluentCommunity so members ca
 
 The Follow & Block module adds a layer of social interaction to your community, letting members connect and personalize their experience much like they would on a social network. When enabled, members can **follow** users whose content they enjoy to build a curated "Following" feed, and **block** others for a safer, more controlled environment.
 
+::: tip
+The Follow & Block module requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** A member wants a quieter feed focused on the handful of experts they trust. They follow those users to build a personalized feed and block a disruptive account to stop seeing its posts entirely, all without anyone being notified.
 
 <VideoEmbed id="FBp2LE5sbC0" title="Unite Members &amp; Build Stronger Connections with FluentCommunity" />

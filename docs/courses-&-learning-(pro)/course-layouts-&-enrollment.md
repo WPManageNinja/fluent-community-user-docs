@@ -9,7 +9,7 @@ FluentCommunity gives you flexible options to control how your course content is
 
 ## Accessing Course Settings
 
-1.  Navigate to **FluentCommunity → Courses (Pro)**.
+1.  Navigate to **FluentCommunity → Courses**.
 2.  Create a new course or **Edit** an existing one.
 3.  In the course editor, look for the main **Settings** panel, often located in a sidebar.
 
@@ -20,7 +20,7 @@ FluentCommunity gives you flexible options to control how your course content is
 This setting changes the visual presentation of your course for students.
 
 * **Classic:** A traditional, straightforward layout that focuses on the content.
-* **Modern:** A more contemporary design with updated visual elements.
+* **Modern (Pro):** A more contemporary design with updated visual elements.
 
 You can switch between layouts to see which one best fits your brand and content style.
 

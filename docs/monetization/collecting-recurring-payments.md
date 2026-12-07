@@ -7,6 +7,10 @@ description: Collect recurring subscription payments for private Spaces and cour
 
 When your **Spaces** and **Courses** are private, you can charge for access — and with [Paymattic](https://paymattic.com/) you can charge on a recurring basis instead of a one-time fee. By adding a monetized Space or course to a Paymattic **subscription** form, members are billed automatically on the schedule you set. This guide shows you how.
 
+::: tip
+The Paymattic integration and the Lock Screen editor require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** You run a paid membership community and want members to pay monthly for access to your private "Pro Members" Space. A Paymattic subscription form bills them each month and keeps their access active for as long as the subscription is live.
 
 > **✨ Note:**

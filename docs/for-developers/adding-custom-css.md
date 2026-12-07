@@ -16,6 +16,10 @@ The two methods are:
 
 ## Method 1: The Built-in Editor
 
+::: tip
+The built-in Custom Snippets editor requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 For the vast majority of customizations, this is the safest and most straightforward method. It needs no extra plugins, and your changes are easy to find and manage later.
 
 1.  From your WordPress Dashboard, go to **FluentCommunity → Portal Settings**.

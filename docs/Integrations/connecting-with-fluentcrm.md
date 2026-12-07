@@ -54,15 +54,19 @@ Go to **Community** from the left sidebar and all the Triggers for FluentCommuni
 
 - **Joined in a Space:** Automation starts when a user joins a Space in FluentCommunity.
 - **Enrolled in a Course:** Automation starts when a user enrolls in a Course in FluentCommunity.
-- **User Level (Leaderboard) Upgraded:** Automation starts when a user upgrades to a level in the FluentCommunity leaderboard.
-- **Left from a Space:** Automation starts when a user leaves a Space in FluentCommunity.
-- **Unenrolled from a Course:** Automation starts when a user unenrolls from a Course in FluentCommunity.
+- **User Level (Leaderboard) Upgraded (Pro):** Automation starts when a user upgrades to a level in the FluentCommunity leaderboard.
+- **Left from a Space (Pro):** Automation starts when a user leaves a Space in FluentCommunity.
+- **Unenrolled from a Course (Pro):** Automation starts when a user unenrolls from a Course in FluentCommunity.
 
 Once you select your desired Trigger, click the **Continue** button. You can also give a **Title** to your automation in the **Internal Label** field for easy referencing later — if you leave it blank, the title is set automatically based on your chosen trigger.
 
 ![All Triggers for FluentCommunity](/images/integrations/connecting-with-fluentcrm/6.-All-Triggers-of-Fluent-Community-1.webp)
 
 ### Actions for FluentCommunity
+
+::: tip
+All the FluentCommunity actions below require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
 
 Once you choose the Trigger, you are redirected to a screen where you can add the [Actions](https://fluentcrm.com/docs/primary-automation-actions/) for FluentCommunity.
 
@@ -130,7 +134,7 @@ Then, select your desired **List** and **Tag** using the Dropdown Arrow. Add as 
 ### By Advanced Filter
 
 ::: tip
-To use the advanced filter to select email campaign recipients, you need to have the **FluentCRM Pro** plugin installed and activated on your WordPress site.
+To use the advanced filter to select email campaign recipients, you need to have the **FluentCRM Pro** and **FluentCommunity Pro** plugins installed and activated on your WordPress site.
 :::
 
 Click the **+ Add** button to start filtering. You will get two options for FluentCommunity: **Space Membership** and **Course Enrollment**.

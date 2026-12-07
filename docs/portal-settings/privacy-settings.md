@@ -33,9 +33,9 @@ These options control who has access to view various parts of your community. Fo
 
 Admins can decide which account details members are allowed to manage on their own:
 
-- **Allow users to change their community username:** When enabled, members can update their username; otherwise, only an admin or moderator can make this change.
+- **Allow users to change their community username (Pro):** When enabled, members can update their username; otherwise, only an admin or moderator can make this change.
 
-- **Allow users to change their account email address:** Enabling this allows members to update their WordPress user account email directly.
+- **Allow users to change their account email address (Pro):** Enabling this allows members to update their WordPress user account email directly.
 
 - **Allow users to change their password from profile:** When enabled, members can change their own password from their profile settings. Disable this if you enforce a strong password policy elsewhere (for example, through SSO).
 
@@ -43,7 +43,7 @@ Admins can decide which account details members are allowed to manage on their o
 
 ## System and Profile Configuration
 
-- **Automatically login the user to the portal from email notification links:** This feature uses secure, signed URLs to automatically log users in when they click a link in a notification email.
+- **Automatically login the user to the portal from email notification links (Pro):** This feature uses secure, signed URLs to automatically log users in when they click a link in a notification email.
 
 ::: warning Note
 For security, users with post edit access will not be logged in automatically.

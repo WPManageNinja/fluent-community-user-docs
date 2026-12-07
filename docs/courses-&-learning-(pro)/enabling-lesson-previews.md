@@ -7,6 +7,10 @@ description: Use the Free Preview Lesson option in FluentCommunity to let public
 
 Offering a free preview is an effective way to market an online course. It gives potential students a glimpse of your teaching style and the quality of your content before they commit. In FluentCommunity, you can open up individual lessons to the public using the **Free Preview Lesson** option.
 
+::: tip
+Free lesson previews require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 ::: info Use Case
 Set the first lesson of your course — such as a "Welcome" video or the course outline — as a free preview. Interested visitors can then see what the course covers and who it's for, helping them make an informed decision about enrolling.
 :::

@@ -7,6 +7,10 @@ description: Use the Incoming Webhook in FluentCommunity to connect external sys
 
 FluentCommunity's **Incoming Webhook** feature lets you connect external systems or applications to send real-time data into the platform. You can automate workflows, trigger actions, and sync data from third-party services like CRMs, email tools, and more.
 
+::: tip
+Incoming Webhook requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** When a customer completes a purchase in an external tool, you can send their details to FluentCommunity via an incoming webhook to automatically add them to a specific Space or Course.
 
 This guide walks you through setting up and using Incoming Webhooks in FluentCommunity.

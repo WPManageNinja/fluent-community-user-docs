@@ -7,6 +7,10 @@ description: Add a Welcome Banner to your FluentCommunity global feed with image
 
 The Welcome Banner appears on the [global feed](/global-feed) and can be shown to both logged-in and logged-out users. Use it to share announcements, notices, promotions, or welcome messages, and add a call-to-action button to engage your community.
 
+::: tip
+The Welcome Banner requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 This guide will walk you through the steps to create and add the banner to your global feed.
 
 ## Access the Welcome Banner

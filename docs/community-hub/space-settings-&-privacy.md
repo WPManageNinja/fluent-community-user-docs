@@ -93,7 +93,7 @@ Controls how posts are displayed in this Space.
 
 ### 5. Others
 
-**Topic Navigation:** Categorize posts within your Space. Select up to 20 topics — members can then filter the Space feed by topic. Click **+ New** to create a topic directly from this window, or click **Manage all topics** to manage them centrally.
+**Topic Navigation (Pro):** Categorize posts within your Space. Select up to 20 topics — members can then filter the Space feed by topic. Click **+ New** to create a topic directly from this window, or click **Manage all topics** to manage them centrally.
 
 * **Make members select a topic:** Requires members to choose a topic before creating a new post.
 

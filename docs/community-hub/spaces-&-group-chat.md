@@ -15,7 +15,7 @@ Think of Spaces as the rooms of your community house. You can create different r
 
 * **Structure Your Community:** You can create an unlimited number of Spaces to organize conversations. For example, you could have a "General Discussion" space, a "Product Feedback" space, and a private "Staff Only" space.
 * **Control Access:** Every Space can be set to **Public**, **Private**, or **Secret**, giving you precise control over who can see and interact with the content inside.
-* **Enable Real-Time Chat:** For more dynamic conversations, you can enable a dedicated **Group Chat** room inside any Space, allowing members to communicate instantly.
+* **Enable Real-Time Chat (Pro):** For more dynamic conversations, you can enable a dedicated **Group Chat** room inside any Space, allowing members to communicate instantly.
 
 In the following articles, we will walk you through how to create and manage every aspect of your Spaces.
 

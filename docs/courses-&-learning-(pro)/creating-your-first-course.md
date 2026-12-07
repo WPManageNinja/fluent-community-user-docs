@@ -13,7 +13,7 @@ FluentCommunity includes a built-in Learning Management System (LMS) so you can 
 
 ## Enable the Course Module
 
-The Courses feature is a **Pro** module. Turn it on before you create or manage any course content.
+The Course Module is included in the free plugin. Turn it on before you create or manage any course content.
 
 1. Navigate to **Portal Settings** from your community sidebar.
 2. Open the **Features & Addons** tab in the left panel.
@@ -29,14 +29,14 @@ You can also turn it on from the **Courses** page. While the module is off, go t
 Once saved, course management options appear in your WordPress admin and on the community portal. You are ready to create your first course.
 
 ::: tip Note
-If you do not see **Courses** in the portal or admin menu, confirm the module is enabled from the **Features & Addons** section and that FluentCommunity Pro is active on your site.
+If you do not see **Courses** in the portal or admin menu, confirm the module is enabled from the **Features & Addons** section.
 :::
 
 ## Create a New Course
 
 After the module is enabled, create the course record and its main branding from the WordPress dashboard.
 
-1. From your WordPress dashboard, go to **FluentCommunity → Courses (Pro)**.
+1. From your WordPress dashboard, go to **FluentCommunity → Courses**.
 2. Click **New Course** at the top of the page to open the course editor.
 
 This screen is where you define how the course appears in listings and on its main page before you add structure and lessons.

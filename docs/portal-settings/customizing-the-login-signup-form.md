@@ -7,6 +7,10 @@ description: Customize your FluentCommunity login and signup page, including the
 
 You can fully customize the login and signup page your members see, from the banner imagery and welcome text to the form's colors and layout. This lets you present a branded, on-message first impression instead of a generic login screen.
 
+::: tip
+Customizing the login/signup form requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** You want your login page to feature your logo, a welcoming headline, and your brand colors so new members feel they're joining a polished, professional community from the very first screen.
 
 ## How to Open the Login Page Customizer

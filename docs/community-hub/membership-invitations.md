@@ -7,6 +7,10 @@ description: Create, manage, and share membership invitation links in FluentComm
 
 FluentCommunity gives you a dedicated **Invitations** feature so you can generate special links that invite new members straight into a specific **Space**. This guide walks you through creating, tracking, and sharing those invitation links.
 
+::: tip
+Membership Invitations require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** You're running a special promotion and want to invite exactly 50 people to your VIP Space. You can create a link titled "Promo 50," cap it at 50 uses, and set it to expire on Friday, which builds urgency while keeping the group exclusive.
 
 Before you begin, make sure you're logged into your WordPress dashboard and that you have **Administrator** or **Moderator** privileges for the Space you want to invite members to.

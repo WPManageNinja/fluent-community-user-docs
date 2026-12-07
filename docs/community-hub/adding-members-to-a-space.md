@@ -41,7 +41,7 @@ Use the sort dropdown above the list to choose a field **Joining Date**, **Last 
 
 ## Step 2: Add New Members
 
-Click the **Add Member** button to open the invitation menu. From here, you can choose one of the following four tabs based on your needs.
+Click the **Add Member** button to open the invitation menu. From here, you can choose one of the following four tabs based on your needs. Adding an existing user is free. Bulk import, CSV import, and CRM Tag require FluentCommunity Pro.
 
 ### Method A: WP Users (Add Existing Site Users)
 

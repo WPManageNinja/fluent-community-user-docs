@@ -7,6 +7,10 @@ description: Monetize a course in FluentCommunity by setting it to Private, addi
 
 FluentCommunity lets you sell access to your courses just as easily as your Spaces. You set a course to **Private**, place a custom **Lock Screen** in front of it with a **Call to Action** button, and link that button to a payment form. When a student pays, you grant them access. This guide walks through the flow using **Fluent Forms**.
 
+::: tip
+The Lock Screen editor used in this guide requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** You've built a "Web Development Bootcamp" course and want to charge a one-time enrollment fee. Non-students see a Lock Screen with an "Enroll Now" button that leads to a Fluent Forms payment form, and paying students are enrolled automatically.
 
 <VideoEmbed id="7sBF9EHDeO0" title="How to Monetize Courses in FluentCommunity" />

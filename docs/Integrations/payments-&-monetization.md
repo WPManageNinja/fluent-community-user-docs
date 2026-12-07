@@ -14,7 +14,7 @@ This separation means you keep full control of your store, your tax settings, an
 In the following articles, we will explore the two supported payment integrations:
 
 * **Connecting with FluentCart:** Sell access to your Courses and Spaces through a full-featured store, with product management, order history, and reporting built in.
-* **Connecting with Paymattic:** Monetize your community using flexible payment and subscription forms, a good fit if you want a lighter setup than a full store.
+* **Connecting with Paymattic:** Monetize your community using flexible payment and subscription forms, a good fit if you want a lighter setup than a full store. This integration requires FluentCommunity Pro.
 
 ::: tip
 Both integrations support one-time payments and recurring subscriptions. If you are deciding between them, choose FluentCart when you want a complete store experience, and Paymattic when you mainly need payment forms.

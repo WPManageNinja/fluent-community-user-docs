@@ -7,6 +7,10 @@ description: Enable leaderboards, configure level tiers, and exclude staff from 
 
 Leaderboard Levels keep your members actively engaged over the long term. As users post, comment, and interact within the community, they earn points that automatically advance them through your customized milestone ranks.
 
+::: tip
+Leaderboards require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 ## Enable Leaderboards
 
 Activate the gamification engine from your administrator dashboard to start tracking user progression:

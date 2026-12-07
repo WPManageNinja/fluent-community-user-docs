@@ -7,6 +7,10 @@ description: Monetize a Space in FluentCommunity by setting it to Private, addin
 
 FluentCommunity lets you turn any Space into a paid, members-only area. The idea is simple: you set a Space to **Private**, put a custom **Lock Screen** in front of it with a **Call to Action** button, and point that button at a payment form. Once someone pays, you grant them access. This guide walks you through the whole flow using **Fluent Forms**.
 
+::: tip
+The Lock Screen editor used in this guide requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** You run a coaching business and want to charge a one-time fee for access to your private "Inner Circle" Space. Non-members see a branded Lock Screen with a "Join Now" button that sends them to a Fluent Forms payment form, and paying customers are enrolled automatically.
 
 <VideoEmbed id="U0bSifllDW0" title="Profitable Community Spaces: A Guide to Monetizing FluentCommunity" />

@@ -7,6 +7,10 @@ description: Customize the colors of your FluentCommunity portal, including the 
 
 FluentCommunity lets you customize the color of almost every part of your portal, including the **Navbar**, **Sidebar**, **Feed**, **Content**, **Links**, **Text**, and **Buttons**. The interface supports both **Light** and **Dark** themes, and you can style each mode independently so your community looks great either way.
 
+::: tip
+Saving color customizations requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** You want your community portal to match your brand's palette, with a bright, airy look in Light mode and a comfortable, low-glare scheme in Dark mode.
 
 <VideoEmbed id="PhaNJSQOpwQ" title="How to Customize FluentCommunity to Reflect Your Website or Brand" />

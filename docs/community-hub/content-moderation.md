@@ -7,6 +7,10 @@ description: Use FluentCommunity content moderation tools to review and act on r
 
 Maintaining a healthy and constructive environment is essential for any thriving community. FluentCommunity provides built-in moderation tools that allow administrators and Space moderators to review and manage user-generated content effectively.
 
+::: tip
+Content reporting and moderation require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > **Use Case:** If a member posts something that violates your community guidelines (e.g., spam or inappropriate language), other members can report it. As a moderator, you will be notified and can then use these tools to review the report and take appropriate action, such as removing the post.
 
 ## How Content Reporting Works

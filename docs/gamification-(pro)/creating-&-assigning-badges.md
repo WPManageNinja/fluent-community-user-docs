@@ -7,6 +7,10 @@ description: Enable User Badges, create custom badge styles, and manage your act
 
 User Badges let you recognize and reward your members for their achievements, status, or contributions. When active, these badges display alongside user names and profile sections to provide instant community distinction.
 
+::: tip
+User Badges require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 **Use Case:** You can create "VIP," "Moderator," or "Alpha Tester" badges to distinguish your power users from the general membership.
 
 ## Enable the Badge Module

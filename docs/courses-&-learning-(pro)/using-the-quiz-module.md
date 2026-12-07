@@ -7,6 +7,10 @@ description: Create and manage quizzes in FluentCommunity to test your students'
 
 The Quiz Module in FluentCommunity lets you test your students' knowledge easily. You can add quizzes to any course to reinforce key concepts and check comprehension, making your courses more fun and more effective.
 
+::: tip
+Quizzes require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 This guide shows you how to set up and add quizzes to your course.
 
 ::: info Use Case

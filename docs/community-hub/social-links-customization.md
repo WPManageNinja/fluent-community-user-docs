@@ -11,7 +11,7 @@ This guide will walk you through setting up and customizing social links on user
 
 <VideoEmbed id="kgBgv-M-euc" title="How to Make Your Profile Standout in FluentCommunity" />
 
-## Enable Profile Social Media Links
+## Enable Profile Social Media Links (Pro)
 
 To enable social media links in your profile, go to the Portal Settings and select the **Features & Addons** section from the left sidebar. Then, locate the **Profile Social Media Links** section and click the **Settings** button.
 

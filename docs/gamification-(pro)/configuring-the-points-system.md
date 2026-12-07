@@ -7,6 +7,10 @@ description: Learn how FluentCommunity awards points (one point per reaction a m
 
 Points are the score behind the leaderboard and member levels. In FluentCommunity, a member earns points when **other people react to the content they posted**. There is no separate score for posting, commenting, or reacting to someone else's content.
 
+::: tip
+Points, levels, and the leaderboard require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 > [!Important]
 > The point formula is fixed. You cannot assign custom point values for simply writing a post or leaving a comment. Instead, you can control the milestone ladder that those earned points unlock.
 

@@ -18,7 +18,7 @@ FluentCommunity is a WordPress plugin that lets you build a fully featured onlin
 
 **What is the difference between the free and Pro versions?**
 
-The free version includes core community features: Spaces, posts, comments, reactions, mentions, basic leaderboards, basic quizzes, group chat, polls, hashtags, bookmarks, and push notifications. FluentCommunity Pro adds advanced features including Direct Messaging, badges, level-up automation, enhanced gamification, course creation, file storage integrations, email template customization, analytics, SEO/sitemap tools, and more.
+The free version includes core community features: Spaces, posts, comments, reactions, mentions, courses, polls, hashtags, bookmarks, and push notifications. FluentCommunity Pro adds advanced features including Direct Messaging, group chat, quizzes, leaderboards, badges, level-up automation, file storage integrations, email template customization, analytics, SEO/sitemap tools, and more.
 
 **Does FluentCommunity work with any WordPress theme?**
 
@@ -73,7 +73,7 @@ Spaces can be set to:
 
 **Can I restrict access to a Space behind a payment?**
 
-Yes. Set the Space to Private or Secret, then use the **Paywalls** tab in Space Settings to link a FluentCart or Paymattic product. See [Connecting with FluentCart](/connecting-with-fluentcart).
+Yes. Set the Space to Private or Secret, then use the **Paywalls** tab in Space Settings to link a FluentCart or Paymattic product (Paymattic requires FluentCommunity Pro). See [Connecting with FluentCart](/connecting-with-fluentcart).
 
 **Can I add navigation links inside a Space?**
 
@@ -92,7 +92,7 @@ By default, any member of a Space can create posts. Admins can restrict posting 
 
 **Can members schedule posts?**
 
-Scheduling posts is currently available to Admins only. Members with Admin role can schedule a post using the calendar icon in the post editor.
+Scheduling posts requires FluentCommunity Pro and is currently available to Admins only. Members with Admin role can schedule a post using the calendar icon in the post editor.
 
 **Does post privacy follow the Space privacy setting?**
 
@@ -133,11 +133,11 @@ Yes, with FluentCommunity Pro. Direct Messaging must be enabled by an Admin in t
 
 **Is the points system free or Pro?**
 
-Basic points are available in the free version. Pro unlocks advanced point rules, custom events, and automation.
+Points are part of gamification, which requires FluentCommunity Pro.
 
 **Is the leaderboard free or Pro?**
 
-The basic leaderboard is free. Pro adds enhanced scoring rules, custom leaderboard periods, and additional ranking options.
+The leaderboard requires FluentCommunity Pro.
 
 **How do badges work?**
 
@@ -152,19 +152,27 @@ Level-ups are triggered when a member reaches a configured point threshold. Admi
 
 **Is the course feature free or Pro?**
 
+<<<<<<< Updated upstream
 Courses are included in the free plugin. You can create courses, sections and lessons, and enroll students. FluentCommunity Pro adds quizzes, certificates, course reviews and lesson-level drip.
 
 **Is the quiz module free or Pro?**
 
 Quizzes need FluentCommunity Pro.
+=======
+Courses are included in the free plugin. Some course features, such as quizzes, lesson previews, certificates, and welcome banners, require FluentCommunity Pro.
+
+**Is the quiz module free or Pro?**
+
+Quizzes require FluentCommunity Pro.
+>>>>>>> Stashed changes
 
 **Can I sell access to a course?**
 
-Yes. Set the course to Private, then link a FluentCart or Paymattic product via the Paywalls tab in course settings. See [Connecting with FluentCart](/connecting-with-fluentcart).
+Yes. Set the course to Private, then link a FluentCart or Paymattic product via the Paywalls tab in course settings (Paymattic requires FluentCommunity Pro). See [Connecting with FluentCart](/connecting-with-fluentcart).
 
 **Can I preview lessons before enrolling?**
 
-Yes. Admins can mark specific lessons as preview-accessible so visitors can sample course content before purchasing. See [Enabling Lesson Previews](/enabling-lesson-previews).
+Yes, with FluentCommunity Pro. Admins can mark specific lessons as preview-accessible so visitors can sample course content before purchasing. See [Enabling Lesson Previews](/enabling-lesson-previews).
 
 
 ## Files & Media Storage

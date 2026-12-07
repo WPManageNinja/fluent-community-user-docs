@@ -7,6 +7,10 @@ description: Customize the lockscreen for your private and secret Spaces in Flue
 
 The Lock Screen is the "front door" to your gated content. When a non-member or a logged-out user tries to access a private Space, they won't see an "Access Denied" error; instead, they see this custom-designed page. It is your opportunity to explain the value of your Space and provide a clear path for users to join.
 
+::: tip
+The Lock Screen editor requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+:::
+
 ## How to Access the Editor
 
 Each Space has its own unique **Lock Screen** configuration.

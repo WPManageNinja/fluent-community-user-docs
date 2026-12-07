@@ -22,7 +22,7 @@ The Member Directory is more than a static user list. It includes tools that mak
 * **Search Members:** Find people by display name, username, or relevant profile keywords.
 * **Sort Results:** Reorder the list by criteria such as **Last Activity**, **Display Name**, or **Joining Date** and choose the direction, ascending or descending.
 * **Quick Profile Context:** Each row/card gives useful at-a-glance context (name, username, joined date, and activity info).
-* **Follow and Connect:** Members can follow others directly from the directory to build meaningful connections.
+* **Follow and Connect (Pro):** Members can follow others directly from the directory to build meaningful connections.
 
 ![Directory](/images/community-hub/member-directory/member-1.webp)
 

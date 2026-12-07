@@ -8,7 +8,7 @@ description: Set up Course Welcome Banners in FluentCommunity — one message fo
 Course Welcome Banners let you show two different messages in the same course. You can show one message to students who have already joined, and a completely different message to visitors who have not signed up yet.
 
 ::: tip
-Courses require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+Course Welcome Banners require the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
 :::
 
 ## Access the Banner Panel

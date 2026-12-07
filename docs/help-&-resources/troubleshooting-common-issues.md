@@ -15,7 +15,7 @@ By default, the FluentCommunity portal uses its own modern, app-like styling to 
 
 ## I enabled a Pro module, but the feature isn't appearing.
 
-If you have enabled a Pro module like Gamification or Courses but don't see the options on the front-end, there are a few things to check.
+If you have enabled a Pro module like Gamification or User Badges but don't see the options on the front-end, there are a few things to check.
 
 * **Check Your License:** Ensure your FluentCommunity Pro license is active and correctly entered in your site's settings. An expired license can sometimes disable pro features.
 * **Clear Your Cache:** If you're using a caching plugin, try clearing your cache to see if the feature appears.
