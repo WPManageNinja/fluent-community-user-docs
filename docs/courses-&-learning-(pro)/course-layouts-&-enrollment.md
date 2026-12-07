@@ -1,6 +1,6 @@
 ---
 title: Course Layouts & Enrollment
-description: Configure the course layout (Classic or Modern) and set the enrollment type (Self-paced, Drip, or Scheduled) for your courses in FluentCommunity.
+description: Configure the course layout (Classic or Modern) and set the enrollment type (Self Paced, Structured, or Scheduled) for your courses in FluentCommunity.
 ---
 
 # Course Layouts & Enrollment
@@ -25,15 +25,19 @@ You can switch between layouts to see which one best fits your brand and content
 
 ## Enrollment Types
 
-This setting defines how your students will progress through the lessons.
+This setting defines how your students will progress through the lessons. You choose it from the **Enrollment Type** menu.
 
-* **Self-paced:** This is the default setting. Students have access to all lessons immediately upon enrollment and can complete them at their own pace.
-* **Drip:** This allows you to release lessons sequentially over time. You can set a schedule, such as releasing a new lesson every 7 days after a student enrolls. This is excellent for keeping students engaged over a longer period.
-    > **Use Case:** For a 4-week coaching program, you can set up a drip schedule to release a new module each week, preventing students from getting overwhelmed by seeing all the content at once.
-* **Scheduled:** This option allows you to set a specific start and end date for the entire course. All students will progress through the material on the same timeline. This is ideal for running a course with a live cohort.
+* **Self Paced:** This is the default setting. Students have access to all lessons immediately upon enrollment and can complete them at their own pace.
+* **Structured:** The course starts when a student enrolls. Sections open a set number of days after each student's enrollment date.
+    > **Use Case:** For a 4-week coaching program, you open a new section every 7 days, so students aren't overwhelmed by all the content at once.
+* **Scheduled:** The course starts on a specific date. Sections open on the dates you set, so all students move on the same timeline. This is ideal for a live cohort.
+
+![Screenshot of the Enrollment Type menu showing Self Paced, Structured and Scheduled](/images/course-and-learning/course-layout/course-enrollment-types.webp)
+
+In **Structured** and **Scheduled** courses, each lesson can also have its own release date. See [Lesson Drip & Unlock Emails](/lesson-drip-and-unlock-emails).
 
 > [!Note]
-> When using the **Drip** or **Scheduled** enrollment types, ensure your schedule is clearly communicated to your students so they know when to expect new content to become available.
+> When using the **Structured** or **Scheduled** enrollment types, ensure your schedule is clearly communicated to your students so they know when to expect new content to become available.
 
 Choose the layout and enrollment type that best suits your teaching style and click **Save changes** button to save your settings.
 
