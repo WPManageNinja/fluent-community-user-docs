@@ -11,7 +11,7 @@ description: Connect FluentPlayer with FluentCommunity for branded video and aud
 
 Members can upload videos in popular formats like MP4, M3U8, MPD, WebM, and MOV, and you can play embedded videos from platforms like YouTube, Vimeo, HLS, and DASH. If a format isn't supported, the native player takes over automatically so playback stays smooth.
 
-> **✨ Note:**
+> [!Note]
 > If you don't have FluentPlayer installed yet, install it directly from the community settings. Go to **FluentCommunity > Settings > Features & Addons**, find the **FluentPlayer** module under Recommended Plugins, and click **Install FluentPlayer**.
 
 ![The FluentPlayer module in the FluentCommunity Features & Addons settings](/images/integrations/connecting-with-fluentplayer/fluent-player-integration-1-scaled.webp)
@@ -56,7 +56,7 @@ With **FluentPlayer Audio** enabled, three extra options control how uploaded au
 
 This section gives you full control over how members interact with your videos. Toggle each setting on or off to suit your needs.
 
-**Player Controls**
+#### **Player Controls**
 
 * **Play/Pause:** The standard button to start or stop the video.
 * **Volume:** Let members adjust or mute the sound.
@@ -64,7 +64,7 @@ This section gives you full control over how members interact with your videos. 
 * **Picture in Picture:** Let the video pop out into a small floating window so members can keep watching while browsing other areas of your community.
 * **Captions Toggle:** Let members turn subtitles on or off, if your video includes caption files.
 
-**Playback Behaviors**
+#### **Playback Behaviors**
 
 * **Muted Autoplay:** Start the video automatically as soon as it loads, with the sound muted — great for social feed environments.
 * **Save Play Position:** Remember exactly where a member left off, so the video resumes from that spot when they return.
@@ -72,13 +72,26 @@ This section gives you full control over how members interact with your videos. 
 * **Hide Center Controls:** Hide the large play/pause buttons in the middle of the screen.
 * **Hide Bottom Controls:** Remove the timeline and bottom bar completely — useful for background videos or restrictive course environments.
 
+#### **Sharing and Audio**
+
+These options are off until you turn them on.
+
+* **Share button:** Adds a share button to feed, upload and lesson players. It shares the link to the post or lesson.
+* **Audio mini-player:** Keeps audio playing in a small floating bar when the player scrolls out of view.
+* **Show as bottom bar:** Shows the mini-player as a full-width bar at the bottom of the page.
+
+![Screenshot of FluentPlayer Settings with the Share button, Audio mini-player and Show as bottom bar switches](/images/integrations/connecting-with-fluentplayer/fluent-player-share-and-mini-player.webp)
+
+> [!Note]
+> If these switches are greyed out, update FluentPlayer to its latest version.
+
 ### Step 4: Manage Video Uploads and Embeds
 
 The most powerful part of this integration is controlling how videos are added to your community.
 
 * **Enable Video Upload:** Turn this on to allow video files to be uploaded directly into community posts. Use the **Who Can Upload?** option to restrict uploads to **Admins only**, **Admins and Moderators**, or **Everyone**.
 
-> **✨ Note:**
+> [!Note]
 > If you have a large community, we recommend restricting uploads to Admins or Moderators to save your server's storage space.
 
 * **Play Embedded Videos With FluentPlayer:** Turn this **ON** to force external links, like YouTube or Vimeo, to render using your custom FluentPlayer design. This hides external branding and keeps your community interface clean and uniform.
