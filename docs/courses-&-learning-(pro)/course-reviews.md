@@ -30,6 +30,7 @@ Reviews are off on every course until you turn them on.
 | **Who can write a review?** | Choose **Any enrolled student** or **Students who reached the progress below**. |
 | **Ask for a rating at (% course progress)** | The progress at which students are asked to rate the course. The default is 25. Use 100 to wait until the whole course is done. |
 | **Show the rating breakdown** | Shows how many reviews gave each star rating, and lets students filter reviews by stars. Turn it off to show only the average. |
+| **Reviews need approval** | Holds each new or edited review until a moderator approves it. See [Approve Reviews Before They Appear](#approve-reviews-before-they-appear). |
 
 If you turn reviews off later, existing reviews are hidden, not deleted.
 
@@ -80,6 +81,20 @@ FluentCommunity also asks students at a good moment. When a student reaches the 
 
 ![Rating prompt asking How would you rate this course](/images/course-and-learning/course-reviews/course-reviews-4.webp)
 
+## Reply to a Student Review
+
+As the course instructor, you can answer a review with one reply.
+
+1. Find the review in the course's **Reviews** tab.
+2. Click **Reply** below it.
+3. Write your answer, then click the **Reply** button.
+
+![Screenshot of the reply box under a student review](/images/course-and-learning/course-reviews/course-reviews-write-reply.webp)
+
+Your reply appears under the review with an **Instructor** label. Use the three-dot menu on your reply to edit or delete it.
+
+![Screenshot of a student review with a reply marked Instructor](/images/course-and-learning/course-reviews/course-reviews-instructor-reply.webp)
+
 ## Where Ratings Appear
 
 - **Course cards** show the average rating and the number of reviews.
@@ -109,3 +124,21 @@ Reviews follow the same [moderation rules](/content-moderation) as posts and com
 - A held review appears in the moderation queue. The student is told it will show once a moderator approves it.
 - Only approved reviews appear on the course and count toward the average.
 - Members can report a review they think is unfair. Reviews written by moderators can't be reported.
+
+### Approve Reviews Before They Appear
+
+You can check every review for a course before others see it. [Content moderation](/content-moderation) must be on.
+
+1. Open the course settings and go to the **Course Reviews** section.
+2. Tick **Reviews need approval**.
+3. Click **Save Changes**.
+
+![Screenshot of the Course Reviews settings with an arrow pointing at Reviews need approval](/images/course-and-learning/course-reviews/course-reviews-approval-setting.webp)
+
+A held review doesn't show on the course or count toward the average. The student is told it will appear once a moderator approves it.
+
+To approve it, open **Portal Settings**, click **Reviews**, then open the **Pending** tab. Open the three-dot menu on the review and click **Approve**.
+
+![Screenshot of the Pending tab with an arrow pointing at Approve in the review menu](/images/course-and-learning/course-reviews/course-reviews-pending.webp)
+
+The **Pending** and **Reported** tabs show a count, so you can see what needs your attention.
