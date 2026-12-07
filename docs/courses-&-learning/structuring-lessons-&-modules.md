@@ -17,7 +17,7 @@ Once you have created a course, the next step is to add the learning content. Fl
 ## Accessing the Course Structure Editor
 
 1.  Navigate to **Portal Settings → Course Management → Manage Courses**.
-2.  Click on the course you want to edit.
+2.  Click **Manage** on the course you want to edit.
 3.  On the course screen, click the **Lessons** tab (next to **Overview** and **Students**).
 
 This opens the Lessons screen for that course, showing its Type, Status, and Visibility, along with a running count of sections and lessons (e.g., "5 Sections • 0 Lesson").
@@ -41,7 +41,7 @@ Your new section will appear in the list, with a drag handle on the left for reo
 
 Now you can add individual lessons inside the section.
 
-1.  Click the **Add New** button on the right-hand side of the section row.
+1.  Click the **Add New** button on the right-hand side of the section row and choose **Lesson**. (Choose **Quiz** to add a quiz instead, see [Using the Quiz Module](/using-the-quiz-module).)
 2.  In the **Lesson Title** field, enter a title for the lesson (e.g., "Meet Your Instructor").
 3.  Click **Add** to create the lesson and stay on the Lessons screen, or **Add & Edit** to create it and jump straight into the lesson editor.
 

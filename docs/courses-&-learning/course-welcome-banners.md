@@ -15,7 +15,7 @@ Course Welcome Banners require the [FluentCommunity Pro version](/installation-&
 
 To start setting up your messages:
 
-1. Open the course you want to edit.
+1. Open the course you want to edit and click **Edit Info** next to the course title.
 2. Look at the top menu and click the **Welcome Banner** tab.
 
 ## Access Control & Default Lock Screens
@@ -53,7 +53,7 @@ Then finish the rest of the banner:
 
 4. Type a clear **Title** and **Description** to welcome your students and tell them what to do next.
 5. Under **Call to Action**, click the **+ Add button** to create clickable buttons. For each button you can type the text (Button Label), paste the link (Button Link), pick the style (Button Type), and choose whether it should open in a new tab.
-6. Check the box that says **Allow members to close the welcome banner** if you want to let students hide the message.
+6. Check the box that says **Allow members to close the welcome banner** if you want to let students hide the message. This option is only on the **Enrolled** tab.
 7. Click the dark **Update Info** button at the bottom to save this section.
 
 ![The Enrolled tab configured with an embedded video banner](/images/course-and-learning/course-welcome-banners/enrolled-video.webp)
@@ -89,7 +89,7 @@ Then finish the rest of the banner:
 
 ## Saving Your Work
 
-After you update both tabs, always click the dark **Save Changes & Close** button in the top-right corner of the screen to save everything to your course.
+After you update both tabs, you can also click the dark **Save Changes** button in the top-right corner of the screen to save everything to your course.
 
 ## Previewing Your Welcome Banner
 

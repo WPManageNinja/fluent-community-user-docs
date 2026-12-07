@@ -17,13 +17,13 @@ Privacy is configured from inside the course editor, so you'll start by opening 
 
 ![Opening a course from the Courses section](/images/course-and-learning/course-privacy/1.-Open-desired-Course-scaled.webp)
 
-2.  In the top-right corner, click the **Edit Lessons** button.
+2.  Click the **Edit Lessons** button next to the course title.
 
 ![The Edit Lessons button in the course header](/images/course-and-learning/course-privacy/2.-Edit-Lessons-button.webp)
 
-3.  Next, click the **Edit** button in the top-left corner to open the course settings.
+3.  Next, click the **Edit Info** button next to the course title to open the course settings.
 
-![The Edit button in the top-left corner of the course builder](/images/course-and-learning/course-privacy/3.-Edit-button.webp)
+![The Edit Info button next to the course title in the course editor](/images/course-and-learning/course-privacy/3.-Edit-button.webp)
 
 4.  Under **General Settings**, open the **Privacy** dropdown. You'll see three options: **Public**, **Private**, and **Secret**.
 
@@ -39,21 +39,24 @@ Anyone can view the course and enroll in it for free. This is the best choice fo
 
 The course is locked for everyone. Only members you add manually (or through automation) can access it, and users can also enroll by [paying a fee](/monetizing-your-courses).
 
-When you select **Private**, you get two **Lock Screen** options for what non-members see:
+When you select **Private**, a **Lock Screen Type** setting appears with three options for what non-members see:
 
-* **Default:** Shows FluentCommunity's standard lock screen.
 * **Custom:** Lets you design your own lock screen (requires FluentCommunity Pro). Once selected, open the **Lock Screen** tab from the top menu to access all the customization options.
+* **Default:** Shows FluentCommunity's standard lock screen.
+* **Redirect to an URL (Pro):** Sends visitors who are not enrolled to a URL you enter, such as your course sales page.
 
 ![Choosing a Custom lock screen type for a private course](/images/course-and-learning/course-privacy/5.-Custom-lock-screen-type-for-Private-Group-scaled.webp)
 
 #### Show Lessons and Reviews on the Lock Screen
 
-You can let people see what's inside a private course before they join. These options appear when **Lock Screen** is set to **Default**, and both are off at first.
+You can let people see what's inside a private course before they join. These options appear when **Lock Screen Type** is set to **Default**, and all are off at first.
 
+* **Show Paywalls in the default lock screen:** Visitors see the course's paywall options.
+* **Show Welcome Banner in the default lock screen:** Visitors see the course's [Welcome Banner](/course-welcome-banners).
 * **Show Lessons in the default lock screen:** Visitors see the list of lessons.
 * **Show Reviews in the default lock screen:** Visitors see the course rating and reviews summary. This needs [Course Reviews](/course-reviews).
 
-Tick both to show them as two tabs. Tick one to show only that section. Then save the course.
+Tick both **Lessons** and **Reviews** to show them as two tabs. Tick one to show only that section. Then save the course.
 
 ![Default lock screen showing the Lessons and Reviews tabs](/images/course-and-learning/course-privacy/course-privacy-11.webp)
 
@@ -89,14 +92,14 @@ To change the look of the lock screen, open the **Design** tab:
 
 ![The Design tab for styling the lock screen](/images/course-and-learning/course-privacy/8.-Design-tab-scaled.webp)
 
-When you're happy with the design, click **Save Changes & Close** to keep your changes.
+When you're happy with the design, click **Save Changes** in the top-right corner to keep your changes.
 
-![The Save Changes & Close button](/images/course-and-learning/course-privacy/9.-Save-Changes-Close-button-scaled.webp)
+![The Save Changes button on the Lock Screen tab](/images/course-and-learning/course-privacy/9.-Save-Changes-Close-button-scaled.webp)
 
 ### Secret
 
 The course is completely hidden from everyone. Only invited students can view and enroll in the content, making this ideal for private cohorts or beta groups.
 
-After choosing your privacy level, always click **Save Changes & Close** to apply your settings.
+After choosing your privacy level, always click **Save Changes** in the top-right corner to apply your settings.
 
 ![Selecting the Secret option and saving changes](/images/course-and-learning/course-privacy/10.-Secret-option-and-Save-Changes-button-scaled.webp)

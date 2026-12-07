@@ -115,7 +115,7 @@ Make the artwork at the page size in a tool such as Canva, upload it as the back
 
 A dynamic field is a placeholder that becomes real text when a certificate is issued.
 
-Twelve fields are available:
+Fifteen fields are available:
 
 | Field | Value |
 |---|---|
@@ -129,6 +129,7 @@ Twelve fields are available:
 | Expiry date | When it stops being valid, if you set an expiry |
 | Credential ID | The unique ID, for example `FC-QJPV-NEBZ-V4XV` |
 | Serial number | A running number for your own records |
+| Certificate title / description / date | Text you type when you [issue a certificate manually](#issue-a-certificate-manually). On a course certificate, the title is the course title and the date is the completion date |
 | Site name | Your community name |
 
 A student's name is never their login name.

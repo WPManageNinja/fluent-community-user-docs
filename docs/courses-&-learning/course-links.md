@@ -17,19 +17,19 @@ Links are managed inside the course editor, so you'll start by opening the cours
 
 ![Opening a course from the Courses section](/images/course-and-learning/course-links/1.-Open-desired-Course-2.webp)
 
-2.  In the top-right corner, click the **Edit Lessons** button.
+2.  Click the **Edit Lessons** button next to the course title.
 
 ![The Edit Lessons button in the course header](/images/course-and-learning/course-links/2.-Edit-Lessons-button-1.webp)
 
-3.  Next, click the **Edit** button in the top-left corner.
+3.  Next, click the **Edit Info** button next to the course title.
 
-![The Edit button in the top-left corner of the course builder](/images/course-and-learning/course-links/3.-Edit-button-1.webp)
+![The Edit Info button next to the course title in the course editor](/images/course-and-learning/course-links/3.-Edit-button-1.webp)
 
-4.  Open the **Course Links** tab from the top navbar, then click the **Add New Link** button.
+4.  Open the **Course Links** tab from the top navbar, then click the **Add New** button.
 
 ![The Add New Link button under the Course Links tab](/images/course-and-learning/course-links/4.-Add-New-Link-scaled.webp)
 
-5.  A popup appears where you fill in the link details. Once you're done, click **Save**.
+5.  The **Add Custom Link** popup appears. Fill in the link details, then click **Save**. The link is saved right away.
 
 ![The Add New Link popup with link details](/images/course-and-learning/course-links/Zoro-06-20-2025_04_21_PM-scaled.webp)
 
@@ -46,12 +46,13 @@ Here's what each field in the popup does:
 * **Open this link in a new tab:** Also checked by default. Uncheck it if you'd rather the link open in the same tab.
 * **Visibility:** Choose who can see the link:
     * **Everyone:** Visible to all users.
-    * **Logged-in Users Only:** Visible only to users who are logged into the platform.
+    * **Logged-in Only:** Visible only to users who are logged into the platform.
+    * **Public Only:** Visible only to visitors who are not logged in.
     * **By Space/Course Memberships:** Visible only to [members of the courses or spaces you select](/course-privacy).
 
-Once your links are added, click **Save Changes & Close** to apply them to the course. You can **Edit** or **Delete** any link at any time using its edit/delete controls.
+You can also click **Save Changes** in the top-right corner to save the whole list. Use the three-dot menu on any link to **Edit**, **Enable** or **Disable**, or **Delete** it.
 
-![The Save Changes & Close button after adding links](/images/course-and-learning/course-links/7.-Save-Changes-Close-button-scaled.webp)
+![The Save Changes button on the Course Links tab](/images/course-and-learning/course-links/7.-Save-Changes-Close-button-scaled.webp)
 
 Your links now appear in the top navbar of the course, ready for students to use.
 
