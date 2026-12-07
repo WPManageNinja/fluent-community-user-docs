@@ -47,7 +47,7 @@ Go to your **FluentCommunity** settings and open the **Mailing Settings** sectio
 * **From Email:** The address your emails are sent from. Use a valid address that matches your domain and your FluentSMTP connection — this keeps deliverability high and avoids spam filters.
 * **Reply-to Name (optional):** The name used for the reply-to address.
 * **Reply-to Email (optional):** Where replies should go if a member responds to a notification email.
-* **Email Footer:** The footer added to every FluentCommunity email. It's recommended to include your business name and address for compliance. You can also use smartcodes to insert dynamic links — see below.
+* **Email Footer:** Your own text, shown below the line that tells members why they got the email. It appears only after you change the default. Include your business name and address for compliance. You can also use the smartcodes below to insert dynamic links.
 * **Logo for Email Header:** Upload a logo to brand the top of your emails.
 
 The footer supports the same double-brace **smartcodes** used in [email templates](/customizing-email-templates-(pro)):

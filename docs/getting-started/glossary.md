@@ -78,7 +78,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Discussion Space**: The standard Space type for community discussions, posts, and comments. The default type when creating a new Space.
 
-**Drip Content** *(Pro)*: A Course enrollment mode that releases lessons on a time-based schedule after a student enrolls, rather than all at once.
+**Drip Content** *(Pro)*: Course content that opens over time instead of all at once. A **Structured** Course opens it a set number of days after each student enrolls. A **Scheduled** Course opens it on fixed dates. See also: [Lesson Drip & Unlock Emails (Pro)](/lesson-drip-and-unlock-emails).
 
 
 ## E

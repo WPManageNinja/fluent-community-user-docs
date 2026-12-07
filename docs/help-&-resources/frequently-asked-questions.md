@@ -100,7 +100,7 @@ Yes. Posts inherit the visibility of the Space they are published in. There are 
 
 **Can I pin a post to the top of a Space?**
 
-Yes. Click the three-dot menu on any post and select **Pin Post**. Pinned posts stay at the top of the Space feed.
+Yes. Click the three-dot menu on any post and select **Pin Post**. Pinned posts stay at the top of the Space feed. After a member has seen a long pinned post once, it is shortened with a **Show More** link. See [Pinned Posts](/posts-&-discussions#pinned-posts).
 
 **What media types can members embed in posts?**
 
@@ -152,11 +152,11 @@ Level-ups are triggered when a member reaches a configured point threshold. Admi
 
 **Is the course feature free or Pro?**
 
-Courses require FluentCommunity Pro.
+Courses are included in the free plugin. You can create courses, sections and lessons, and enroll students. FluentCommunity Pro adds quizzes, certificates, course reviews and lesson-level drip.
 
 **Is the quiz module free or Pro?**
 
-Basic quizzes are available in the free version. Pro adds image-based questions, answer randomization, and quiz analytics.
+Quizzes need FluentCommunity Pro.
 
 **Can I sell access to a course?**
 
@@ -186,11 +186,11 @@ Partly. With FluentCommunity Pro and Amazon S3 or Cloudflare R2, document downlo
 
 **What notification types does FluentCommunity support?**
 
-FluentCommunity supports in-app notifications, email notifications, and push notifications (browser-based). In-app and push notifications are free; email template customization requires Pro.
+FluentCommunity supports in-app notifications, email notifications, and push notifications (browser-based). In-app, email and push notifications are all available in the free plugin.
 
 **How do I customize email notification templates?**
 
-Go to **FluentCommunity → Portal Settings → Email Templates**. This requires FluentCommunity Pro. See [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)).
+Go to **Portal Settings → Email Settings**. There you can set the sender details, footer, header logo and default notifications. Removing the **powered by FluentCommunity** line needs FluentCommunity Pro. See [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)).
 
 
 ## Integrations
@@ -214,9 +214,13 @@ Yes. FluentCommunity provides an **Incoming Webhook**: you generate a webhook UR
 
 Yes. FluentCommunity includes a built-in migration tool for both platforms. See the [BuddyPress Migration](/buddypress-migration) and [BuddyBoss Migration](/buddyboss-migration) guides.
 
+**Can I migrate my courses from LearnDash?**
+
+Yes. The migration tool copies your courses, lessons, students and progress. Your LearnDash data stays as it is. Quizzes, certificates and course reviews need FluentCommunity Pro. See the [LearnDash Migration](/learndash-migration) guide.
+
 **Will my existing members and content be preserved after migration?**
 
-The migration tool imports members, groups (as Spaces), and activity data. Review the migration guide for your platform to understand what is and isn't included before running the migration on a live site.
+For BuddyPress and BuddyBoss, the migration tool imports members, groups (as Spaces), and activity data. Review the migration guide for your platform to understand what is and isn't included before running the migration on a live site.
 
 
 ## Billing & Licensing
