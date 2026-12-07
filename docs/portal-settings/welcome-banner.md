@@ -15,17 +15,17 @@ This guide will walk you through the steps to create and add the banner to your 
 
 ## Access the Welcome Banner
 
-First, go to the FluentCommunity feeds section. Click on the **three-dot** button in the top-right corner. Select the **Welcome Banner** option.
+First, go to the FluentCommunity feeds section. Click on the **three-dot** button in the top-right corner. Select the **Welcome Banner** option. This menu is shown to admins only.
 
 ![Opening the Welcome Banner option from the feed three-dot menu](/images/portal-settings/welcome-banner/welcome-banner-scaled.webp)
 
 ## Customize for Logged-In Members
 
-A popup window will appear, showing options for both logged-in and logged-out members. Toggle to enable the Welcome Banner for logged-in members and begin customization.
+The feed settings screen opens on its **Welcome Banner** tab (the **Feed Links** tab next to it manages the feed's links). It has two tabs, **Logged in** and **Logged out**. On the **Logged in** tab, turn on **Enable for logged in members** and begin customization.
 
 ### Banner Media Type
 
-- **Image:** Upload an image to display on the banner.
+- **Image:** Click **Upload Image** to add a featured image at the top of the banner. The recommended size is 1680 x 600 pixels.
 
 - **Video:** You can embed a video from platforms like YouTube, Vimeo, or Wistia — simply paste the video URL and click the **Embed** button.
 
@@ -35,7 +35,7 @@ A popup window will appear, showing options for both logged-in and logged-out me
 
 **Description**: Add a short description for the banner.
 
-**Call to Action (CTA)**: Click on the **+ Add Button** to include a call to action button. You can include multiple buttons here.
+**Call to Action (CTA)**: Click on **+ Add button** to include a call to action button. You can include multiple buttons here.
 
 - **Button Label:** Enter the text for the button (e.g., "Learn More").
 
@@ -47,9 +47,9 @@ A popup window will appear, showing options for both logged-in and logged-out me
 
 ![Adding call-to-action buttons to the banner](/images/portal-settings/welcome-banner/call-to-action-03.webp)
 
-**Allow members to close the welcome banner**: Check this box to let members close the Welcome Banner.
+**Allow members to close the welcome banner**: Check this box to let members hide the Welcome Banner.
 
-After that, click the **Update Info** or **Save Changes** button to apply all your changes.
+After that, click the **Update Info** button, or **Save Changes** at the top right, to apply all your changes.
 
 ![The completed Welcome Banner configuration](/images/portal-settings/welcome-banner/welcome-member-image-04-scaled.webp)
 
@@ -59,13 +59,13 @@ This Welcome Banner will be displayed on your feed like the screenshot below.
 
 - **Preview:** Copy the Welcome Banner link and paste it into a new browser tab to view the banner.
 
-- **Hide the Banner:** You can use the three-dot button to hide the banner.
+- **Hide the Banner:** If you allowed members to close it, a three-dot button on the banner offers **Hide Banner**.
 
 ![The Welcome Banner as it appears on the global feed](/images/portal-settings/welcome-banner/Preview-Banner-05.webp)
 
 ## Set Up for Logged-Out Users
 
-To create a banner for logged-out users, select the **Logged-Out** option in the popup. Follow the same steps as for [logged-in members](#customize-for-logged-in-members) to customize the banner.
+To create a banner for logged-out users, select the **Logged out** tab and turn on **Enable for logged out members**. Follow the same steps as for [logged-in members](#customize-for-logged-in-members) to customize the banner.
 
 ![Configuring the banner for logged-out visitors](/images/portal-settings/welcome-banner/logged-out-member-06-scaled.webp)
 
@@ -80,5 +80,5 @@ This page covers the banner on the **global feed**. Courses have their own separ
 :::
 
 ::: tip Adding links to the feed
-The global feed can also carry its own custom links, added via the **Feed Link** button. Those are documented alongside the other menu surfaces in [Menu Settings](/menu-settings).
+The global feed can also carry its own custom links, added from **Manage Links** in the same three-dot menu (or the **Feed Links** tab). Those are documented alongside the other menu surfaces in [Menu Settings](/menu-settings).
 :::

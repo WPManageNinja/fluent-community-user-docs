@@ -9,13 +9,17 @@ All the automated emails FluentCommunity sends, such as new comment alerts, repl
 
 Get this right once and every message your community sends carries your branding and stays compliant.
 
+::: tip
+Email Settings is available in the free plugin. Only the **Disable powered by FluentCommunity in the email footer (Pro)** option needs FluentCommunity Pro.
+:::
+
 > **Use Case:** Your emails currently arrive from "WordPress" with no logo, and members reply to them into a black hole. You set the **From Name** to your community name, point **Reply to email** at your support inbox, upload your logo, and add your business address to the footer, all in a single screen.
 
 ## How Your Emails Look
 
 All community and course emails share one design, so you don't have to style them one by one.
 
-* **Header:** your email logo, or your community name if you haven't added a logo.
+* **Header:** your email logo, or your community name if you haven't added a logo. Most emails also show a short label on the right, such as the space name or the dates a weekly digest covers.
 * **Accent color:** follows your portal's primary button color.
 * **Footer:** tells members why they got the email.
 
@@ -66,7 +70,7 @@ The double-brace tags are **smartcodes**, placeholders replaced with real values
 ### Branding
 
 * **Logo for Email Header:** upload the image that appears at the top of your emails. Click the pencil icon to swap it out.
-* **Disable powered by FluentCommunity in the email footer:** tick this checkbox to remove the plugin credit line from the bottom of every email.
+* **Disable powered by FluentCommunity in the email footer (Pro):** tick this checkbox to remove the plugin credit line from the bottom of every email. This option is shown only when Pro is active.
 
 ## Email Notification Settings
 
@@ -80,7 +84,7 @@ This section sets the **defaults for all community members**. Individual members
 | :--- | :--- |
 | **Email on new comment** | Sends an email to the post author when a new comment is added to their post. |
 | **Email on comment reply** | Emails a comment author when someone replies to their comment. |
-| **Email Announcement on Post** | Gives admins and moderators the option to send an email when they publish a post in a space. |
+| **Email Announcement on Post** | Gives admins and moderators the option to send an email when they publish a post in a space. When it is on, members also get an **An admin sends an announcement** row in their own notification settings. |
 
 That third setting is worth noticing: it doesn't email anyone by itself. It simply *adds the option* for admins and moderators, so they can decide post by post whether something is worth landing in every member's inbox.
 

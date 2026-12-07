@@ -46,6 +46,8 @@ MCP needs an adapter plugin to work. FluentHub provides it. If your site has no 
 
 Click **Install FluentHub**. WordPress installs and activates it, and the page then shows the connection details.
 
+The one-click **Install FluentHub** button needs FluentCommunity Pro. Without Pro, the card shows a **Get FluentHub** link instead. Download the plugin from it and install it yourself, as described below.
+
 ![MCP for AI Agents settings page with an arrow pointing at the Install FluentHub button](/images/portal-settings/mcp-for-ai-agents/mcp-install-fluenthub-full.webp)
 
 ::: info Prefer to install it yourself?
@@ -57,7 +59,7 @@ Another plugin on your site may already provide an MCP adapter. In that case the
 :::
 
 ::: info If FluentHub is installed but inactive
-The page tells you to activate FluentHub from the **Plugins** page. Activate it, then reload the page.
+With Pro active, the **Status** card shows an **Activate FluentHub** button. Without Pro, the page tells you to activate FluentHub from the **Plugins** page and gives you an **Open Plugins Page** link. Activate it, then reload the page.
 :::
 
 ## Step 3: Check the status
@@ -255,7 +257,7 @@ With Pro active, the assistant also gets these tools:
 | Tool | What it does |
 |---|---|
 | **List Moderation Queue** | Lists reported posts and comments, pending members, and join requests. |
-| **Review Report** | Approves or hides a reported post or comment. |
+| **Review Report** | Approves or hides a reported post or comment. Needs Content Moderation turned on. |
 | **Manage Member** | Approves, blocks, or unblocks a member. |
 | **Manage Space Members** | Adds or removes space members, sets roles, and approves join requests. |
 | **List Students** | Lists a course's students with their progress. |

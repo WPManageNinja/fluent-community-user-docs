@@ -85,14 +85,16 @@ Open your site's main address in a new browser tab. Your community should now be
 If making your community the entire homepage is more than you need, you can simply give it a cleaner, more professional URL like *yoursite.com/members*.
 
 1.  From your WordPress dashboard, navigate to **FluentCommunity**.
-2.  On the Dashboard page, find the **Change Community URL** setting.
-3.  In the **Change Community URL** field, enter a slug with no spaces (hyphens are fine). Examples: `community`, `members`, `hub`, `my-group`.
+2.  On the Dashboard page, click the **Change Community URL** link below the **Go to the portal** button.
+3.  In the field that appears, enter a slug with no spaces (hyphens are fine). Examples: `community`, `members`, `hub`, `my-group`.
 4.  Click the **Change Portal URL** button.
 5.  Go to **Settings → Permalinks** from your main WordPress menu and click **Save Changes** to refresh your site's link map.
 
 ![The Change Community URL setting](/images/portal-settings/community-as-homepage/FC-cahnge-URL-scaled.webp)
 
 That's it. Your community now has a clean, custom URL.
+
+> **✨ Note:** Only a site administrator can change the URL. If you set the slug in code (Goal 1), the field is locked and the page says the slug is already defined in `wp-config.php`. Deactivate that snippet or remove the `FLUENT_COMMUNITY_PORTAL_SLUG` line first if you want to change the URL here.
 
 ## Quick Fixes for Common Issues
 

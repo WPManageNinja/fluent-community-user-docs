@@ -14,7 +14,7 @@ While other settings control functionality, the options here are focused on what
 In the following articles, we will cover how to customize key display elements:
 
 * **Menu Settings:** Organize your top menu, profile dropdown, and sidebar links — adding, editing, grouping, and reordering items.
-* **Welcome Banner:** Add a banner with media and call-to-action buttons to your global feed, for both logged-in and logged-out visitors.
+* **Welcome Banner (Pro):** Add a banner with media and call-to-action buttons to your global feed, for both logged-in and logged-out visitors.
 * **Feed Sorting:** Set the default order posts appear in across your community feed.
 
 **Get Started:**
