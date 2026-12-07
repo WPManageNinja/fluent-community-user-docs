@@ -14,6 +14,7 @@ FluentCommunity gives you flexible options to control how your course content is
 3.  In the course editor, look for the main **Settings** panel, often located in a sidebar.
 
 <!-- TODO(screenshot): The course editor screen, with the main Settings panel highlighted. -->
+
 ## Course Layout Options
 
 This setting changes the visual presentation of your course for students.
