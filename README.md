@@ -71,7 +71,7 @@ The dev server starts at `http://localhost:5173` with hot reload.
 | Getting Started | `docs/getting-started/` | 6 |
 | Community Hub | `docs/community-hub/` | 28 |
 | Gamification (Pro) | `docs/gamification-(pro)/` | 3 |
-| Courses & Learning (Pro) | `docs/courses-&-learning-(pro)/` | 10 |
+| Courses & Learning | `docs/courses-&-learning/` | 10 |
 | Files & Media Storage | `docs/files-&-media-storage/` | 8 |
 | Portal Settings | `docs/portal-settings/` | 16 |
 | Monetization | `docs/monetization/` | 4 |
@@ -125,7 +125,7 @@ Article filenames are kebab-case and deliberately keep `&`, `(`, `)` so they mat
 ```
 add-custom-links-(pro).md
 space-settings-&-privacy.md
-courses-&-learning-(pro)/
+courses-&-learning/
 ```
 
 ### Images
