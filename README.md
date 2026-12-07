@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <strong>Live site:</strong> <a href="https://docs.fluentcommunity.co/">docs.fluentcommunity.co</a>
+</p>
+
+<p align="center">
   <img alt="VitePress" src="https://img.shields.io/badge/built%20with-VitePress-5145e6">
   <img alt="Content" src="https://img.shields.io/badge/articles-99-5145e6">
   <img alt="Node" src="https://img.shields.io/badge/node-%E2%89%A520-5145e6">
@@ -191,6 +195,7 @@ When restructuring — renaming, moving, or deleting a page — keep four things
 
 ## Links
 
+- **Live documentation** — [docs.fluentcommunity.co](https://docs.fluentcommunity.co/)
 - **Plugin website** — [fluentcommunity.co](https://fluentcommunity.co/)
 - **Developer docs** — [dev.fluentcommunity.co](https://dev.fluentcommunity.co/)
 - **VitePress docs** — [vitepress.dev](https://vitepress.dev)
