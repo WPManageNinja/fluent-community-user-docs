@@ -21,7 +21,7 @@ The module is disabled by default, so you'll activate and configure it first.
 
 ### Step 1: Open the Follower Module Settings
 
-1.  From your WordPress dashboard, go to **FluentCommunity → Portal Settings** and click the **Features & Addons** tab.
+1.  From your WordPress dashboard, go to **FluentCommunity → Settings** and click **Features & Addons** in the Portal Settings sidebar.
 2.  Find the **Follower Module** in the list of Advanced Features.
 3.  Click the **Settings** button next to it.
 
@@ -29,11 +29,13 @@ The module is disabled by default, so you'll activate and configure it first.
 
 ### Step 2: Configure and Save
 
-A **Follower Module Settings** window opens. Configure the following:
+A **Follower Module Settings** panel opens. Configure the following:
 
 * **Enable Follower Module:** Check this box to turn the entire feature on.
-* **Who can see the followers list:** Choose who can see the list of users who follow a member.
-* **Who can see the followings list:** Choose who can see the list of users a member is following.
+* **Who can see the followers list on the user's profile?:** Choose who can see the list of users who follow a member.
+* **Who can see the followings list on the user's profile?:** Choose who can see the list of users a member is following.
+
+The two privacy options show after you check **Enable Follower Module**.
 
 For both privacy options, you can choose:
 
@@ -51,9 +53,9 @@ Click the **Save Settings** button to finalize your configuration.
 
 Members can follow others to see their posts and updates more easily.
 
-* **How to Follow:** A **Follow** button appears on other members' [profile pages](/the-member-directory) and on their member cards in the [Member Directory](/the-member-directory). Clicking it makes them a follower.
-* **Notifications:** Use the notification icon to control notifications, so the followed user is alerted about new posts or comments.
-* **How to Unfollow:** Once you follow someone, the button changes to **Following**. Click it again to unfollow.
+* **How to Follow:** A **Follow** button appears on other members' [profile pages](/managing-user-profiles) and on their member cards in the [Member Directory](/the-member-directory). Clicking it makes you their follower. If that member already follows you, the button reads **Follow Back**.
+* **Email Notifications:** On the profile of someone you follow, click the bell icon next to the **Following** button to get an email when they publish a new post. Click it again to turn those emails off.
+* **How to Unfollow:** Once you follow someone, the button changes to **Following**. Hover over it (it reads **Unfollow**) and click it to unfollow.
 
 ![The Follow button on a member's profile](/images/community-hub/following-and-blocking-members/follow-module-4-scaled.webp)
 
@@ -79,14 +81,18 @@ Your feed instantly updates to show your curated view.
 
 For added privacy and safety, members can block other users. The block is silent — the other person is **not** notified.
 
-* **How to Block:** On any member's profile page, click the **three-dot** menu next to the **Follow** button, then select **Block**. Once blocked, you'll no longer see that member's posts.
+* **How to Block:** On any member's profile page, click the **three-dot** menu next to the **Follow** button, select **Block User**, and confirm with **Block**. Once blocked, their posts are hidden from your feed and they can't interact with you.
 
 ![The three-dot menu with the Block option on a member profile](/images/community-hub/following-and-blocking-members/follow-module-5-scaled.webp)
 
-**How to Unblock:** Members can manage everyone they've blocked from one place.
+**How to Unblock:** A member you've blocked shows a **Blocked** button in place of **Follow**, on their profile page and on their card in the **Members** directory.
 
-1.  Go to the main **Members** page of the community.
-2.  Click the **Blocked** tab.
-3.  Review everyone you've blocked and unblock them from here.
+1.  Open the blocked member's profile, or find them in the **Members** directory.
+2.  Hover over the **Blocked** button. It changes to **Unblock**.
+3.  Click **Unblock**.
 
-![The Blocked tab listing blocked members](/images/community-hub/following-and-blocking-members/follow-module-6-scaled.webp)
+::: info
+The **Blocked** tab at the top of the Members directory is an admin tool. It lists members whose community account status is **Blocked**, not the people you've blocked yourself.
+:::
+
+![The Blocked button on a blocked member's profile](/images/community-hub/following-and-blocking-members/follow-module-6-scaled.webp)

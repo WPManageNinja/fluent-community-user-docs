@@ -16,7 +16,7 @@ This section of the documentation covers all the features you and your members w
 * **Posts:** A member starts a conversation by creating a post within a specific **Space**. A post can contain rich text, images, videos, and links.
 * **Comments:** Other members can then reply to the post by leaving comments.
 * **Replies:** To keep conversations organized, users can reply directly to a specific comment, creating nested threads.
-* **Reactions & Mentions:** Members can give quick feedback with emoji reactions or pull other users into a conversation by @mentioning them.
+* **Reactions & Mentions:** Members can give quick feedback with a heart reaction or pull other users into a conversation by @mentioning them.
 
 This creates a dynamic and easy-to-follow discussion structure, familiar to anyone who has used modern social media platforms. In the following articles, we will explore how to use each of these features in detail.
 
@@ -53,7 +53,7 @@ Click **Show More** to read it again. If the post is edited, it shows in full on
 
 ## Text Emoticons (Pro)
 
-Type a text emoticon followed by a space, and it turns into an emoji. This works when **Emoji Module** is on under **Features & Addons**.
+Type a text emoticon followed by a space, and it turns into an emoji. This works in posts and comments when **Emoji Module** is on under **Features & Addons**. Press **Backspace** right after to get the original text back. The table shows the most common ones.
 
 | You type | You get |
 | :--- | :--- |
@@ -70,13 +70,13 @@ Type a text emoticon followed by a space, and it turns into an emoji. This works
 
 FluentCommunity allows you to publish posts at a future date and time using the scheduling feature.
 
-> **Note:** At this time, only **Admins** have permission to schedule posts in FluentCommunity.
+> **Note:** Scheduling posts requires FluentCommunity Pro. Only community admins and moderators, and Space admins and moderators, can schedule posts.
 
 ### How to Schedule a Post
 
 1. Navigate to the Space where you want to create a post.
 2. Open the post editor and write your content.
-3. Click the **calendar icon** in the top-right corner of the post editor.
+3. Click the **calendar icon** next to the **Post** button. On a phone, it's in the editor's top bar.
 
 A popup appears where you can set the date and time for your scheduled post.
 
@@ -88,8 +88,8 @@ A popup appears where you can set the date and time for your scheduled post.
 
 To view scheduled posts:
 
-1. Go to your **Profile**.
-2. Find the pinned notification for your scheduled posts.
+1. Go to your **Profile** and open the **Posts** tab.
+2. Find the notice "You currently have N scheduled posts to be published".
 3. Click **View Posts**.
 
 You will see all scheduled posts listed in one place.
@@ -99,7 +99,7 @@ You will see all scheduled posts listed in one place.
 From the scheduled posts list, you can:
 
 * **Publish Now** — Publish a scheduled post immediately.
-* **Reschedule** — Change the date and time of a scheduled post.
+* **Reschedule Post** — Change the date and time of a scheduled post.
 
 To edit or delete a scheduled post, click the **three-dot (...)** icon next to the post. You can then choose:
 

@@ -19,7 +19,7 @@ Any member of a Space can create a new post to engage with others.
  * **Add a Title (Optional):** You can include a title to help your post stand out and summarize the topic.
  * **Add Media and Attachments:** Use the icons along the bottom of the editor to upload images, videos, or GIFs. To learn how photos are laid out, reordered, and described, see [Posting Photos & the Photo Viewer](/posting-photos-and-photo-viewer).
  * **Inline Media:** You can now insert **Inline Images** directly within the text area by using the block selector or typing `/` to select the **Image** option.
- * **Select a Space:** If you are posting from the main Feed, use the **Select Space** dropdown at the top of the editor. The topic picker sits beside it.
+ * **Select a Space:** If you are posting from the main Feed, use the **Posting in: Select Space** dropdown at the top of the editor. If the Space has topics, a topic picker (Pro) sits beside it.
  * **Publish:** Once you are finished, click the **Post** button to publish it to the feed.
 
 ![Create a new Post](/images/community-hub/creating-and-editing/create-a-new-post-1.webp)
@@ -61,7 +61,7 @@ The table is added where your cursor is. Click a cell to type in it. On a phone,
 
 ### Share the Post
 
-You can also share the post with the link. To get the post link click on the **three-dot** button and you will find the link.
+You can also share the post with its link. Click the **three-dot (...)** button on the post and select **Copy Link**.
 
   ![Share Post](/images/community-hub/creating-and-editing/share-link-3.webp)
 
@@ -69,11 +69,11 @@ When a post is embedded in another post, clicking it opens the post in the post 
 
 ### Making a Post Unlisted (Pro)
 
-Some posts aren't meant for the main feed meeting notes for one team, an early draft you want feedback on, or a resource you only hand out when someone asks. Check the **Unlisted** box in the editor before publishing to keep the post out of every feed and listing. Anyone with the direct link can still open it normally.
+Some posts aren't meant for the main feed: meeting notes for one team, an early draft you want feedback on, or a resource you only hand out when someone asks. Community admins and moderators can make a published post **Unlisted** to keep it out of every feed and listing. Anyone with the direct link can still open it normally.
 
-You can flip an existing post to **Unlisted** or back to listed from its **Edit** screen at any time.
+To unlist a post, click the **three-dot (...)** menu on the post and select **Unlist Post**. Select **List Post** to show it in feeds again. You can also check or uncheck **Make unlisted** on the post's **Edit** screen.
 
-Unlisted posts carry a clear **Unlisted** badge, so there's never confusion about what's visible where. You'll still see your own unlisted posts on your profile timeline; nobody else will.
+Unlisted posts carry a clear **Unlisted** badge, so there's never confusion about what's visible where. They don't appear in the normal feed or profile timeline. To find them, choose **Unlisted** under **Visibility** in the feed's sort dropdown.
 
 > [!Note]
 > Moderators can review every unlisted post in one place using the visibility filter in the feed's sort dropdown. See [Content Moderation](/content-moderation).
@@ -87,7 +87,7 @@ If you need to make changes after publishing, you can easily modify or remove yo
 1.  Find the post you wish to edit in the Space's feed.
 2.  Click the **three-dot menu (...)** at the top right corner of the post.
 3.  Select **Edit** from the dropdown menu. This will re-open the post in the editor.
-4.  Make your desired changes and click **Update Post**.
+4.  Make your desired changes and click **Update**.
 
 To remove a post permanently, you can select **Delete** from the same three-dot menu.
 
@@ -96,4 +96,4 @@ To remove a post permanently, you can select **Delete** from the same three-dot 
 Now that you know how to create and edit posts, explore more community features.
 
 > **✨ Note:**
-> Only administrators and moderators have the additional ability to **Pin to Top** or manage reported content to maintain community standards.
+> Only community admins and Space admins can **Pin to top**, **Pin to sidebar**, or turn comments on or off for a post. Managing reported content is limited to admins and moderators.

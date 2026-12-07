@@ -15,16 +15,18 @@ Only Administrators can add members to **Spaces** or **Courses** directly from t
 
 To enroll a member in a new Space or Course from their profile, follow these instructions.
 
-First, navigate to the specific [**User Profile**](/managing-user-profiles) and select the **Spaces & Courses** tab to view their current list of joined areas.
+First, open the member's [**User Profile**](/managing-user-profiles). Click the **three-dot (...)** menu at the right of the profile tabs and select **Add To Space/Course**.
 
-Click the **+ Add to Space / Course** button located at the top right of the enrollment list.
+::: info
+The three-dot menu on a profile appears when the **Follower Module** (Pro) is enabled, or when an add-on adds its own button there. If you don't see it, use the Space's **Members** tab instead. See [Assigning User Roles](/assigning-user-roles).
+:::
 
-![The Spaces & Courses tab on a user profile with the Add to Space / Course button](/images/community-hub/add-users-from-profile/add-user-1-scaled.webp)
+![The three-dot menu on a member profile with the Add To Space/Course option](/images/community-hub/add-users-from-profile/add-user-1-scaled.webp)
 
-An **Add User to Spaces/Courses** pop-up modal will appear on your screen. Select the desired **Space/Course** from the dropdown options.
+The **Add User to Space/Course** panel opens on the right. Select the desired Space or Course in the **Select Space/Course** field.
 
-After selecting the space, choose the [**Membership Role**](/assigning-user-roles) (such as Member, Moderator, or Admin) from the corresponding dropdown option. Click the **Add to Space** button to finalize the enrollment.
+If you picked a Space, choose the [**Membership Role**](/assigning-user-roles) (**Member**, **Moderator**, or **Admin**). Courses have no role field. Click **Add to Space** (or **Add to Course**) to finish.
 
-Once you click the button, the new Space or Course will immediately appear in the user's enrollment list.
+The new Space or Course then shows on the member's **Spaces** or **Courses** tab.
 
-![The Add User to Spaces/Courses modal with space and role dropdowns](/images/community-hub/add-users-from-profile/add-spaces-member-2.webp)
+![The Add User to Space/Course panel with space and role fields](/images/community-hub/add-users-from-profile/add-spaces-member-2.webp)

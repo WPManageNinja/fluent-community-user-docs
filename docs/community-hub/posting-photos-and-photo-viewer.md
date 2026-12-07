@@ -28,7 +28,7 @@ The first photo is the hero photo, and it decides the whole layout. Put your bes
 ## Add Photos to a Post or Comment
 
 1. Open the post or comment composer.
-2. Click the photo icon in the toolbar under the text box, then choose a photo. Repeat for each photo you want to add.
+2. Click the photo icon in the toolbar under the text box, then choose one or more photos. You can repeat this to add more.
 3. Wait for each photo to finish uploading. Your photos appear as small thumbnails in the composer.
 4. Click **Post**.
 
@@ -38,7 +38,7 @@ You can add photos the same way when you write a comment.
 
 ### Photo Limit
 
-Each post has a limit on how many photos and videos it can hold. The default is **4**. If a member goes over the limit, FluentCommunity tells them they can upload a maximum of that many images per post.
+Each post has a limit on how many photos it can hold. The default is **4**. If a member goes over the limit, FluentCommunity tells them they can upload a maximum of that many images per post.
 
 The limit applies to posts and comments, and inline images count toward it. Site admins and community moderators have no limit.
 
@@ -72,17 +72,18 @@ The description does two things:
 
 If you skip it, nothing changes. A screen reader then reads the photo only by its number, such as "Photo 3 of 7."
 
-To change a description later, open the **ALT** button again and select **Edit photo description**.
+To change a description later, click the photo's **ALT** button again and edit the text.
 
 ## Use the Photo Viewer
 
 Click a photo in any post to open the viewer. From there you can:
 
 - **Move between photos.** Use the left and right arrows, the thumbnails along the bottom, or swipe on a phone. Photos slide as you move. A counter at the top left, such as **3 / 7**, shows where you are.
-- **Zoom in and out.** Use the zoom buttons at the top right, or pinch on a phone. Zoom follows your cursor, or your fingers, instead of jumping to the middle of the photo. The third button fits the photo back to the screen.
+- **Zoom in and out.** Use the zoom buttons below the photo, double-click the photo, or pinch on a phone. Zoom follows your cursor, or your fingers, instead of jumping to the middle of the photo. The third button fits the photo back to the screen.
 - **Drag** a zoomed photo to see a different part of it.
 - **Read the caption.** The description you added shows under the photo.
 - **See who posted it.** The author's name and time show at the bottom left. Click **View post** at the bottom right to go to the full post.
+- **See all photos at once.** In a post with several photos, click the grid button to show every photo and video in the post.
 - **Close the viewer.** Click the **X** at the top right.
 
 ![The photo viewer open on a photo, with the caption below it and an arrow pointing at the caption](/images/community-hub/posting-photos-and-photo-viewer/photos-viewer-2.webp)

@@ -16,7 +16,7 @@ In FluentCommunity, **Spaces** are the foundational building blocks of your comm
 You can create a new space directly from the front-end of your community portal.
 
 1.  From the main community header, click on the **Spaces** tab.
-2.  On the "All Spaces" page, click the **New Space** button in the top-right corner.
+2.  On the "All Spaces" page, click the **New Space** button in the top-right corner. Only community admins see this button.
 
 This will launch the space creation wizard.
 
@@ -29,7 +29,7 @@ The first step is to choose what kind of space you want to create. A popup will 
 
 * **Discussion Space:** This is the standard and most common space type, perfect for discussions, questions, and sharing content.
 * **Course:** This creates a dedicated space for a FluentCommunity course.
-* **Link (Pro):** This Pro feature allows you to create a space that links directly to an external URL.
+* **Link (Pro):** This Pro feature creates a sidebar link to any URL. See [Add Custom Links (Pro)](/add-custom-links-(pro)).
 
 For this guide, we will select **Discussion Space** and click **Next**.
 
@@ -50,16 +50,16 @@ This is where you'll set up the core identity and privacy for your new space.
 
 This is a crucial step for controlling your space's privacy.
 
-* **Privacy:** Choose who can see and join this Space.
-    * **Public:** Anyone can see the space, its members, and its posts. You can also check "Allow users to request to join this Space" if you want to approve members first.
+* **Privacy:** Choose who can see and join this Space. New spaces start as **Private**.
+    * **Public:** Anyone can view the posts without joining, but only members can create posts.
     * **Private:** The space is listed in the directory, but only members can see the content. When you select "Private," a new "Lock Screen Type" option appears:
         * [**Custom Lock Screen:**](/customizing-the-lockscreen) This lets you create a custom message or design for what non-members see when they land on this space.
         * **Default Lock Screen:** This will show a standard, default message that the space is private.
-        * **Redirect to a URL:** Redirects non-members to a different page entirely (like a sales or landing page).
+        * **Redirect to an URL (Pro):** Redirects non-members to a different page entirely (like a sales or landing page).
     * **Secret:** The space is completely hidden and invisible to non-members. It can only be accessed via a direct link by members who have been invited.
-* **Show Paywalls in Default Lock Screen:** When using the Default Lock Screen, check this to display any configured paywall content to non-members.
-* **Allow users to request to join this Space:** When enabled, non-members can submit a join request. Admins and Moderators approve or reject requests from the Space's Members tab.
-* **Who can view space members:** Controls who can see the member list for this Space. Options: *Member Only*, *Admin/Moderator Only*, *Any Logged-in User*, or *Anyone*.
+* **Allow users to request to join this Space:** Shown for a Private space with the Default Lock Screen. When enabled, non-members can submit a join request, which a Space Admin approves or declines from the **Pending** list on the Space's Members tab.
+* **Show Paywalls in Default Lock Screen:** Also shown for a Private space with the Default Lock Screen. Check this to display any configured paywall content to non-members.
+* **Who can view space members:** Controls who can see the member list for this Space. Options: *Members Only*, *Admin/Moderators Only*, *Any Logged in users*, or *Anyone*.
 
 Once you have configured these settings, click **Next**.
 
@@ -72,9 +72,11 @@ This final step controls the look, features, and content organization of your ne
 #### Features Customizations
 
 * **Only admin or moderators can create post:** Turns the Space into an announcement-style area where regular members can read and comment, but cannot create new posts.
+* **Only verified members can create posts (admins and moderators can always post):** Only members with a verified badge can start new posts in this Space.
 * **Show Right Sidebar on Space:** Enabled by default. Displays the "About" and "Recent Activities" widgets inside the Space.
 * **Hide Members count from spaces page (when members page access unavailable):** Hides the member count from the All Spaces directory for users who do not have access to the Space members list.
-* **Enable File/Document Library for this space:** Adds a dedicated **Files** tab to the Space where members can upload and share documents.
+* **Enable File/Document Library for this space (Pro):** Adds a dedicated **Documents** tab to the Space where members can upload and share documents.
+* **Enable Media Gallery for this space (Pro):** Adds a **Media** tab that collects the photos and videos posted in the Space.
 
 #### Default Post Sort By
 
@@ -97,17 +99,17 @@ This final step controls the look, features, and content organization of your ne
 
 * **Topic navigation (Pro):** Categorize posts within your Space. Select up to 20 topics from the dropdown. Members can then filter the Space feed by topic.
     * Click **+ New** to create a topic directly from this window.
-    * Click **Manage all topics** to go to the full topic management page, where you can drag and drop topics into the order you want them to appear in the filter dropdown.
-* **Make members select a topic:** Requires members to choose a topic before creating a new post in this Space.
+    * Click **Manage all topics** (admins only) to go to the full topic management page, where you can drag and drop topics into the order you want them to appear in the filter dropdown.
+* **Make members select a topic (Pro):** Requires members to choose a topic before creating a new post in this Space. You must select at least one topic to use this option.
 
-#### Group Chat
+#### Space Chat (Pro)
 
-* **Enable group chat for this space members:** Creates a dedicated real-time group chat room for all members of this Space.
+* **Enable chat for this space's members:** Creates a dedicated real-time group chat room for all members of this Space. This option only appears when the FluentCommunity Chat add-on is active.
 
 #### Images
 
-* **Thumbnail / Open Graph Image (Recommended Size: 1200×630):** Used on the All Spaces card preview and when the Space URL is shared on social media.
-* **Featured Image (Recommended size: 1600×500) Optional:** Shown as a banner at the top of the Space homepage.
+* **Thumbnail / Open Graph Image (Recommended Size: 1200 x 630):** Used on the All Spaces card preview and when the Space URL is shared on social media.
+* **Featured Image (Recommended size: 1600x500) - Optional:** Shown as a banner at the top of the Space homepage.
 
 ![Create a Discussion Space - Customization](/images/community-hub/create-new-space/create-new-space-4.webp)
 

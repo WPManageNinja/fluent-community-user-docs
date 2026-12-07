@@ -21,7 +21,7 @@ The **Menu** tab in Space Settings is where you control everything a member sees
 
 A Space's navigation is made of two separate rows, each managed in its own list:
 
-* **Primary Menu**: The tab bar at the top of the Space. This holds the built-in tabs (**Posts**, **Members**), the **Media** module tab, any [Space Pages (Pro)](./space-pages-(pro).md) you've published, and any custom link you add here.
+* **Primary Menu**: The tab bar at the top of the Space. This holds the built-in tabs (**Posts**, **Members**), the **Media** and **Documents** module tabs (Pro, when enabled for the Space), any [Space Pages (Pro)](./space-pages-(pro).md) you've published, and any custom link you add here.
 * **Secondary Links**: The sub bar just beneath the Space header. This row is for the extra links you don't want crowding the main tab bar a resource library, a booking page, a showcase.
 
 The **PREVIEW** panel at the top of the Menu tab renders both rows exactly as members will see them, and updates as you make changes.
@@ -39,20 +39,21 @@ Each row lists its tabs and links with a drag handle, a type badge (**Built-in**
 * **Hide**: Click the **eye** icon to disable a tab without deleting it. A disabled tab drops out of the live preview and the Space's navigation but keeps its settings, so you can turn it back on later.
 
 > [!Important]
-> At least one tab always stays visible. You can never hide every tab in a Space, there's a built-in safety net so members can never be left with no way to navigate.
+> At least one tab in the Primary Menu always stays visible. You can never hide every tab in a Space, there's a built-in safety net so members can never be left with no way to navigate.
 
 ## Adding a New Tab or Link
 
 Click **Add New** above either row to open the **Add Custom Link** panel.
 
 * **Name of the Link**: The label members see. You can add an emoji or icon beside it from the picker to the left of the field.
+* **Link to**: Shown when the Space has published [Space Pages](./space-pages-(pro).md). Choose **Space Page** to pick one of them from a list, or **Custom URL** to enter an address. A page linked this way replaces its automatic menu entry, so it's never listed twice.
 * **URL**: A full URL for external links (`https://example.com`), or a path starting with `/` for internal links (`/members`) — including a [Space Page's](./space-pages-(pro).md) own URL.
 * **Placement**: Choose **Primary Menu** or **Secondary Links** right from the form. You can always move it later — see [Moving a Link Between Rows](#moving-a-link-between-rows).
 * **Enable this link**: Leave it checked to make the link live immediately, or add it now and switch it on later.
 * **Open this link in a new tab**: Checked by default, recommended for external URLs so members don't lose their place in the community.
-* **Visibility**: Choose **Everyone**, **Logged-in only**, **Public only**, or **By Space/Course Memberships** to pick the specific Spaces or courses whose members can see the link.
+* **Visibility**: Choose **Everyone**, **Logged-in Only**, **Public Only** (logged-out visitors only), or **By Space/Course Memberships** to pick the specific Spaces or courses whose members can see the link.
 
-Click **Save** and the link appears in whichever row you placed it in, ready to be dragged into position.
+Click **Save** and the link appears in whichever row you placed it in, ready to be dragged into position. Changes on the Menu tab save right away; there is no separate Save Changes button. To remove a custom link, open its edit panel and click **Delete**.
 
 ![The Add Custom Link panel with Name, URL, Placement, Enable, Open in new tab and Visibility fields](/images/community-hub/space-menu-manager/add-a-custom-link-2.webp)
 

@@ -74,4 +74,4 @@ When interacting within a conversation thread, hovering over or interacting with
 > **⚠️ Important:**
 > Blocking or deleting a conversation affects your private chat experience. Use these options when you need to maintain privacy or safety in your community.
 
-> **✨ Note:** Administrators can also configure **Messaging Settings**, such as requiring a minimum number of **Points** before a member can initiate a new message thread.
+> **✨ Note:** Administrators can also configure **Messaging Settings** (under **Features & Addons**), such as who can start a one-to-one conversation (**Any Community Members** or **Only Moderator and Admins**) and, when any member can, a minimum number of **Points** before a member can initiate a new message thread.

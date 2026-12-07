@@ -25,11 +25,11 @@ Here, you'll see a list of supported social media platforms. Toggle each platfor
 
 ## Adding Your Social Media Links
 
-Once social links are enabled, users can add their profiles to supported platforms. To add these links, go to your **Profile**. Click the **Add Social Links** button.
+Once social links are enabled, users can add their profiles to supported platforms. To add these links, go to your **Profile** and click **+ Add social links** in the **About** section (shown while you have no links yet), or click **Edit Profile**.
 
 ![The Add Social Links button on a member profile](/images/community-hub/social-links-customization/Adding-your-social-media-links-03.webp)
 
-Scroll down and select the social media platform where you want to add your profile link. Enter your **username** or **profile URL** for the selected platform.
+In the profile editor, scroll down to the **Social Links** section. Each enabled platform has its own field, with the platform's web address already filled in front of it. Enter your **username** or profile path in the field for each platform you use.
 
 Once all desired links are added, click the **Save Changes** button.
 
@@ -37,9 +37,9 @@ Once all desired links are added, click the **Save Changes** button.
 
 ## Customizing Social Links
 
-If you want to edit or customize your social links, go to the [**Profile's About** section](/managing-user-profiles). Here, you can view your social media links.
+Your saved links show in the **Social Links** list in your [Profile's **About** section](/managing-user-profiles). Clicking a link there opens that social profile in a new tab; it doesn't edit it.
 
-Now, locate the **Social Links** dropdown and click the **Social Icon** of the platform you want to customize. Next, modify your username or profile **URL**.
+To change or remove a link, click **Edit Profile** (or the pencil icon in the **About** section), scroll to **Social Links**, and change or clear the field for that platform.
 
 After that, click **Save Changes** to update your social links.
 

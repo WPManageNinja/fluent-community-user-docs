@@ -15,7 +15,7 @@ FluentCommunity's role system is designed to be simple and powerful.
 
 * **Member:** The standard role for users who join a Space. Members can create posts, comment, and interact with content but cannot edit or delete other members' content.
 * **Moderator:** Has all Member abilities, plus permission to edit or delete any post or comment within that Space. Ideal for trusted community volunteers.
-* **Admin:** Has Moderator abilities, plus control over Space settings, member management (approve, remove, or block), and Space customization.
+* **Admin:** Has Moderator abilities, plus control over Space settings, member management (add, approve, remove, or change roles), and Space customization.
 * **Site Admin (WordPress Administrator):** A WordPress-level role, not a FluentCommunity Space role. WordPress Administrators have full control over FluentCommunity and all Spaces by default.
 
 ## Viewing Your Role in a Space

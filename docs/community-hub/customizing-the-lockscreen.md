@@ -1,14 +1,14 @@
 ---
 title: Customizing The Lockscreen
-description: Customize the lockscreen for your private and secret Spaces in FluentCommunity to encourage new member sign-ups and explain space benefits.
+description: Customize the lockscreen for your private Spaces in FluentCommunity to encourage new member sign-ups and explain space benefits.
 ---
 
 # Customizing The Lockscreen
 
-The Lock Screen is the "front door" to your gated content. When a non-member or a logged-out user tries to access a private Space, they won't see an "Access Denied" error; instead, they see this custom-designed page. It is your opportunity to explain the value of your Space and provide a clear path for users to join.
+The Lock Screen is the "front door" to your gated content. When a non-member or a logged-out user tries to access a Private Space, they won't see an "Access Denied" error; instead, they see this custom-designed page. It is your opportunity to explain the value of your Space and provide a clear path for users to join.
 
 ::: tip
-The Lock Screen editor requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+Saving a custom Lock Screen requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated. Without Pro you can open the editor, but the button reads **Save Changes (Pro Required)**.
 :::
 
 ## How to Access the Editor
@@ -23,7 +23,7 @@ Each Space has its own unique **Lock Screen** configuration.
 
 4.  Once the settings modal opens, click the **Lock Screen** tab at the top.
 
-> **💡 Pro Tip:** If you don't see the Lock Screen tab, go to the **General Settings** tab and ensure **Privacy** is set to *Private* or *Secret*, and the **Lock Screen Type** is set to *Custom*.
+> **💡 Pro Tip:** If you don't see the Lock Screen tab, go to the **General Settings** tab and ensure **Privacy** is set to *Private* and the **Lock Screen Type** is set to *Custom Lock Screen*, then click **Save Changes**. Public and Secret spaces don't use a lock screen.
 
 On the left, you will see a list of active blocks like *Banner*, *Description*, and *Call to Action*. You can click on the **Pencil icon button** for these labels to jump directly to the settings for that section.
 
@@ -41,7 +41,7 @@ When you click on the **Pencil icon button** to edit the Banner section, the lef
 * **Description:** Use this space to list the benefits of joining, what members get, and why it's worth it.
 * **Button Label:** Customize the text on your action button, such as "Join Now," "Get Instant Access," or "Enroll Today".
 * **Button Link:** Enter the destination URL (e.g., your FluentCart checkout page).
-* **Open In New Tab:** Use this toggle if you want to keep the current page open while the user goes to the checkout.
+* **Open in New Tab:** Use this toggle if you want to keep the current page open while the user goes to the checkout.
 
 ![Lock Screen Settings](/images/community-hub/customizing-lock-screen/customize-lock-screen-3.webp)
 

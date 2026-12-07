@@ -7,7 +7,7 @@ description: Use and configure the Member Directory in FluentCommunity, a centra
 
 The **Member Directory** is a central hub where people in your community can discover, search, and connect with each other. Think of it as your community's "people finder" where members can quickly identify who is active and relevant to their interests.
 
-> **Use Case:** A new member joins and wants to find experienced users in a specific niche. They can open the Member Directory, search by name or keyword, and follow the right people immediately.
+> **Use Case:** A new member joins and wants to find experienced users in a specific niche. They can open the Member Directory, search by name or username, and follow the right people immediately.
 
 <VideoEmbed id="FBp2LE5sbC0" title="Unite Members &amp; Build Stronger Connections with FluentCommunity" />
 
@@ -15,11 +15,11 @@ The **Member Directory** is a central hub where people in your community can dis
 
 For members, the directory is available from the front-end community navigation, usually under the **Members** tab.
 
-For administrators, you can view and manage members from the back-end by navigating to **FluentCommunity → Members** in your WordPress dashboard.
+Administrators can also open it from the WordPress dashboard with **FluentCommunity → Members**. Admins see extra **Active**, **Pending**, and **Blocked** tabs to filter members by account status.
 
 The Member Directory is more than a static user list. It includes tools that make discovery easy:
 
-* **Search Members:** Find people by display name, username, or relevant profile keywords.
+* **Search Members:** Find people by display name or username.
 * **Sort Results:** Reorder the list by criteria such as **Last Activity**, **Display Name**, or **Joining Date** and choose the direction, ascending or descending.
 * **Quick Profile Context:** Each row/card gives useful at-a-glance context (name, username, joined date, and activity info).
 * **Follow and Connect (Pro):** Members can follow others directly from the directory to build meaningful connections.
