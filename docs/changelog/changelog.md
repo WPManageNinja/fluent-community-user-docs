@@ -7,6 +7,61 @@ description: All notable changes to the FluentCommunity WordPress plugin, newest
 
 All notable changes to **FluentCommunity** are documented here, newest first.
 
+## FluentCommunity v2.17.0
+
+*Released on Dec 4, 2026*
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• LearnDash Course Migration
+• Lesson Drip With Release Dates and Unlock Emails (Pro)
+• Quizzes, Certificates and Course Reviews in LearnDash Migration (Pro)
+• Lessons Move With Their Section’s Release Date (Pro)
+• Instructor Replies on Course Reviews (Pro)
+• Approval Before a Course Review Appears (Pro)
+• Pending and Reported Counts on the Course Review Tabs (Pro)
+• Featured Image and an Empty State on the Lesson Page
+• Share Button and Mini-Player for Feed and Lesson Videos
+• Text Emoticons Turn Into Emoji, With a Filter to Turn It Off (Pro)
+• Email Filters and a Follower Role for Add-on Post Types
+• Search Palette Hooks and Conditional Settings Fields for Add-ons
+• Filters for Post Excerpts and Verified Email Signups
+```
+
+```markdown [🚀 Improvements]
+• Redesigned System and Pro Emails on One Shared Layout
+• Phone Layouts for Lessons, Posts, Menus and Spaces
+• Photo Lightbox Opening and Pinned Posts That Collapse After One Read
+• Insights Stat Tiles and Fewer Queries in Lists, Push and Lesson Images
+```
+
+```markdown [🔒 Security]
+• Lesson, Document, Comment and Member Email Access Hardening
+```
+
+```markdown [🐞 Bug fixes]
+• Course Review Moderation Actions, Counts and Notices (Pro)
+• Weekly Digest Links and Course Reminder Sending the Digest Alone
+• Mention and Event Emails Ignoring Preference or Sent Blank
+• Post Page Freezing After Swipe Back and Fields Zooming on Phones
+• Head Tags, Titles and Images in Classic Portal Mode
+• Blank Course Pages Without Lessons or a Tab in the URL
+• Duplicate Slugs on Copied Lessons and Lessons With the Same Title
+• Comments on Lessons With Comments Off and Likes on Hidden Comments
+• Held Content Counts and the Publish Label Unpublishing
+• Composer Topic Box and the Media Limit Counting Inline Images
+• Course Progress Count Above Total and Post Limit Counting Lessons
+• Quiz Answers of 0 and Accented Answers Marked Wrong (Pro)
+• Non-Numeric FluentCRM IDs Turning Into Contact 1 (Pro)
+• Space Leave Count on Declined Requests and Data Left by User Delete
+• Feed Crash on a Comment With No Rendered Text
+• FluentCRM Lesson Automations Ignoring the Restart Setting
+• Dailymotion Links and FluentPlayer Titles Blocked by Firewalls
+```
+
+:::
+
 ## FluentCommunity v2.16.0
 
 *Released on Nov 26, 2026*
