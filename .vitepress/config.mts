@@ -285,6 +285,7 @@ export default defineConfig({
               { text: 'Creating Your First Course', link: '/creating-your-first-course' },
               { text: 'Structuring Lessons & Modules', link: '/structuring-lessons-&-modules' },
               { text: 'Course Layouts & Enrollment', link: '/course-layouts-&-enrollment' },
+              { text: 'Lesson Drip & Unlock Emails (Pro)', link: '/lesson-drip-and-unlock-emails' },
               { text: 'Adding Videos & Attachments', link: '/adding-videos-&-attachments' },
               { text: 'Course Privacy', link: '/course-privacy' },
               { text: 'Course Links', link: '/course-links' },
@@ -432,6 +433,7 @@ export default defineConfig({
         items: [
         { text: 'BuddyPress Migration', link: '/buddypress-migration' },
         { text: 'Buddyboss Migration', link: '/buddyboss-migration' },
+        { text: 'LearnDash Migration', link: '/learndash-migration' },
         ]
       },
       {
