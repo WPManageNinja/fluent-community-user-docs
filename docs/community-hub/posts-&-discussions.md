@@ -43,6 +43,29 @@ When a member creates a post, they do not set privacy separately on the post its
 
 Separately from the Space's privacy level, an individual post can also be marked **Unlisted**. An unlisted post is hidden from every feed and listing — but anyone with its direct link can still open it normally, and the author still sees it on their own profile timeline. See [Creating & Editing Posts](/creating-&-editing-posts) for how to set it.
 
+## Pinned Posts
+
+Pinned posts stay at the top of a Space feed. Members see a pinned post in full the first time. After that, a long pinned post is shortened, so newer posts are easier to reach.
+
+Click **Show More** to read it again. If the post is edited, it shows in full once more.
+
+![Screenshot of a shortened pinned post with an arrow pointing at Show More](/images/community-hub/posts-and-discussions/pinned-post-collapsed.webp)
+
+## Text Emoticons (Pro)
+
+Type a text emoticon followed by a space, and it turns into an emoji. This works when **Emoji Module** is on under **Features & Addons**.
+
+| You type | You get |
+| :--- | :--- |
+| `:)` | 🙂 |
+| `:D` | 😀 |
+| `;)` | 😉 |
+| `:(` | 🙁 |
+| `<3` | ❤️ |
+| `(y)` | 👍 |
+
+![Screenshot of the post editor where typed emoticons have turned into emoji](/images/community-hub/posts-and-discussions/text-emoticons-emoji.webp)
+
 ## Scheduled Posts
 
 FluentCommunity allows you to publish posts at a future date and time using the scheduling feature.
