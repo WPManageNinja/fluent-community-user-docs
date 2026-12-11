@@ -27,11 +27,11 @@ To install FluentEvent, go to **Plugins → Add New Plugin → Upload Plugin**, 
 
 FluentEvent adds nothing to your portal until you turn it on. Until then, members can't see events, the **Events** page, or the **Events** tab in Spaces.
 
-1. In the portal, open **Portal Settings** and choose **Features & Addons**.
-2. Scroll to **Recommended Plugins and Addons**.
+1. In the portal, open **Settings** and choose **Features and add-ons** under **Add-ons**.
+2. Scroll to the **Fluent plugins** card.
 3. Find **FluentEvent** and click **View Settings**. The card shows an **Installed** badge when the plugin is active.
 
-![The FluentEvent card in Recommended Plugins and Addons with an arrow pointing at View Settings](/images/integrations/community-events-with-fluentevent/events-01-fluentevent-card.webp)
+![The FluentEvent card in Fluent plugins with an arrow pointing at View Settings](/images/integrations/community-events-with-fluentevent/events-01-fluentevent-card.webp)
 
 4. In the **FluentEvent Settings** panel, tick **Enable FluentEvent**.
 5. Check the **Events URL slug**. The default is `events`, so your Events page is at `yoursite.com/portal/events`.
@@ -51,12 +51,12 @@ After you enable FluentEvent, turn on the two places where members find events.
 
 ### The Events Link in the Portal Menu
 
-1. Go to **Portal Settings → Menu Settings**.
+1. Go to **Settings → Navigation** and open the **Menus** tab.
 2. Find **Events** under **Primary Menu Items**. It shows an **Enabled** or **Disabled** badge.
 3. Click the three dots at the end of the row. If **Events** is disabled, choose **Enable**. The menu also lets you choose **Edit** to rename the link or change its icon. You can drag the row to move it.
 4. Click **Save Settings**.
 
-![Menu Settings with the three-dot menu open on the Events row and an arrow pointing at the three dots](/images/integrations/community-events-with-fluentevent/events-03-menu-settings-events.webp)
+![Navigation settings with the three-dot menu open on the Events row and an arrow pointing at the three dots](/images/integrations/community-events-with-fluentevent/events-03-menu-settings-events.webp)
 
 The link opens the **All Events** page, which lists events from the whole community.
 
@@ -101,14 +101,14 @@ Only administrators can create events. Members can RSVP but can't create events.
 
 2. Under **Where do you want to post this event?**, choose one:
     - **In a space:** Only members of that Space see the event. Pick the **Space** from the list.
-    - **Community-wide:** The event is posted on your profile, outside any Space, so every member can see it. This needs **Global Post Status** turned on in **Portal Settings → General**.
+    - **Community-wide:** The event is posted on your profile, outside any Space, so every member can see it. This needs posts without a space allowed in **Settings → General** (**Posts without a space**).
 ![The Create Event form with an arrow pointing at the Space field](/images/integrations/community-events-with-fluentevent/events-07-create-event-form.webp)
 
 3. Under **Feed post**, write the text members see above the event. This is optional. If you leave it empty, the event's name is used.
 4. Add a **Cover image**. It shows on the event page and on event cards.
 5. Enter the **Event name**, for example `Friday Q&A`. Add a **Description** if you want. Type `/` in the description to add headings, lists, quotes, images, or dividers.
 6. Set the **Start** and **End** date and time, and the **Timezone**.
-7. Choose the **Venue type**. For **In person**, add the venue and address. For **Online**, paste a **Meeting link**.
+7. Choose the **Venue type**: **In Person**, **Online** or **Hybrid** (both a venue and a meeting link). For an in-person or hybrid event, choose **Saved Venue** and pick one from the list, or choose **New Venue** and fill in its details. For an online or hybrid event, paste a **Meeting link**. See [Reusable Venues](#reusable-venues).
 
 ![The Date and time and Venue type sections with an arrow pointing at the Online option](/images/integrations/community-events-with-fluentevent/events-08-date-and-venue.webp)
 
@@ -133,6 +133,16 @@ The **Entry type** decides who can register.
 
 Turn on **Show how many guests are going** to show the count next to the RSVP button, for example "27 going". It is on by default.
 
+### Reusable Venues
+
+From FluentEvent 1.4.0, you save a venue once and reuse it for every in-person or hybrid event, instead of retyping the address each time.
+
+* **The Venues page:** In the FluentEvent admin, **Venues** lists every saved venue with its full address. Use **Search venues** to find one, or **Add Venue** to save a new one with its **Venue Name**, **Address**, **City**, **ZIP Code**, **Country** and **Map Link**.
+* **Saved Venue:** On the event form, in the admin or in the portal, choose **Saved Venue** and pick one from the list. The form shows the venue's address and map link, so you can check it's the right place before you save.
+* **New Venue:** Planning an event somewhere new? Choose **New Venue** and fill in the details. Saving the event saves the venue too, ready for the next event there.
+
+Events link to the venue rather than copying it, so fixing a venue's address updates every event that uses it. Events created before venues existed keep their own details, and deleting a venue keeps its details on the events that used it.
+
 ## What Members See
 
 ### In the Feed
@@ -155,7 +165,7 @@ Which layout shows first is set in the FluentEvent admin. A Space's **Events** t
 
 ### On the Event Page
 
-Click an event to open its page. It shows the cover image, the description, and a details box with the date, place, and RSVP button.
+Click an event to open its page. It shows the cover image, the description, and a details box with the date, place, and RSVP button. For an in-person or hybrid event, the venue's name and full address sit beside the **Register** button, with an **Open map** link when the venue has a map link.
 
 ## RSVP and Registration
 

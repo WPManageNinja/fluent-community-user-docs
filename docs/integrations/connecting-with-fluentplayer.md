@@ -12,9 +12,9 @@ description: Connect FluentPlayer with FluentCommunity for branded video and aud
 Members can upload MP4, WebM, and MOV video files (up to 300 MB each by default), and you can play embedded videos from YouTube, Vimeo, and HLS or DASH streams. If a format isn't supported, the native player takes over automatically so playback stays smooth.
 
 > [!Note]
-> If you don't have FluentPlayer installed yet, install it directly from the community settings. Go to **FluentCommunity > Settings > Features & Addons**, find **FluentPlayer** under **Recommended Plugins and Addons**, and click **Install FluentPlayer**. This one-click install needs FluentCommunity Pro; without it, install FluentPlayer from **Plugins → Add New**.
+> If you don't have FluentPlayer installed yet, install it directly from the community settings. Go to **Settings → Features and add-ons**, find **FluentPlayer** under **Fluent plugins**, and click **Install FluentPlayer**. This one-click install needs FluentCommunity Pro; without it, install FluentPlayer from **Plugins → Add New**.
 
-![The FluentPlayer module in the FluentCommunity Features & Addons settings](/images/integrations/connecting-with-fluentplayer/fluent-player-integration-1-scaled.webp)
+![The FluentPlayer module in the FluentCommunity Features and add-ons settings](/images/integrations/connecting-with-fluentplayer/fluent-player-integration-1-scaled.webp)
 
 <VideoEmbed list="PLSrsnN1BlMH8" title="FluentPlayer: Complete Video Player Solution for WordPress" />
 
@@ -25,8 +25,8 @@ Members can upload MP4, WebM, and MOV video files (up to 300 MB each by default)
 Once FluentPlayer is installed on your site, activate the connection.
 
 1.  From your WordPress dashboard, go to **FluentCommunity > Settings**.
-2.  Click the **Features & Addons** tab in the left-hand menu.
-3.  Locate the **FluentPlayer** module.
+2.  In the left sidebar, under **Add-ons**, click **Features and add-ons**.
+3.  Locate **FluentPlayer** in the **Fluent plugins** card.
 4.  Click the **Player Settings** button to open the configuration panel.
 5.  At the top of the slide-in panel, toggle **Enable FluentPlayer** to **ON**.
 
@@ -100,3 +100,15 @@ The most powerful part of this integration is controlling how videos are added t
 ![FluentPlayer video upload and embed settings](/images/integrations/connecting-with-fluentplayer/fluent-player-integration-4-scaled.webp)
 
 Once you've configured your preferences, click the **Save Settings** button at the bottom of the panel.
+
+### FluentPlayer Media Links Play in the Feed
+
+You can also share a video or audio file you've already published in FluentPlayer. Paste the link to its FluentPlayer media page into a post, and it plays right in the feed instead of showing as a plain link card.
+
+This works when:
+
+* **Enable FluentPlayer** is on in the community's FluentPlayer settings.
+* The media is published and isn't password-protected.
+* The link points to your own site (the same domain as your community).
+
+Links to media on another site, or to drafts and password-protected media, show as a normal link.
