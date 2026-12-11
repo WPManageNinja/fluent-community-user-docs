@@ -15,11 +15,11 @@ Leaderboards require the [FluentCommunity Pro version](/installation-&-activatio
 
 Activate the gamification engine from your administrator dashboard to start tracking user progression:
 
-1. Navigate to **Portal Settings** using your main community sidebar.
-2. Click the **Features & Addons** tab from the left navigation panel.
-3. Locate the **Leaderboards Module** row and click the **Settings** button.
+1. Navigate to **Settings** using your main community sidebar.
+2. Click **Features and add-ons** in the settings sidebar.
+3. Find the **Leaderboard** row in the **Engagement** card and click the **Configure** button.
 
-![Settings](/images/gamification/setting-up-leaderboard/settings-1.webp)
+![The Features and add-ons page with an arrow pointing at the Configure button for Leaderboard](/images/gamification/setting-up-leaderboard/settings-1.webp)
 
 4. Check the box to **Enable Leaderboards Module** inside the **Leaderboard / Gamification Settings** drawer.
 5. Click **Save Settings**.
