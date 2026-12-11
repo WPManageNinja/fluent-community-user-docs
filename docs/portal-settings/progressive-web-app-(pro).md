@@ -14,10 +14,10 @@ You control exactly how that installed app presents itself: its name, its home-s
 ## Enabling the PWA Module
 
 1. Open your community portal and click **Settings** at the bottom of the left sidebar.
-2. In **Portal Settings**, click **Features & Addons**, then open **Advanced Features & Addons**.
-3. Scroll down to **Progressive Web App (PWA)** and click its **Settings** button.
+2. In the settings sidebar, click **Features and add-ons**.
+3. Find **Phone app (PWA)** in the **Profiles and phone app** card and click its **Configure** button.
 
-![The Progressive Web App (PWA) ](/images/portal-settings/progressive-web-app-(pro)/access-pregressive-app-1.webp)
+![The Features and add-ons page with an arrow pointing at the Configure button for Phone app (PWA)](/images/portal-settings/progressive-web-app-(pro)/access-pregressive-app-1.webp)
 
 4. Check the box to **Enable Progressive Web App (PWA)** at the top of the configuration drawer.
 
@@ -25,7 +25,7 @@ You control exactly how that installed app presents itself: its name, its home-s
 
 ## Configure Your App Branding
 
-Once enabled, the module's status on the Advanced Features & Addons list changes to **Enabled**, and the install button becomes available to members.
+Once enabled, **Phone app (PWA)** shows **On** on the Features and add-ons page, and the install button becomes available to members.
 
  * **App Name:** Enter the full name displayed on the installation popup and the loading screen (up to 60 characters). This defaults to your portal's community name.
 

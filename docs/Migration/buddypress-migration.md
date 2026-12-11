@@ -41,7 +41,7 @@ Create a **complete backup** of your WordPress files and database before running
 
 To migrate your BuddyPress data into FluentCommunity, start by navigating to your FluentCommunity portal on the front end. Click **Settings** at the bottom of the left sidebar.
 
-In the settings menu, select **Manage Migrations** from the left sidebar. This menu item appears only while BuddyPress is active, and only for WordPress administrators. You will find the **Migrate Data from other plugins** section with the **BuddyPress** card. Click on it to initiate the migration process.
+In the settings sidebar, click **Advanced** to expand it, then select **Migrations**. This menu item appears only while BuddyPress is active, and only for WordPress administrators. You will find the **Migrate Data from other plugins** section with the **BuddyPress** card. Click on it to initiate the migration process.
 
 ![Manage Migration settings and BuddyPress Module](/images/migration/buddypress/buddypress-migration-1.webp)
 
@@ -94,7 +94,7 @@ All BuddyPress members have been successfully migrated into FluentCommunity and 
 
 - **Review Space Settings**: Go through each imported Space and configure privacy, member permissions, and content settings. See [Space Settings & Privacy](/space-settings-&-privacy).
 - **Rebuild Permalinks**: Go to **WordPress Admin → Settings → Permalinks** and click **Save Changes** to ensure all community URLs resolve correctly.
-- **Customize Your Portal**: Apply your branding, colors, and layout in **FluentCommunity → Portal Settings**. See [Menu Settings](/menu-settings).
+- **Customize Your Portal**: Apply your branding, colors, and layout in **FluentCommunity → Settings → Branding**. See [Menu Settings](/menu-settings).
 - **Announce the Change**: Let your members know the community has moved to a new platform and highlight what's improved.
 
 

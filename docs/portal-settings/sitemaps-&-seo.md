@@ -93,12 +93,12 @@ For your community content to be indexed, your portal must be publicly accessibl
 
 ### Make Your Portal Public
 
-Go to **Portal Settings → General** and scroll down to [**Portal Access Settings**](/portal-access-settings). Under Portal Access, select the **Everyone** option. Once your portal is public, your sitemap becomes active and your site is ready to be indexed by search engines.
+Go to **Settings → General** and scroll down to the **Access** card (see [Portal Access Settings](/portal-access-settings)). Under **Who can open the community**, select **Everyone**. Once your portal is public, your sitemap becomes active and your site is ready to be indexed by search engines.
 
-![Setting Portal Access to Everyone](/images/portal-settings/sitemaps-and-seo/XML-sitemap-01-scaled.webp)
+![The Access card with Who can open the community set to Everyone](/images/portal-settings/sitemaps-and-seo/XML-sitemap-01-scaled.webp)
 
 ### Configure the Sitemap
 
-Navigate to the **Tools** section under **Portal Settings**. Here you'll see that your portal's sitemap is already created and configured automatically (FluentCommunity Pro). You can view it from the **Sitemap URL**, which is now ready and easily indexable by Google.
+In the settings sidebar, click **Advanced** to expand it, then click **Tools**. The **Sitemap** card shows that your portal's sitemap is already created and **Active** (FluentCommunity Pro). Click **Copy** or **Open** next to the **Sitemap URL**. **What it lists** shows the content types included: only public posts, spaces, courses, lessons and space pages. Private spaces and courses stay out.
 
-![The automatically created sitemap and its URL](/images/portal-settings/sitemaps-and-seo/sitemap-created-02-scaled.webp)
+![The Tools page with the Sitemap card, the Sitemap URL and what it lists](/images/portal-settings/sitemaps-and-seo/sitemap-created-02-scaled.webp)

@@ -29,7 +29,7 @@ Certificates have two switches: one for the site, one for each course.
 
 ### 1. Enable the module
 
-Go to **Portal Settings → Features & Addons**, find **Course Module**, and click **Settings**.
+Go to **Settings → Features and add-ons**, find **Courses** in the **Content** card, and click **Configure**.
 
 * **Enable Course Certificates** — turn this on. When it is off, certificates are not shown or issued, and verification links stop working.
 * **Who can see a member's certificates on their profile?** — choose one:
@@ -68,7 +68,7 @@ Students who already hold a certificate for the course are skipped, including an
 
 ## Design a Certificate
 
-Go to **Portal Settings → Certificates**. The page has three tabs: **Templates**, **Course Certificates** and **Manual Certificates**. The **Templates** tab lists your designs.
+Go to **Settings → Certificates** (in the **Courses** group of the settings sidebar). The page has three tabs: **Templates**, **Course Certificates** and **Manual Certificates**. The **Templates** tab lists your designs.
 
 Each card shows a live preview, how many certificates use it, and which version is published.
 
@@ -234,7 +234,7 @@ The file is the certificate image with a signed credential inside it. They uploa
 
 Not every achievement happens inside a course. You can issue a certificate by hand to a workshop attendee, a speaker or a volunteer. They do not need an account.
 
-Go to **Portal Settings → Certificates → Manual Certificates**. The tab lists every certificate issued by hand. Search it by name, email, title or credential ID, and filter by template or status.
+Go to **Settings → Certificates → Manual Certificates**. The tab lists every certificate issued by hand. Search it by name, email, title or credential ID, and filter by template or status.
 
 ![The Manual Certificates tab, listing two certificates with the person, certificate title, template, credential ID, issue date and status](/images/course-and-learning/course-certificates/manual-certificates-list.webp)
 
@@ -273,7 +273,7 @@ The **…** menu on each row has these actions.
 
 ## Manage Issued Certificates
 
-Go to **Portal Settings → Certificates → Course Certificates**.
+Go to **Settings → Certificates → Course Certificates**.
 
 ![The Issued Certificates list, with search, course and status filters, and a row for each student](/images/course-and-learning/course-certificates/issued-certificates-list.webp)
 

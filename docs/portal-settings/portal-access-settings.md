@@ -1,65 +1,69 @@
 ---
 title: Portal Access Settings
-description: Control who can access your FluentCommunity portal using access levels, custom login pages, redirect URLs, and role-based restrictions.
+description: Control who can open your FluentCommunity portal, where logged-out visitors are sent, which WordPress roles get in, and which login and signup pages members use.
 ---
 
 # Portal Access Settings
 
-Portal Access Settings let you control how members reach and interact with your community. From here you decide who can view the portal, which login and signup pages they use, and where non-members are sent when they try to access restricted content.
+Portal access settings decide who can open your community, where logged-out visitors are sent, and which login and signup pages members use.
 
-> **Use Case:** You run a paid membership community and want only logged-in members to see the content, while everyone else is redirected to a signup landing page.
+> **Use Case:** You run a paid membership community and want only logged-in members to see the content, while everyone else is sent to a signup landing page.
 
-## How to Configure Portal Access Settings
+## Where to Find Them
 
-In your WordPress dashboard, go to **FluentCommunity**, then open the [**General Settings**](/general-settings) tab. Within General Settings, find the **Portal Access Settings** section.
+Go to **FluentCommunity → Settings** and open [**General**](/general-settings) under **Community** in the settings sidebar. Access options are in the **Access** card, and login and signup options are in the **Sign-in and signup** card. Click **Save Settings** after any change.
 
-![The Portal Access Settings section in General Settings](/images/portal-settings/portal-access-settings/Portal-Access-1--scaled.webp)
+## Who Can Open the Community
 
-Portal Access offers three levels of access, described below.
+In the **Access** card, **Who can open the community** has three choices.
 
 ### Everyone
 
-With this option, anyone can access the portal and view the public spaces feed. However, they cannot take actions or interact until they log in.
+Anyone can open the portal and read the public spaces feed. Visitors must log in before they can post, comment or react.
 
-![The Everyone access option](/images/portal-settings/portal-access-settings/FC-Portal-Access-Settings-1-1.webp)
+![The Access card with Who can open the community set to Everyone](/images/portal-settings/portal-access-settings/access-everyone.webp)
 
-#### Login / Registration URLs
+### Logged-in users
 
-Under this option, you can choose which login and signup pages members use. This works the same way for the other access levels too.
+Only members who are logged in can open the community. A **Send logged-out visitors to** field appears. Enter the page where logged-out visitors should go, such as your login page or a signup landing page. Do not use the community URL here.
 
-* **Use Default:**
-    * **Default Login URL:** The standard login URL for the FluentCommunity portal.
-    * **Default Signup URL:** The default signup URL for the FluentCommunity portal.
-    * **Use custom signup URL instead of default signup page:** Check this to send people to your own signup page. Enter its address in **Custom Signup URL (Required)**.
-* **Use Custom Login Page:**
-    * **Please provide your custom authentication URL:** Enter a custom login or registration URL to override the default WordPress authentication system, directing users to a specific login or registration page.
-    * **Default Login URL / Default Signup URL:** These remain unchanged and cannot be modified.
+![The Access card set to Logged-in users with the Send logged-out visitors to field](/images/portal-settings/portal-access-settings/access-logged-in-users.webp)
 
-If user registration is turned off for your WordPress site (**Settings → General → Membership**), a notice appears under the signup URL. Check **Enable User Registration via FluentCommunity Signup Form** to let people sign up through the community form anyway.
+### Selected roles
 
-Only a site administrator can change the login and signup options.
+Only users with the WordPress roles you pick can open the community. Three fields appear:
 
-> **✨ Note:**
-> If you select **Use Custom Login Page**, the option to [Customize the Login/Signup Form](/customizing-the-login-signup-form) will no longer appear on the FluentCommunity settings page.
+- **Roles that can open it:** Pick one or more roles from **Select Access Roles**. Administrators and users who can edit pages always get in, whatever you pick.
+- **Message for other users:** The message shown to logged-in users whose role cannot open the community. Use it to explain why, or tell them how to get access.
+- **Send logged-out visitors to:** Where logged-out visitors go, such as your login or signup page.
 
-![The Login and Registration URL options](/images/portal-settings/portal-access-settings/FC-Portal-Access-Settings-2-1.webp)
+![The Access card set to Selected roles with the role picker, the message for other users and the redirect field](/images/portal-settings/portal-access-settings/access-selected-roles.webp)
 
-### Only Logged In Users
+## Login and Signup Pages
 
-This option limits access to registered members. Users must log in to view and interact with community content.
+The **Sign-in and signup** card sets the pages members use to log in and create an account. Only a site administrator can change these options.
 
-* **Redirect URL:** Specifies where non-logged-in users are sent when they try to access community content, such as a landing page or signup page that encourages them to log in or sign up. Do not use your community portal URL here.
+### Login page
 
-![The Only Logged In Users access option](/images/portal-settings/portal-access-settings/Portal-Access-2.webp)
+Choose **Community page** to use FluentCommunity's own login page, or **Your own page** to use a login page you built. With **Your own page**, enter its address in the **Login page URL** field.
 
-### Only Selected User Roles
+![The Sign-in and signup card with Your own page selected and the login page URL field](/images/portal-settings/portal-access-settings/sign-in-your-own-page.webp)
 
-This option restricts access to specific user roles (such as Admins, Members, or custom roles). Only users with the selected roles can access the community, allowing for targeted engagement.
+> **Note:**
+> The **Edit the form** button appears only while **Community page** is selected. It opens the designer described in [Customizing the Login/Signup Form](/customizing-the-login-signup-form).
 
-* **User Roles:** Select the roles (like Admin, Member, and others) that can access the community. Only users with these roles can view the portal. Choose the roles from the dropdown field.
-* **Not Matched User Roles:** A message shown to users who don't have the specified roles. It explains why they don't have access or prompts them to take action, like logging in or upgrading their role. Type your notice into the **Text** field.
-* **Redirect URL:** Redirects users without access to a page like a landing or signup page, encouraging them to log in or sign up.
+### Login URL and Signup URL
 
-![The Only Selected User Roles access option](/images/portal-settings/portal-access-settings/Portal-Access-3.webp)
+These read-only fields show the addresses of the login and signup pages. Click **Copy** to copy one, for example to add it to your site menu.
 
-Always click the **Save Settings** button after making changes to ensure your Portal Access Settings are applied.
+### Use a custom signup URL
+
+With **Community page** selected, turn on **Use a custom signup URL** to send people to your own signup page. Enter its address in **Custom signup URL**. The field is required while the switch is on.
+
+![The Sign-in and signup card with Use a custom signup URL turned on and the Custom signup URL field](/images/portal-settings/portal-access-settings/sign-in-custom-signup-url.webp)
+
+### Let people sign up
+
+If user registration is turned off for your WordPress site (**Settings → General → Membership**), the card shows the note "WordPress registration is off on this site." with an **Open WordPress settings** link. Turn on **Let people sign up** to let anyone create an account with the community signup form anyway.
+
+Always click **Save Settings** after making changes, so your portal access settings are applied.

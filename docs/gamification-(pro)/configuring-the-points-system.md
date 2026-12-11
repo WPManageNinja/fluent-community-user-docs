@@ -38,8 +38,8 @@ Every like is worth **1 point** (1 like = 1 point). Bookmarks don't count.
 
 To build your gamification ladder:
 
-1. Navigate to **Portal Settings** and open **Features & Addons**.
-2. Find the **Leaderboards Module** and click **Settings**.
+1. Navigate to **Settings** and open **Features and add-ons**.
+2. Find **Leaderboard** in the **Engagement** card and click **Configure**.
 3. In the **Leaderboard / Gamification Settings** drawer, make sure **Enable Leaderboards Module** is checked, then define your **Leaderboard Levels** across nine rank tiers.
 4. For each tier row, enter a public title and tagline under **Title & Description** (e.g., Space Initiate).
 5. Set the **Minimum Points** required to unlock that specific rank. Level 1 is fixed at `0` and can't be changed.

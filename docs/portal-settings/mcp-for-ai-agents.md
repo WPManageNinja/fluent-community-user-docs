@@ -7,7 +7,7 @@ description: Connect FluentCommunity to AI clients like Claude, Cursor, and Code
 
 Managing a busy community takes time. With MCP for AI Agents, you can hand some of that work to an AI assistant such as Claude, Cursor, or Codex. Ask it in plain language to summarize new posts, reply to a member, pin an announcement, or draft a course outline, and it does the work inside your community.
 
-MCP stands for Model Context Protocol. It is a standard way for AI apps to connect to a website. FluentCommunity includes it, so you can set up the connection from Portal Settings without extra tools or custom code.
+MCP stands for Model Context Protocol. It is a standard way for AI apps to connect to a website. FluentCommunity includes it, so you can set up the connection from **Settings** without extra tools or custom code.
 
 This guide walks you through turning on MCP, connecting your AI app, and seeing what the assistant can do.
 
@@ -30,15 +30,15 @@ You need:
 
 ## Step 1: Enable MCP
 
-1. In your WordPress admin, open **FluentCommunity** and go to **Portal Settings**.
-2. Click **MCP for AI Agents**.
-3. Switch on **Enable MCP for AI Agents**.
+1. In your WordPress admin, open **FluentCommunity** and go to **Settings**.
+2. Click **AI agents (MCP)** under **Add-ons** in the settings sidebar.
+3. In the **MCP server** card, switch on **Let AI apps connect**. The badge in the top-right corner changes from **Disabled**.
 
-Everything for MCP lives on this page: the toggle, the tool count, the endpoint URL, and the connection snippets.
+Everything for MCP lives on this page: the switch, the tool count, the endpoint URL, and the connection snippets.
 
-![MCP for AI Agents settings page with an arrow pointing at the Enable MCP for AI Agents toggle](/images/portal-settings/mcp-for-ai-agents/mcp-enable-toggle-off.webp)
+![The AI agents (MCP) settings page with an arrow pointing at the Let AI apps connect switch](/images/portal-settings/mcp-for-ai-agents/mcp-enable-toggle-off.webp)
 
-To pause every connected AI client at once, switch the toggle off. The endpoint stops answering MCP requests right away.
+To pause every connected AI client at once, switch **Let AI apps connect** off. The endpoint stops answering MCP requests right away.
 
 ## Step 2: Install FluentHub
 
@@ -48,7 +48,7 @@ Click **Install FluentHub**. WordPress installs and activates it, and the page t
 
 The one-click **Install FluentHub** button needs FluentCommunity Pro. Without Pro, the card shows a **Get FluentHub** link instead. Download the plugin from it and install it yourself, as described below.
 
-![MCP for AI Agents settings page with an arrow pointing at the Install FluentHub button](/images/portal-settings/mcp-for-ai-agents/mcp-install-fluenthub-full.webp)
+![The AI agents (MCP) settings page with an arrow pointing at the Install FluentHub button](/images/portal-settings/mcp-for-ai-agents/mcp-install-fluenthub-full.webp)
 
 ::: info Prefer to install it yourself?
 Download FluentHub directly from [https://static.wpmanageninja.com/fluent-toolkit.zip](https://static.wpmanageninja.com/fluent-toolkit.zip), then upload the ZIP via **Plugins → Add New → Upload Plugin** and activate it. Come back to this page afterwards and the connection details appear.
@@ -291,7 +291,7 @@ A blocked or pending member cannot connect.
 ### Revoke access
 
 - **One AI client:** go to **Users → Profile → Application Passwords**, find the connection by name, and click **Revoke**.
-- **Every client at once:** switch off **Enable MCP for AI Agents**.
+- **Every client at once:** switch off **Let AI apps connect**.
 - **Rotate a password:** revoke the old one, create a new one, copy a fresh snippet, and paste it into your client.
 
 ::: tip
@@ -304,7 +304,7 @@ FluentHub can give AI apps one URL for your whole site and sign them in through 
 
 ## Troubleshooting
 
-**The tool count is 0.** Switch on **Enable MCP for AI Agents** and make sure FluentHub is active.
+**The tool count is 0.** Switch on **Let AI apps connect** and make sure FluentHub is active.
 
 **The page says WordPress 6.9 is required.** Update WordPress. The MCP server needs the Abilities API from 6.9.
 

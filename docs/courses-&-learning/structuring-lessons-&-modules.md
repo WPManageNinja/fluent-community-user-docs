@@ -16,7 +16,7 @@ Once you have created a course, the next step is to add the learning content. Fl
 
 ## Accessing the Course Structure Editor
 
-1.  Navigate to **Portal Settings → Course Management → Manage Courses**.
+1.  Navigate to **Settings → Courses → Manage Courses**.
 2.  Click **Manage** on the course you want to edit.
 3.  On the course screen, click the **Lessons** tab (next to **Overview** and **Students**).
 

@@ -5,7 +5,7 @@ description: Install FluentNotify and connect it to a Google Firebase project to
 
 # Push Notifications with Firebase (Pro)
 
-The Notification Center bell keeps members updated while they're inside your community, but it can't reach them once they close the tab. **FluentNotify** closes that gap: it connects your community to **Google Firebase Cloud Messaging (FCM)** and sends real, OS-level browser push notifications for comments, replies, mentions, and new posts — even when the member isn't looking at your site at all.
+The Notification Center bell keeps members updated while they're inside your community, but it can't reach them once they close the tab. **FluentNotify** closes that gap: it connects your community to **Google Firebase Cloud Messaging (FCM)** and sends real, OS-level browser push notifications for comments, replies, mentions, and new space posts — even when the member isn't looking at your site at all.
 
 > **Use Case:** A member closes their browser after posting a question in a Space. Ten minutes later someone replies. With FluentNotify connected, they get a push notification on their desktop or phone the moment that reply is posted, and one tap takes them straight to it.
 
@@ -14,8 +14,8 @@ The Notification Center bell keeps members updated while they're inside your com
 
 ## Installing FluentNotify
 
-1. Go to **Portal Settings → Features & Addons → Advanced Features & Addons**.
-2. Scroll down to the **Recommended Plugins and Addons** panel.
+1. Go to **Settings → Features and add-ons**.
+2. Scroll down to the **Fluent plugins** card.
 3. Find **FluentNotify** *"Send browser push notifications to your community members for comments, replies and mentions"* and click **Set up FluentNotify**.
 4. The **Push Notification Settings** panel opens. Click **Install FluentNotify** in it. (If FluentNotify is already installed but inactive, the button reads **Activate FluentNotify**.)
 
@@ -42,7 +42,7 @@ Click **Open FluentNotify Settings** to jump straight into FluentNotify's full *
 
 ### Community Push Settings
 
-Once FluentNotify is connected, the same **Push Notification Settings** panel (**Features & Addons → FluentNotify → View Settings**) shows the community's own push options instead of the setup steps:
+Once FluentNotify is connected, the same **Push Notification Settings** panel (**Settings → Features and add-ons → FluentNotify → View Settings**) shows the community's own push options instead of the setup steps:
 
 * **Enable push notifications for this community:** When off, this community sends no push notifications. FluentNotify keeps working for everything else. On by default.
 * **Default Member Preferences:** The push defaults for members who haven't set their own: **Notify when someone comments on their post**, **Notify when someone replies to their comment**, **Notify when someone mentions them**, and **Notify when someone also comments on a post they commented on**. All are on by default. A member who changes a setting keeps their choice.
@@ -110,12 +110,12 @@ You only need the values **inside the curly brackets** `{ }` — not the surroun
 
 ```js
 const firebaseConfig = {
-  apiKey: "AIzaSyCggvuWBMZ9Qs6H3iMswdyvddPpNxrJ_J0",
-  authDomain: "fcommunity-e2bd9.firebaseapp.com",
-  projectId: "fcommunity-e2bd9",
-  storageBucket: "fcommunity-e2bd9.firebasestorage.app",
-  messagingSenderId: "778673779588",
-  appId: "1:778673779588:web:4781f9707ab69e59ee23d1"
+  apiKey: "YOUR_API_KEY",
+  authDomain: "your-project-id.firebaseapp.com",
+  projectId: "your-project-id",
+  storageBucket: "your-project-id.firebasestorage.app",
+  messagingSenderId: "YOUR_SENDER_ID",
+  appId: "YOUR_APP_ID"
 };
 ```
 
@@ -123,12 +123,12 @@ const firebaseConfig = {
 
 ```json
 {
-  "apiKey": "AIzaSyCggvuWBMZ9Qs6H3iMswdyvddPpNxrJ_J0",
-  "authDomain": "fcommunity-e2bd9.firebaseapp.com",
-  "projectId": "fcommunity-e2bd9",
-  "storageBucket": "fcommunity-e2bd9.firebasestorage.app",
-  "messagingSenderId": "778673779588",
-  "appId": "1:778673779588:web:4781f9707ab69e59ee23d1"
+  "apiKey": "YOUR_API_KEY",
+  "authDomain": "your-project-id.firebaseapp.com",
+  "projectId": "your-project-id",
+  "storageBucket": "your-project-id.firebasestorage.app",
+  "messagingSenderId": "YOUR_SENDER_ID",
+  "appId": "YOUR_APP_ID"
 }
 ```
 
@@ -210,6 +210,24 @@ Even after an administrator connects Firebase and a member has **Push** checked 
 A **Never Miss a Reply** prompt handles it: it appears in the places you picked under **Prompt Placements** (by default the feed sidebar, the profile sidebar, the notification preferences page, and the notifications dropdown) with a **Turn On Push Notifications** button. Clicking it triggers the browser's native permission dialog, once the member allows it, push notifications start arriving for whichever events they have enabled.
 
 ![The Never Miss a Reply prompt with a Turn On Push Notifications button on a member's profile page](/images/portal-settings/push-notifications-with-firebase/turn-on-notification-settings-15.webp)
+
+## Push for New Space Posts
+
+Members can also get a push notification when someone posts in a space they belong to. Like every other push, it only works once the admin has turned on **Enable push notifications for this community**, and it's **off for every member by default**. Nobody gets a new-post push until they choose it.
+
+Each member sets it from their profile's **Notification settings**:
+
+1. In the **New Posts Notifications** card, switch **Notify me by** from **Email** to **Push**.
+2. In the **Push me about** column, pick an option for each space:
+   * **None**: no push for new posts in that space.
+   * **Posts by space admins**: a push only when a space admin posts.
+   * **All new posts**: a push for every new post in that space.
+3. To change every space at once, use the **Set all spaces** dropdown above the table.
+4. Click **Save Changes**.
+
+The **Email | Push** switch only appears when push is available on your community and the member belongs to at least one space. Email and push choices are saved separately, so a member can get emails for one space and pushes for another.
+
+The push reads **"{First name} posted in {Space}"**, followed by the start of the post (up to 100 characters) or **View post** when the post has no text. The author never gets a push for their own post, and blocked or pending members are skipped. A member who already has the post on screen doesn't get a second pop-up toast for it.
 
 ## What Members See
 

@@ -7,14 +7,14 @@ description: Read every FluentCommunity Insights page — Overview, Engagement, 
 
 Most community owners can tell you how many members they have. Far fewer can tell you how many of them ever posted, which spaces are carrying the place, or who is waiting on a reply. **Insights** is the reporting section that answers those questions.
 
-Insights replaces the old Reports screen. It is organized into seven pages, **Overview**, **Engagement**, **Members**, **Spaces**, **Content**, **Courses**, and **Moderation**, and every page uses the same date range, comparison, and space filters. The **Courses** page appears only when the Course module is on, and the **Moderation** page only when Content Moderation is on.
+Insights is organized into seven pages, **Overview**, **Engagement**, **Members**, **Spaces**, **Content**, **Courses**, and **Moderation**, and every page uses the same date range, comparison, and space filters. The **Courses** page appears only when the Course module is on, and the **Moderation** page only when Content Moderation is on.
 
 > **Use Case:** You ran a welcome campaign last month and want to know if it worked. Set the range to **Last 30 Days**, check **New Members** and **Active Members** on the Overview page, then open **Engagement** to see whether newcomers moved from reading to posting.
 
 ## How to Open Insights
 
 1. Open your community portal and click **Settings** at the bottom of the left sidebar.
-2. In the **Portal Settings** sidebar, find the **Analytics** section.
+2. In the settings sidebar, find the **Analytics** section at the bottom.
 3. Click **Insights**.
 
 You can also open it from your WordPress admin: **FluentCommunity → Insights**.

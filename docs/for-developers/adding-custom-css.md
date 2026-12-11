@@ -17,16 +17,16 @@ The two methods are:
 ## Method 1: The Built-in Editor
 
 ::: tip
-The built-in Custom Snippets editor requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
+The built-in Custom code editor requires the [FluentCommunity Pro version](/installation-&-activation) installed and activated.
 :::
 
 For the vast majority of customizations, this is the safest and most straightforward method. It needs no extra plugins, and your changes are easy to find and manage later.
 
-1.  From your WordPress Dashboard, go to **FluentCommunity → Portal Settings**.
-2.  Open the **Customizations** tab.
-3.  Scroll down to the **Custom Snippets** section.
+1.  From your WordPress Dashboard, go to **FluentCommunity → Settings**.
+2.  Open **Branding** under **Community** in the settings sidebar.
+3.  Click the **Custom code** tab at the top, or scroll down to the **Custom code** card.
 
-![The Custom CSS and JavaScript boxes in FluentCommunity portal settings](/images/for-developers/adding-custom-css/FC-custom-css-js-scaled.webp)
+![The Custom code card on the Branding page with the Custom CSS and Custom JavaScript boxes](/images/for-developers/adding-custom-css/FC-custom-css-js-scaled.webp)
 
 ### Adding Custom CSS
 

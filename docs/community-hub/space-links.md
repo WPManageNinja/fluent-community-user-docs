@@ -13,7 +13,7 @@ Space Links allows you to add custom navigation links inside any Space. Each lin
 > For sidebar menu links created from the dashboard using the **Links** space type, see [Add Custom Links (Pro)](./add-custom-links-(pro).md).
 
 > [!Note]
-> As of FluentCommunity 2.11.0, custom links are managed from **Space Settings → Menu** rather than a standalone Space Links tab. See [Space Menu Manager](./space-menu-manager.md) for the current workflow — it covers everything below, plus per-link visibility and choosing between the tab bar and the sub bar.
+> Custom links are managed from **Space Settings → Menu** rather than a standalone Space Links tab. See [Space Menu Manager](./space-menu-manager.md) for the current workflow — it covers everything below, plus per-link visibility and choosing between the tab bar and the sub bar.
 
 ## How to Add a Link
 

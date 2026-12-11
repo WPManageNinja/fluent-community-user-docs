@@ -15,7 +15,7 @@ This article covers **Automations**, **Contacts**, and **Email Campaigns** that 
 
 First, go to the **Settings** of FluentCommunity from the bottom-left corner.
 
-Open the **Features & Addons** tab from the left sidebar and scroll down to the **Recommended Plugins and Addons** section.
+Open **Features and add-ons** in the settings sidebar and scroll down to the **Fluent plugins** card.
 
 Click the **Install FluentCRM** button to automatically set up the **FluentCRM (free version)** plugin with your FluentCommunity.
 

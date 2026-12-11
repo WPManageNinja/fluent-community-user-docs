@@ -35,14 +35,14 @@ Reviews are off on every course until you turn them on.
 If you turn reviews off later, existing reviews are hidden, not deleted.
 
 ::: tip Don't see the Course Reviews section?
-Check that the **Course Module** and its course reviews option are on under **Features & Addons**. Turning reviews off there hides them on every course.
+Check that the course module and **Enable Course Reviews** are on. Go to **Settings → Features and add-ons**, find **Courses**, and click **Configure** to open **Course Module Settings**. Turning reviews off there hides them on every course.
 :::
 
 ## Set Defaults for New Courses
 
 You can decide once how every new course should start, so you don't have to set up reviews course by course.
 
-1. Open **Portal Settings**. Under **Course Management**, click **Reviews**.
+1. Open **Settings**. Under **Courses** in the sidebar, click **Reviews**.
 2. Click **Settings** in the top-right corner. The **Review Settings** panel opens.
 
 ![Reviews page with Reviews underlined in the sidebar and an arrow pointing at the Settings button](/images/course-and-learning/course-reviews/course-reviews-9.webp)
@@ -69,7 +69,15 @@ You can use Markdown in your review, for example to make a word bold.
 
 Each student gets one review per course. You can edit or delete your own review at any time. If you leave the course, you can still delete your review but not change it.
 
-The **Reviews** tab shows the average rating and the number of reviews. Students can sort reviews by **Latest**, **Highest rated**, or **Lowest rated**.
+The **Reviews** tab shows the average rating and the number of reviews. Students can sort reviews by **Latest**, **Highest rated**, **Lowest rated**, or **Most helpful**.
+
+### Helpful Votes
+
+Each review has a **Helpful** button with a thumbs-up. Students click it to mark a review they found useful, and the count appears next to the button (for example **Helpful · 3**). Clicking it again removes the vote.
+
+- Logged-in members who can see the review list can vote on approved reviews written by someone else.
+- You can't vote on your own review. Visitors who aren't logged in see the count but can't vote.
+- The **Most helpful** sort brings the reviews with the most votes to the top, so students deciding on a course read the most useful ones first.
 
 ### The Rating Prompt
 
@@ -105,7 +113,7 @@ Your reply appears under the review with an **Instructor** label. Use the three-
 
 ## Manage All Reviews
 
-Open **Portal Settings** and click **Reviews** under **Course Management** to see reviews across your courses. Course creators see only their own courses.
+Open **Settings** and click **Reviews** under **Courses** to see reviews across your courses. Course creators see only their own courses.
 
 - **All Reviews** lists each review with the student, course, rating, and date. Search by student or review text, or filter by course and rating.
 - **By Course** shows each course's average, review count, and star breakdown. The lowest averages come first, so you can spot courses that need attention.
@@ -137,7 +145,7 @@ You can check every review for a course before others see it. [Content moderatio
 
 A held review doesn't show on the course or count toward the average. The student is told it will appear once a moderator approves it.
 
-To approve it, open **Portal Settings**, click **Reviews**, then open the **Pending** tab. Open the three-dot menu on the review and click **Approve**.
+To approve it, open **Settings**, click **Reviews**, then open the **Pending** tab. Open the three-dot menu on the review and click **Approve**.
 
 ![Screenshot of the Pending tab with an arrow pointing at Approve in the review menu](/images/course-and-learning/course-reviews/course-reviews-pending.webp)
 

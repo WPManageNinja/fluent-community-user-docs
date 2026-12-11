@@ -19,15 +19,15 @@ This guide walks you through setting up and using Incoming Webhooks in FluentCom
 
 To access the webhook settings, log in to your WordPress Dashboard and navigate to the **FluentCommunity portal** from the sidebar.
 
-Then, click the **Settings** button on the bottom left. Next, under **Portal Settings**, select **Incoming Webhook**.
+Then, click the **Settings** button on the bottom left. Next, select **Webhooks** under **Add-ons** in the settings sidebar. Only users who can create WordPress users see it.
 
-Once you're there, you'll be ready to create and manage your webhooks.
+Once you're there, you'll be ready to create and manage your webhooks. If you have none yet, the page shows **No webhooks yet** with a **Create a webhook** button.
 
-![Incoming Webhook settings under Portal Settings](/images/integrations/incoming-webhook/incoming-webhook-01-scaled.webp)
+![The Webhooks page in Settings with an arrow pointing at the Add webhook button](/images/integrations/incoming-webhook/incoming-webhook-01-scaled.webp)
 
 ## Creating a New Webhook
 
-To create a new webhook, click the **Add New Webhook** button. A pop-up will appear where you need to enter the details.
+To create a new webhook, click the **Add webhook** button in the top-right corner. The **Add Webhook** pop-up appears, where you enter the details.
 
 - **Title:** Give your webhook a unique title.
 - **Add to Spaces:** Choose one or multiple [Spaces](/creating-a-new-space) from the dropdown menu that the user will be added to.
@@ -40,7 +40,7 @@ To create a new webhook, click the **Add New Webhook** button. A pop-up will app
 
 Once you have added the essential details, click the **Add Webhook** button to activate it.
 
-![Add New Webhook pop-up with configuration fields](/images/integrations/incoming-webhook/add-webhook-02-scaled.webp)
+![The Add Webhook pop-up with the Title, Spaces, Courses and welcome email fields](/images/integrations/incoming-webhook/add-webhook-02-scaled.webp)
 
 ## Using the Webhook URL
 
@@ -59,6 +59,10 @@ The request can include these keys:
 New users get your site's default WordPress role. Each call then adds and removes the user from the Spaces and Courses set in the webhook. Incoming webhooks accept up to 20 requests from the same IP address every 5 minutes, counted across all your webhooks.
 
 ![The generated Webhook URL](/images/integrations/incoming-webhook/URL-03-scaled.webp)
+
+## Managing Webhooks
+
+The **Webhooks** page lists every webhook with its **Title**, **Ran count** (how many requests it has received) and **Webhook URL**. Click the copy icon to copy a URL, or use the **Search** box to find a webhook. Open the **⋮** menu on a row and choose **Edit** to change a webhook, or **Remove** to delete it.
 
 ::: tip Developer Reference
 For details on sending payload data via **POST requests** or as **form data**, see the [Incoming Webhook API documentation](https://github.com/WPManageNinja/fluent-community-docs/blob/master/incoming-webhook-config.md).

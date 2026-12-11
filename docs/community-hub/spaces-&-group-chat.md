@@ -15,7 +15,7 @@ Think of Spaces as the rooms of your community house. You can create different r
 
 * **Structure Your Community:** You can create an unlimited number of Spaces to organize conversations. For example, you could have a "General Discussion" space, a "Product Feedback" space, and a private "Staff Only" space.
 * **Control Access:** Every Space can be set to **Public**, **Private**, or **Secret**, giving you precise control over who can see and interact with the content inside.
-* **Enable Real-Time Chat (Pro):** For more dynamic conversations, you can enable a dedicated **Group Chat** room inside any Space, allowing members to communicate instantly.
+* **Enable Real-Time Chat (Pro):** For more dynamic conversations, you can enable a dedicated **Group Chat** room inside any Space, allowing members to communicate instantly. You can also make it announcement-only, so only admins and moderators can post. See [Using Group Chat (Pro)](./using-group-chat-(pro).md).
 
 In the following articles, we will walk you through how to create and manage every aspect of your Spaces.
 
@@ -28,7 +28,7 @@ The sidebar shows an unread count next to each space a member has **joined**. Th
 * Duplicate memberships do not inflate the number.
 * Posts older than **14 days** never count as unread, so a quiet space does not keep a badge forever.
 
-![The sidebar showing unread post counts next to joined spaces](/images/community-hub/spaces-&-group-chat/sidebar-unread-badges.webp)
+![The sidebar showing unread post counts next to joined spaces](/images/community-hub/spaces-&-group-chat/shot-unread-badges.webp)
 
 > **Tip:** Developers on large sites can lower the 14-day window with the `fluent_community/unread_badge_max_days` filter.
 

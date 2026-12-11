@@ -26,13 +26,13 @@ Any logged-in member can quickly edit their own profile details from the communi
 
 This will open the profile editor, where a member can change their:
 
-* **First Name & Last Name**
-* **Email:** Editable only if your site allows members to change their email in [Privacy Settings](/privacy-settings).
+* **First Name & Last Name:** Together they can be up to 100 characters, and they can't contain a link. If they do, you'll see **Name can not be longer than 100 characters.** or **Name can not contain a link.**
+* **Email:** Editable only if your site allows members to change their email in [Privacy](/privacy-settings) settings.
 * **Website URL**
 * **Headline:** A short tagline (up to 60 characters) shown on the members list.
 * **Short Bio**
 * **Social Links:** Connect social media accounts.
-* **Community Account Username:** Shown only if your site lets members customize their username in Privacy Settings.
+* **Community Account Username:** Shown only if your site lets members customize their username in [Privacy](/privacy-settings) settings.
 
 Click **Save Changes** when you're done. The **Profile Picture** and **Cover Photo** are changed directly on the profile header, with the **Add Photo** / **Change** and **Upload Cover** / **Change Cover** buttons.
 
@@ -47,7 +47,7 @@ You can moderate a member without leaving their profile. Open the member's profi
 From this card you can:
 
 * **Verified member:** Show a verified mark next to the member's name.
-* **Require approval (Pro):** Hold the member's new posts and comments until an admin approves them. Shows only when [Content Moderation](/content-moderation) is enabled, and isn't available for admins and moderators.
+* **Require approval (Pro):** Hold the member's new posts and comments until an admin approves them. Shows only when [Moderation](/content-moderation) is enabled, and isn't available for admins and moderators.
 * **Badges (Pro):** Add or remove [badges](/creating-&-assigning-badges).
 * **Admin note:** Keep a private note about the member. Only admins can read it. Click **Add** or **Edit**, then **Save Note**.
 * **Ban Member:** Stop the member from using the community.
@@ -109,7 +109,7 @@ To change only a member's status, click the **three-dot (...)** menu on their ro
 From the back-end, you can perform several exclusive actions:
 
 * **Account Verification:** Check **Mark this account as verified** for trusted members or team accounts.
-* **Moderate Posts and Comments (Pro):** Check **Require approval for new posts and comments** to hold this member's content for review. Shows only when Content Moderation is enabled.
+* **Moderate Posts and Comments (Pro):** Check **Require approval for new posts and comments** to hold this member's content for review. Shows only when Moderation is enabled.
 * **Profile Badges (Pro):** Manually assign badges to recognize contribution and role. Learn more about [creating and assigning badges](/creating-&-assigning-badges).
 * **Access Status:** Set member status to **Active**, **Pending**, or **Blocked**. A member who isn't Active can't access the portal.
 * **Community Account Username:** Change the member's username when needed.

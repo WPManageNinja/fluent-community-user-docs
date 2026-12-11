@@ -99,7 +99,7 @@ This final step controls the look, features, and content organization of your ne
 
 * **Topic navigation (Pro):** Categorize posts within your Space. Select up to 20 topics from the dropdown. Members can then filter the Space feed by topic.
     * Click **+ New** to create a topic directly from this window.
-    * Click **Manage all topics** (admins only) to go to the full topic management page, where you can drag and drop topics into the order you want them to appear in the filter dropdown.
+    * Click **Manage all topics** (admins only) to go to the **Topics** page in **Settings**, where you can drag and drop topics into the order you want them to appear in the filter dropdown.
 * **Make members select a topic (Pro):** Requires members to choose a topic before creating a new post in this Space. You must select at least one topic to use this option.
 
 #### Space Chat (Pro)

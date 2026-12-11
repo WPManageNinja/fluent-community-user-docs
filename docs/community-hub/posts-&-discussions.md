@@ -53,7 +53,7 @@ Click **Show More** to read it again. If the post is edited, it shows in full on
 
 ## Text Emoticons (Pro)
 
-Type a text emoticon followed by a space, and it turns into an emoji. This works in posts and comments when **Emoji Module** is on under **Features & Addons**. Press **Backspace** right after to get the original text back. The table shows the most common ones.
+Type a text emoticon followed by a space, and it turns into an emoji. This works in posts and comments when **Emoji** is on under **Settings → Features and add-ons**. Press **Backspace** right after to get the original text back. The table shows the most common ones.
 
 | You type | You get |
 | :--- | :--- |

@@ -41,7 +41,7 @@ Create a **complete backup** of your WordPress files and database before running
 
 ### Step 1: Open the Migration Tool
 
-Go to your FluentCommunity portal on the front end. Click **Settings** at the bottom of the left sidebar. In the settings menu, select **Manage Migrations** from the left sidebar. This menu item appears only while BuddyBoss is active, and only for WordPress administrators. You will see the **Migrate Data from other plugins** section with the **BuddyBoss** card. Click on it to begin.
+Go to your FluentCommunity portal on the front end. Click **Settings** at the bottom of the left sidebar. In the settings sidebar, click **Advanced** to expand it, then select **Migrations**. This menu item appears only while BuddyBoss is active, and only for WordPress administrators. You will see the **Migrate Data from other plugins** section with the **BuddyBoss** card. Click on it to begin.
 
 ![FluentCommunity BuddyBoss Migration - Open migration tool](/images/migration/buddyboss/buddyboss-migration-1.webp)
 
@@ -101,7 +101,7 @@ All BuddyBoss Groups now appear as Spaces in FluentCommunity, under the menu gro
 
 - **Review Space Settings**: Go through each imported Space and configure privacy, member permissions, and content settings. See [Space Settings & Privacy](/space-settings-&-privacy).
 - **Rebuild Permalinks**: Go to **WordPress Admin → Settings → Permalinks** and click **Save Changes** to ensure all community URLs resolve correctly.
-- **Customize Your Portal**: Apply your branding, colors, and layout in **FluentCommunity → Portal Settings**. See [Menu Settings](/menu-settings).
+- **Customize Your Portal**: Apply your branding, colors, and layout in **FluentCommunity → Settings → Branding**. See [Menu Settings](/menu-settings).
 - **Announce the Change**: Let your members know the community has moved to a new platform and highlight what's improved.
 
 

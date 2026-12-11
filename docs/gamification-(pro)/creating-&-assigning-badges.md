@@ -17,11 +17,11 @@ User Badges require the [FluentCommunity Pro version](/installation-&-activation
 
 Activate the badge framework from your administrator settings dashboard to start creating rewards:
 
-1. Navigate to **Portal Settings** using your main community sidebar.
-2. Click the **Features & Addons** tab from the left navigation panel.
-3. Locate the **User Badges** row and click the **Settings** button.
+1. Navigate to **Settings** using your main community sidebar.
+2. Click **Features and add-ons** in the settings sidebar.
+3. Find the **Badges** row in the **Engagement** card and click the **Configure** button.
 
-![Access Settings](/images/gamification/creating-assign-badges/user-badge-1.webp)
+![The Features and add-ons page with an arrow pointing at the Configure button for Badges](/images/gamification/creating-assign-badges/user-badge-1.webp)
 
 4. Check the box to **Enable User Badge Module** inside the side panel settings drawer.
 5. Click **Save Settings**.

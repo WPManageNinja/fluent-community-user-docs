@@ -91,9 +91,9 @@ You will now see your **Access Key ID** and **Secret Access Key**. **Copy them i
 
 ## Configure FluentCommunity
 
-Now access FluentCommunity and go to **Settings > Features & Addons**. Here you will see the [**Media Module**](/the-media-module) section and click on the **Configure** button.
+Now access FluentCommunity and go to **Settings > Features and add-ons**. In the **Content** card, find [**Media storage**](/the-media-module) and click the **Change** button.
 
-![The Media Module section under Features & Addons](/images/files-media-storage/connecting-cloudflare-r2/Media-Module-1-1-scaled.webp)
+![The Features and add-ons page with an arrow pointing at the Change button for Media storage](/images/files-media-storage/connecting-cloudflare-r2/Media-Module-1-1-scaled.webp)
 
 Next, under **Storage Location**, select **Cloudflare R2 (Recommended)** and enter the credentials you collected from your Cloudflare account in the earlier steps of this guide.
 

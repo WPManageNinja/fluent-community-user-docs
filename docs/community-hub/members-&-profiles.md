@@ -20,6 +20,10 @@ Every user who joins your community gets their own profile page. This is their p
 * **Social links** to connect outside the community.
 * Tabs to view their **activity**, the **spaces** they've joined, and more.
 
+A member's name can't be longer than 100 characters and can't contain a link (such as `https://`, `www.` or a web address with a path). Names that break these rules are refused when someone signs up or edits their profile.
+
+Profile pages follow your **Privacy** settings. When a profile is hidden from someone, its posts, comments, spaces and courses lists are hidden from them too, not just the profile page itself.
+
 ## The Member Directory
 
 The directory is a central, searchable list of everyone in your community. It's the primary way for members to discover and connect with one another, fostering a true sense of community. You, as the admin, have full control over its privacy and visibility.

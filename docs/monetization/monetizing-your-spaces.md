@@ -31,6 +31,8 @@ Set **Privacy** to **Private** and, under **Lock Screen Type**, select **Custom 
 
 ![Space privacy set to Private with Custom Lock Screen selected](/images/monetization/monetizing-your-spaces/Space-2-scaled.webp)
 
+> **Important:** Keep a paid space **Private**. Anyone can join a public space for free, even if it has a paywall. If you add a FluentCart paywall to a public space, the **Paywalls** tab warns you: *"Anyone can join a public space for free, even with a paywall. To sell access, set it to Private."*
+
 ### Enable the Lock Screen
 
 On the Lock Screen editor, design what non-members will see and add a **Call to Action (CTA)** button. For layout and design tips, see [Space Settings & Privacy](/space-settings-&-privacy).
@@ -39,7 +41,7 @@ On the Lock Screen editor, design what non-members will see and add a **Call to 
 
 ## Step 2: Add a Payment Option with Fluent Forms
 
-> **✨ Note:**
+> **Note:**
 > You'll need **Fluent Forms Pro** to complete these steps.
 
 ### Create a Payment Form
@@ -48,7 +50,7 @@ In Fluent Forms, create a new payment form with the fields you need plus a [**Pa
 
 ### Configure the FluentCommunity Integration Feed
 
-> **✨ Note:**
+> **Note:**
 > To use the FluentCommunity Integration Feed, first [activate the FluentCommunity module](/connecting-with-fluent-forms) in Fluent Forms.
 
 Open the form's **Settings & Integration** tab, choose **Configure Integration** from the left sidebar, click **Add New Integration**, and select **FluentCommunity Integration**.
@@ -87,7 +89,7 @@ In the form's **Settings & Integration** section, select **Landing Page** from t
 
 ![Fluent Forms landing page settings with the URL to share](/images/monetization/monetizing-your-spaces/Form-5-scaled.webp)
 
-> **✨ Note:**
+> **Note:**
 > You can also monetize a Space with a WooCommerce product and use a FluentCRM automation funnel to add members automatically after payment.
 
 ## Step 4: Link the Form to the Lock Screen

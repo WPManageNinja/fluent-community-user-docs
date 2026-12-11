@@ -9,13 +9,13 @@ FluentCommunity allows you to organize your spaces into groups, making it easier
 
 ## Create a Space Group
 
-Go to your FluentCommunity. Then, go to **Settings** and select **Space Groups** from the left sidebar. The page is titled **All Space Groups**.
+Go to **Settings** and select **Navigation** under **Community** in the settings sidebar, then open the **Space groups** tab. The tab lists every group with its spaces and courses, followed by **Spaces without a group**.
 
-![The Space Group section in Settings](/images/community-hub/space-groups/Group-Settings--scaled.webp)
+![The Space groups tab on the Navigation page with an arrow pointing at the Add group button](/images/community-hub/space-groups/Group-Settings--scaled.webp)
 
 ### Create a New Group
 
-To create a new group, click the **Create New Group** button. A pop-up will appear asking for the following details:
+To create a new group, click the **Add group** button in the top-right corner. A **Create a new Group** panel opens and asks for the following details:
 
 **Group Title:** The name of the group.
 
@@ -37,13 +37,15 @@ Admins, moderators, and course creators always see every space, whichever option
 
 Once you've filled in the details and set the visibility, click the **Create** button to create the group.
 
-![The Create New Group pop-up with title, slug, description, and visibility](/images/community-hub/space-groups/Group-Settings-3-scaled.webp)
+![The Create a new Group panel with title, slug, description, and visibility](/images/community-hub/space-groups/Group-Settings-3-scaled.webp)
 
 ### Managing Space Groups
 
-**Reorganize Communities:** You can easily reorganize the [spaces](/creating-a-new-space) or communities within a group by dragging and dropping them into the desired order. To move a space to another group, open the space's menu, choose **Move**, pick the group under **Move to a Different Group**, and click **Move Space**.
+**Reorganize Communities:** Drag groups, and the [spaces](/creating-a-new-space) and courses inside them, by their handles to change the order. Click the **items** count next to a group title to collapse or expand it. To move a space to another group, open the **⋮** menu on its row, choose **Move**, pick the group under **Move to a Different Group**, and click **Move Space**.
 
-**Edit/Delete Group:** Open the group's **⋮ (three-dot)** menu. Choose **Edit Group Info** to update the title, slug, description, or visibility settings, then click **Update Info**. The same menu also has **Add new space**, to create a space directly inside the group.
+**Edit/Delete Group:** Open the group's **⋮ (three-dot)** menu. Choose **Edit Group Info** to update the title, slug, description, or visibility settings, then click **Update Info**. The same menu also has **Add new space**, to create a space directly inside the group. The **+** button next to the group title does the same.
+
+Each space or course row has a **View** link and its own **⋮** menu with **Edit**, **Move** and **Delete**.
 
 If you want to delete the group, choose **Delete Group** from the same menu. A group that still contains spaces can't be deleted, so move its spaces to a different group first.
 

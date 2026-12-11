@@ -1,58 +1,56 @@
 ---
 title: General Settings
-description: Configure your FluentCommunity essentials — community title, light and dark mode site logos, the default Open Graph image, and global post status.
+description: Set your FluentCommunity name, light and dark logos, browser tab icon, link preview image, who can open the community, and the login and signup pages.
 ---
 
 # General Settings
 
-The General Settings of FluentCommunity allow you to configure essential features, manage site logos, and set access preferences for your community. Customize these settings to create an environment that enhances engagement and meets your community's needs.
+The **General** page holds the basics of your community: its name, logos and icons, who can open it, and the pages members use to log in and sign up.
 
-## Community Title
+## Open the General Page
 
-The **FluentCommunity Title** is the name of your community, which appears in different areas like the **meta title** and email notifications. It helps users recognize your community and should match your site title for consistency.
+Go to **FluentCommunity → Settings** in your WordPress dashboard, or click **Settings** in the community sidebar. The settings sidebar is grouped into **Community**, **Members and safety**, **Notifications**, **Add-ons** and **Advanced**. **General** is the first item under **Community**, and it opens by default.
 
-To update it, go to **FluentCommunity Settings**. There you will see the **Community Title** option — enter your preferred name and save the changes.
+![The Settings page with an arrow pointing at General in the Community group of the sidebar](/images/portal-settings/general-settings/settings-general-page.webp)
 
-![The Community Title field in General Settings](/images/portal-settings/general-settings/FluentCommunity-Title-.webp)
+The page has three cards: **Identity**, **Access**, and **Sign-in and signup**. After you change anything, click **Save Settings** in the top-right corner.
 
-## Site Logo
+## Identity
 
-Go to **Settings**, then choose **General** from the left sidebar. There you will see the option to upload your site logo.
+The **Identity** card controls how your community shows up in browser tabs, emails and shared links.
 
-**Site Logo (For Light Background):** This site logo will be shown when someone is using FluentCommunity in light mode. To set up the logo for the Light Mode of the community, click the **Upload Logo** button and upload the logo from your storage. The recommended size is 480 x 120 pixels (a 4:1 ratio).
+![The Identity card with the Community name, Logo, Browser tab icon, Link preview image and Logo links to options](/images/portal-settings/general-settings/general-identity-card.webp)
 
-![Setting the site logo for light backgrounds](/images/portal-settings/general-settings/Site-Logo-1.webp)
+- **Community name:** The name used in page titles and emails. It is usually the same as your site name.
+- **Logo:** Upload a logo for **On light background** and, if your logo is dark, a second version for **On dark background**. The recommended size is 480 x 120 pixels (a 4:1 ratio).
+- **Browser tab icon:** The small icon shown in the browser tab. Use a square image of 512 x 512 pixels. Use **Change** to upload a new one or **Remove** to clear it. The icon is saved right away, without clicking **Save Settings**.
+- **Link preview image:** The image shown when someone shares a link to your community on social sites such as Facebook or LinkedIn. Click **Upload** and pick an image of 1200 x 630 pixels.
+- **Logo links to:** Where members go when they click the logo. Choose **Community home**, or **Another page** and enter your own URL.
 
-**Site Logo (For Dark Mode):** This site logo option is for the Dark Mode of FluentCommunity. To set up the logo for the Dark Mode of the community, click the **Upload Logo** button and upload the logo from your storage.
+## Access
 
-![Setting the site logo for dark mode](/images/portal-settings/general-settings/Site-Logo-2.webp)
+The **Access** card decides who can open the community, and where members can post.
 
-**Favicon:** The small icon shown in the browser tab. Use a square image of 512 x 512 pixels. Use **Change** to upload a new one or **Remove** to clear it. The favicon is saved right away, without clicking **Save Settings**.
+![The Access card with Who can open the community set to Everyone and the Posts without a space switch](/images/portal-settings/general-settings/general-access-card.webp)
 
-**Logo Permalink:** Sets where members go when they click your logo. Choose **Default** to link to your portal home, or **Custom** and enter your own URL in **Custom Permalink**.
+- **Who can open the community:** Choose **Everyone**, **Logged-in users**, or **Selected roles**. Each option is explained in [Portal Access Settings](/portal-access-settings).
+- **Posts without a space:** Turn this on to let members post to the main feed without picking a space. Leave it off if every post should go into a space.
 
-## Default Open Graph Image
+## Sign-in and signup
 
-The **Default Open Graph Image** refers to metadata that automatically defines how your webpage content appears when shared on social platforms like Facebook or LinkedIn. It includes elements like title, description, and image, helping ensure that links look visually appealing and informative when shared.
+The **Sign-in and signup** card sets the pages members use to log in and create an account.
 
-If you want to set this Default Open Graph image, click the **Set Open Graph Image** button and upload the image you want to set from your storage. The recommended size is 1200 x 630 pixels.
+![The Sign-in and signup card with the Login page choice, Login URL, Signup URL and the custom signup URL switch](/images/portal-settings/general-settings/general-sign-in-signup-card.webp)
 
-![Setting the default Open Graph image](/images/portal-settings/general-settings/Open-Graph-Image-3.webp)
+- **Login page:** Use the **Community page** or **Your own page**.
+- **Login URL** and **Signup URL:** The addresses of your login and signup pages. Click **Copy** to copy one.
+- **Use a custom signup URL:** Send people to your own signup page instead of the community one.
+- **Edit the form:** Opens the login and signup form designer. See [Customizing the Login/Signup Form](/customizing-the-login-signup-form).
 
-## Global Post Status
-
-The **Global Post Status** option lets members post on the main feed without picking a space, and those posts are visible to everyone. To turn it on, check **Enable Global Posts Status Form**. Leave it unchecked if every post should go into a space.
-
-![The Global Post Status option](/images/portal-settings/general-settings/Post-Status-4.webp)
-
-## Portal Access Settings
-
-**Portal Access Settings** in FluentCommunity lets you control who can join and participate in your community. In Portal Access Settings, you have three audience control options for your community. To learn more, see [Portal Access Settings](/portal-access-settings).
-
-![The Portal Access Settings section](/images/portal-settings/general-settings/Portal-5.webp)
+These options are covered in detail in [Portal Access Settings](/portal-access-settings).
 
 ::: warning Don't forget
-Always remember to click the **Save Settings** button after making changes to your General Settings to ensure they are applied.
+Always click **Save Settings** after changing the General page, so your changes are applied.
 :::
 
 ## FluentCommunity in the WordPress Admin Menu

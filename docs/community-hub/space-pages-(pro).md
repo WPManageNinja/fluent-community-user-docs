@@ -119,7 +119,7 @@ Change the status switch in the top bar from **Draft** to **Published** and clic
 A page that's shown in the menu becomes a tab in the Space header, after **Posts** and **Members** (and after **Media** and **Documents** if those are on). If there are more tabs than fit, the rest move into a **More** menu.
 
 > [!Note]
-> As of FluentCommunity 2.11.0, tab order and labels are set from **Space Settings → Menu**, not from the page order in this Pages tab. See [Space Menu Manager](./space-menu-manager.md).
+> Tab order and labels are set from **Space Settings → Menu**, not from the page order in this Pages tab. See [Space Menu Manager](./space-menu-manager.md).
 
 ![The Start Here Space header with Guidelines and FAQ page tabs next to Posts and Members](/images/community-hub/space-pages-pro/page-in-space-menu-12.webp)
 

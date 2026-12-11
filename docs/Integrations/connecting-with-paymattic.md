@@ -17,7 +17,7 @@ Before starting, make sure you install and activate the **FluentCommunity Pro** 
 
 First, go to the **Settings** of FluentCommunity from the bottom-left corner.
 
-Open the **Features & Addons** tab from the left sidebar and scroll down to the **Recommended Plugins and Addons** section.
+Open **Features and add-ons** in the settings sidebar and scroll down to the **Fluent plugins** card.
 
 Click the **Install Paymattic** button to automatically set up the **Paymattic (free version)** plugin with your FluentCommunity. If the plugin is already uploaded but inactive, the button reads **Active Paymattic** and activates it instead. Paymattic is listed here only when FluentCommunity Pro is active.
 
@@ -25,7 +25,7 @@ Click the **Install Paymattic** button to automatically set up the **Paymattic (
 To perform all tasks (e.g., using conditional logic, adding the user dashboard, etc.) with FluentCommunity, you need to install and activate the **Paymattic Pro** plugin.
 :::
 
-![Activate Paymattic from the Recommended Plugins and Addons section](/images/integrations/connecting-with-paymattic/1.-Activate-Paymattic-plugin-scaled.webp)
+![Activate Paymattic from the Fluent plugins card](/images/integrations/connecting-with-paymattic/1.-Activate-Paymattic-plugin-scaled.webp)
 
 Now, click the **View Settings** button. It opens Paymattic's **Integrations** page with the FluentCommunity integration.
 

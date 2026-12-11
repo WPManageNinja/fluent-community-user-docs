@@ -101,7 +101,7 @@ Controls how posts are displayed in this Space.
 
 * **Make members select a topic (Pro):** Requires members to choose a topic before creating a new post. You must select at least one topic to use this option.
 
-**Space Chat (Pro):** Check **Enable chat for this space's members** to create a dedicated real-time chat room for all Space members. This option only appears when the FluentCommunity Chat add-on is active.
+**Space Chat (Pro):** Check **Enable chat for this space's members** to create a dedicated real-time chat room for all Space members. Then choose **Who can send messages**: **All Members** (the default) or **Admins and Moderators**. With **Admins and Moderators**, members can read and react, but can't send messages. These options only appear when the FluentCommunity Chat add-on is active.
 
 **Thumbnail / Open Graph Image (Recommended Size: 1200 x 630):** Used on the All Spaces card preview and when the Space URL is shared on social media.
 

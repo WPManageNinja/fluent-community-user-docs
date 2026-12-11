@@ -15,13 +15,13 @@ The setting below is the **portal-wide default** for your whole community. Indiv
 
 ## Customize the Feed Sorting
 
-To customize how posts are sorted, go to your **FluentCommunity Dashboard**. From the left sidebar, select **Portal Settings** and click on the **Customizations** section.
+To customize how posts are sorted, go to **FluentCommunity → Settings** and click **Branding** under **Community** in the settings sidebar.
 
-Now, scroll down to the **Feed & Posts** section. Here, you can choose how your community feed is sorted.
+Click the **Posts** tab at the top (or scroll down to the **Posts** card). Here, you can choose how your community feed is sorted.
 
-### Default Feed Sort By
+### Default Sort
 
-From the dropdown menu, select the default sorting option you'd like to apply. Available options include:
+From the **Default sort** dropdown, select the order posts appear in by default. Available options include:
 
 - **New Activity**: Sorts posts by the most recent activity, including comments or likes.
 - **Latest**: Shows the newest posts first.
@@ -31,15 +31,15 @@ From the dropdown menu, select the default sorting option you'd like to apply. A
 - **Alphabetical**: Organizes posts by title in A-Z order.
 - **Unanswered**: Shows posts with no replies or engagement.
 
-If you want to **disable** the feed sorting feature for your community, simply check the box next to **Disable Feed Sort By Options**. Everyone then sees the default sort and cannot change it.
+The **Members can change** switch below it lets members pick another sort from the feed sort menu. Turn it off to lock everyone to your default sort.
 
 Once you're done, click the **Save Settings** button to apply the changes.
 
-![The Feed Sorting options in Portal Settings Customization](/images/portal-settings/feed-sorting/Post-sorting-customization-01-scaled.webp)
+![The Posts card on the Branding page with the Default sort dropdown and the Members can change switch](/images/portal-settings/feed-sorting/Post-sorting-customization-01-scaled.webp)
 
 ## Sorting Spaces and Courses
 
-Spaces and courses have their own sort settings in the same **Customizations** section, under **Members, Spaces & Courses**. Use **Default Spaces Sort By** and **Default Courses Sort By** to pick the order members see (**Featured Order**, **Alphabetical**, **Latest Spaces** or **Latest Courses**, and **Oldest Spaces** or **Oldest Courses**). Check **Disable Spaces Sort By Options** or **Disable Courses Sort By Options** to lock everyone to that order. 
+Spaces and courses have their own sort settings on the same **Branding** page, in the **Members and courses** card. Click **Show** to open the card. Use **Space order** and **Course order** to pick the order members see (**Featured Order**, **Alphabetical**, **Latest Spaces** or **Latest Courses**, and **Oldest Spaces** or **Oldest Courses**). Turn off the **Members can change** switch under each one to lock everyone to that order.
 
 To set a custom order by drag and drop, see [Re-arranging Spaces & Courses](/rearranging-spaces-&-courses).
 

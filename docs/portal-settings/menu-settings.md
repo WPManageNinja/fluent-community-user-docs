@@ -5,25 +5,25 @@ description: Customize FluentCommunity menus — the primary top menu, profile d
 
 # Menu Settings
 
-FluentCommunity provides the flexibility to customize your menus, allowing you to organize both the sidebar and top menus. You can easily enable, disable, or reorganize menu items based on your community's needs.
+FluentCommunity lets you customize your menus, so you can organize the header, the profile menu and the sidebar. You can add, hide, edit and reorder links to fit your community.
 
-## Access Menu Settings
+## Open the Navigation Page
 
-To start customizing your menus, go to **Settings**, then select **Menu Settings** from the left sidebar. Here, you can manage each menu section.
+Go to **Settings** and select **Navigation** under **Community** in the settings sidebar. The page has two tabs: **Menus**, covered here, and **Space groups**, covered in [Space Groups](/space-groups).
 
-![The Menu Settings screen in Portal Settings](/images/portal-settings/menu-settings/Menu-Settings-1-scaled.webp)
+![The Navigation page in Settings with the Menus tab open](/images/portal-settings/menu-settings/Menu-Settings-1-scaled.webp)
 
 ## Customize Menus
 
-There are four key menu sections available in FluentCommunity. Each section has an **Add New** button, and each link row has buttons to edit it and to show or hide it.
+The **Menus** tab has three cards: **Main menu**, **Profile menu** and **Sidebar links**. Each card has an **Add link** button, and each link row has a **⋮** menu with **Edit** and **Enable** or **Disable**. Custom links also have **Delete**. Drag a row by its handle to change the order.
 
-### Primary Menu Items
+### Main menu
 
-These are the items in the top menu of your FluentCommunity Plugin. You can add any custom link here by clicking on the **Add New** button.
+These are the links in the header of your community. To add your own link, click **Add link**.
 
-![The Primary Menu Items section with the Add New button](/images/portal-settings/menu-settings/Menu-Settings-2.webp)
+![The Main menu card with an arrow pointing at the Add link button](/images/portal-settings/menu-settings/Menu-Settings-2.webp)
 
-An **Add Custom Link** panel opens on the right. Click on the **Square** space before the name field to add any **Emoji** or icon with your custom link.
+An **Add Custom Link** panel opens on the right. Click the **smiley** box before the name field to add an emoji or icon to your link.
 
 - **Name of the Link:** The name members see.
 - **URL:** The full address (for example, `https://example.com`) or, for a page in your portal, a path that starts with `/` (for example, `/members`).
@@ -31,43 +31,39 @@ An **Add Custom Link** panel opens on the right. Click on the **Square** space b
 - **Open this link in a new tab.:** Opens the link in a new browser tab. This is on by default for new links.
 - **Visibility:** Who can see the link: **Everyone**, **Logged-in Only**, **Public Only** (only visitors who are not logged in), or **By Space/Course Memberships**. If you pick memberships, choose the spaces or courses in **Select Space/Course Memberships**.
 
-Lastly, click on the **Save** button to save the link and show it in your top menu.
+Lastly, click **Save** to save the link and show it in your header.
 
 ![The Add Custom Link panel with the emoji picker, name, URL, link options and Visibility](/images/portal-settings/menu-settings/Menu-Settings-4-scaled.webp)
 
-If you want to edit any menu link, open the three-dot menu next to the **Menu Item** name and choose **Edit** (some rows show a pencil icon instead). Built-in items (such as Feed or Spaces) can be renamed, but their URL can't be changed.
+To edit a link, open the **⋮** menu on its row and choose **Edit**. Choose **Disable** to hide a link without deleting it. Built-in items (such as Feed or Spaces) can be renamed, but their URL can't be changed. At least one main menu item has to stay visible.
 
-![Editing an existing menu item](/images/portal-settings/menu-settings/Menu-Settings-3.webp)
+![The ⋮ menu on a Main menu row with the Edit and Disable options](/images/portal-settings/menu-settings/Menu-Settings-3.webp)
 
-### Profile Drop-down Items
+### Profile menu
 
-These items appear in the user's profile dropdown menu, providing easy access to custom links. In the same way, you can also add custom links here.
+These links appear in the menu that opens from the profile photo in the header. Add custom links here the same way, with **Add link**.
 
-![The Profile Drop-down Items section](/images/portal-settings/menu-settings/Menu-Settings-6.webp)
+![The Profile menu card](/images/portal-settings/menu-settings/Menu-Settings-6.webp)
 
-### Top Links (At Sidebar)
+### Sidebar links
 
-This section displays custom links at the top of the sidebar, making it a prime spot for important or frequently accessed links. If you want to add a link to this section, click the **Add New** button.
+The **Sidebar links** card holds extra links shown above and below the spaces in the sidebar.
 
-A pop-up will appear to give detailed information about the link. Then click on the **Save** button to save your link.
+**Top of the sidebar:** Links at the top of the sidebar, a prime spot for important or frequently used links. Click **Add link**, fill in the link details in the panel, and click **Save**.
 
-![The Top Links section of the sidebar](/images/portal-settings/menu-settings/Menu-Settings-7.webp)
+![The Sidebar links card with an arrow pointing at the Add link button for the top of the sidebar](/images/portal-settings/menu-settings/Menu-Settings-7.webp)
 
-### Sidebar Bottom Link Groups
+**Bottom of the sidebar:** Links at the bottom of the sidebar, organized into groups. To create a group, click **Add a link group**. A new group named **Untitled Group** appears with its title field open. Type a **Group Title** and click **Save**. Then click **Add link** inside the group, enter the link details and click **Save**.
 
-Links are displayed at the bottom of the page on the left sidebar. Links in this section are grouped for better organization.
+To change or remove a link in a group, open the **⋮** menu next to it and choose **Edit** or **Delete**. To rename or remove a whole group, use the menu next to the group title (**Edit Title** or **Delete Group**).
 
-To create a group, click **Add Group**. A new group named **Untitled Group** appears with its title field open. Type a **Group Title** and click **Save**. Once a group is created, click **Add New** within the group. Enter link details and click **Save** to include it.
+![The Sidebar links card with an arrow pointing at the Add a link group button](/images/portal-settings/menu-settings/Menu-Settings-8.webp)
 
-To change or remove links in this section, open the three-dot menu next to each link name and choose **Edit** or **Delete**. To rename or remove a whole group, use the three-dot menu next to the group title (**Edit Title** or **Delete Group**).
-
-If you want to add another group, click the **Add Another Group** button below.
-
-![The Sidebar Bottom Link Groups section with a group title being edited](/images/portal-settings/menu-settings/Menu-Settings-8.webp)
+Click **Save Settings** at the top of the page after you reorder links.
 
 ## Feed Links
 
-The global feed carries its own set of links, managed from the feed itself rather than the Menu Settings screen. On your [global feed](/global-feed), click the **three-dot** button in the top-right corner and select **Manage Links**. The feed settings screen opens on its **Feed Links** tab. Click **Add New**.
+The global feed carries its own set of links, managed from the feed itself rather than the Navigation page. On your [global feed](/global-feed), click the **three-dot** button in the top-right corner and select **Manage Links**. The feed settings screen opens on its **Feed Links** tab. Click **Add New**.
 
 ![The Feed Links tab with the Add New button](/images/portal-settings/menu-settings/FluentCommunity-Feed-Link-1-scaled.webp)
 
@@ -86,11 +82,5 @@ Click **Save** to add the link.
 Once saved, your link will appear in the **Global Feed**, just like in the example below.
 
 ![The custom link shown on the global feed](/images/portal-settings/menu-settings/FluentCommunity-Feed-Link-3-scaled.webp)
-
-## Organizing Menu Items
-
-**Drag-and-Drop:** You can arrange items in each section by dragging and dropping them into the desired order.
-
-This flexibility helps ensure that your community's menus are tailored to your preferences, making navigation intuitive for members.
 
 To add an installable app shortcut to the sidebar, see [Progressive Web App (PWA) (Pro)](./progressive-web-app-(pro).md).

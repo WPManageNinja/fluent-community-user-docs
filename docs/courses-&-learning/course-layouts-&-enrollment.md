@@ -9,7 +9,7 @@ FluentCommunity gives you flexible options to control how your course content is
 
 ## Accessing Course Settings
 
-1.  Go to **Portal Settings → Course Management → Manage Courses**.
+1.  Go to **Settings → Courses → Manage Courses**.
 2.  Click **Manage** on the course you want to change.
 3.  Click **Edit Info** next to the course title. The **General Settings** tab opens. The same fields are also on the form you fill in when you create a new course.
 

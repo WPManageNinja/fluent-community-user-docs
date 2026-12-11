@@ -9,7 +9,7 @@ description: Use Direct Messaging in FluentCommunity to send private one-on-one 
 
 > **Use Case:** A member sees a helpful post and wants to ask a follow-up question privately. They open Direct Messaging, start a chat with that member, and continue the conversation one-on-one.
 
-> **Note:** Direct Messaging is a **Pro** feature. An administrator must enable it in **FluentCommunity settings > Features & Addons > FluentCommunity Chat**. If you do not see the Messages icon, contact your site administrator.
+> **Note:** Direct Messaging is a **Pro** feature. An administrator must enable it in **Settings → Features and add-ons → FluentCommunity Chat**. If you do not see the Messages icon, contact your site administrator.
 
 <VideoEmbed id="EYpBGN8NohM" title="Maximize Engagement with FluentCommunity Pro (Module 6)" />
 
@@ -19,7 +19,7 @@ To access chat in FluentCommunity, click the **Messages** (speech bubble) icon i
 
 #### Message List
 
-Clicking the icon opens the messaging panel, where you can see all your recent conversations.
+Clicking the icon opens the messaging panel, where you can see all your conversations in one list, newest first. Chips at the top filter the list to **All**, **Unread**, **Personal**, **Spaces** or **Groups**, and each chip shows its unread count. Unread chats appear in bold with a dot, each row shows who sent the last message, and times read like **Yesterday** or **Nov 21**. On a phone, the chat opens full screen.
 
 #### Search Conversations
 
@@ -47,7 +47,9 @@ In the **Type a message…** box at the bottom of the chat window, you can:
 * **Upload media**: To the left of the **Type a message…** input box, click the **Media** icon (image card) to upload images or documents from your device.
 * **Send**: Click the **Send** icon when your message is ready.
 
-Messages appear in real time in the conversation thread.
+Messages appear in real time in the conversation thread. Your own messages sit on the right in your portal's theme colour, with the time and a tick inside the bubble. Several photos sent together show as one album with the caption under it, and a message that's only an emoji shows larger.
+
+If you're reading older messages when new ones arrive, the chat doesn't pull you down. A button at the bottom shows how many new messages are waiting and takes you back to the newest one.
 
 ## Viewing User Profile Details & Actions
 
@@ -64,14 +66,14 @@ Within a conversation, click the **Details (i)** icon or the member's name in th
 
 ### Managing Messages (Reply & Delete)
 
-When interacting within a conversation thread, hovering over or interacting with a specific message opens a quick-action menu (indicated by the three vertical dots icon) that allows you to manage that individual message.
+On desktop, hover over a message to show its quick actions: reactions, reply, and more options. On a phone, long-press the message to open the same menu, or double-tap it to send a heart.
 
  * **Reply:** Click the **Reply** option (curved arrow icon) to quote a specific message. This helps maintain context in the conversation, especially when responding to older messages or multiple questions.
  * **Delete:** Click the **Delete** option (trash can icon) to permanently remove your sent message from the conversation thread.
 
 ![Reply](/images/community-hub/direct-message/reply-5.webp)
 
-> **⚠️ Important:**
+> **Important:**
 > Blocking or deleting a conversation affects your private chat experience. Use these options when you need to maintain privacy or safety in your community.
 
-> **✨ Note:** Administrators can also configure **Messaging Settings** (under **Features & Addons**), such as who can start a one-to-one conversation (**Any Community Members** or **Only Moderator and Admins**) and, when any member can, a minimum number of **Points** before a member can initiate a new message thread.
+> **Note:** Administrators can also configure **Messaging Settings** (under **Settings → Features and add-ons**), such as who can start a one-to-one conversation (**Any Community Members** or **Only Moderator and Admins**) and, when any member can, a minimum number of **Points** before a member can initiate a new message thread.

@@ -69,7 +69,7 @@ To learn how mentions are written, see [Post Reactions & Mentions](/post-reactio
 
 Activity connected to the people and content you follow: new followers, plus comments and reactions on the posts you're following. 
 
-This tab depends on the **Follower Module**, which an administrator enables under **Portal Settings → Features & Addons**. See [Following & Blocking Members](/following-&-blocking-members) for the setup steps.
+This tab depends on the **Follower Module**, which an administrator enables under **Settings → Features and add-ons**. See [Following & Blocking Members](/following-&-blocking-members) for the setup steps.
 
 ![The Following tab showing activity from members and posts the user follows](/images/portal-settings/in-app-notification-settings/notifications-following-tab.webp)
 
@@ -113,7 +113,7 @@ These apply across every space and group the member belongs to. Each event is a 
 | Weekly digest on *(day)* | ✓ | |
 | An admin sends an announcement | ✓ | |
 
-The weekly digest row names the day the digest goes out. The **An admin sends an announcement** row appears only when **Email Announcement on Post** is turned on in [Email Settings](/customizing-email-templates-(pro)). If a member unchecks it, they can use **Choose spaces** to keep announcement emails from selected spaces only, or **Turn on again** to get them from every space. The **Someone also comments on a post I commented on** row is push-only, so it only shows when push notifications are set up.
+The weekly digest row names the day the digest goes out. The **An admin sends an announcement** row appears only when **Announcements** is turned on in [Settings → Emails](/email-settings). If a member unchecks it, they can use **Choose spaces** to keep announcement emails from selected spaces only, or **Turn on again** to get them from every space. The **Someone also comments on a post I commented on** row is push-only, so it only shows when push notifications are set up.
 
 The **Push** column only appears once [Push Notifications with Firebase (Pro)](./push-notifications-with-firebase.md) is set up and enabled for the community — until then, members see the **Email** column alone. It's how members personalize their own push notifications.
 
@@ -152,7 +152,7 @@ If your address is connected through [FluentCRM](/connecting-with-fluentcrm) and
 Click **Re-confirm my email address** to send yourself a fresh double opt-in email. Confirming it clears the flag and notification emails resume.
 
 > [!Note]
-> These preferences are the member's own. Administrators set the community-wide defaults and choose which emails exist at all. See [Connecting with FluentSMTP](/connecting-with-fluentsmtp) for the sending setup and [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)) for branding those messages.
+> These preferences are the member's own. Administrators set the community-wide defaults in [Email Settings](/email-settings). See [Connecting with FluentSMTP](/connecting-with-fluentsmtp) for the sending setup and [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)) for changing the wording of those messages.
 
 ## Beyond the Bell: Browser Push Notifications
 

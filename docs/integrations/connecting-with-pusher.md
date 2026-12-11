@@ -52,7 +52,7 @@ Real-time chat settings require [FluentCommunity Pro](/installation-&-activation
 :::
 
 1.  Go to your WordPress dashboard and navigate to **FluentCommunity > Settings**.
-2.  Click **Features & Addons** in the left sidebar, scroll to **Recommended Plugins and Addons**, find **FluentCommunity Chat** (see [Group Chat](/using-group-chat-(pro))), and click the **Messaging Settings** button.
+2.  Click **Features and add-ons** in the settings sidebar, scroll to the **Fluent plugins** card, find **FluentCommunity Chat** (see [Group Chat](/using-group-chat-(pro))), and click the **Messaging Settings** button.
 3.  Under **Real-time Chat**, check **Enable Real-time Chat**.
 4.  Under **Socket Provider**, select **Pusher**.
 5.  Paste your **App ID**, **App Key**, **App Secret**, and **Cluster** into their matching fields.
