@@ -31,6 +31,8 @@ Set **Privacy** to **Private** and, under **Lock Screen Type**, select **Custom 
 
 ![Space privacy set to Private with Custom Lock Screen selected](/images/monetization/monetizing-your-spaces/Space-2-scaled.webp)
 
+> **⚠️ Important:** Keep a paid space **Private**. Anyone can join a public space for free, even if it has a paywall. If you add a FluentCart paywall to a public space, the **Paywalls** tab warns you: *"Anyone can join a public space for free, even with a paywall. To sell access, set it to Private."*
+
 ### Enable the Lock Screen
 
 On the Lock Screen editor, design what non-members will see and add a **Call to Action (CTA)** button. For layout and design tips, see [Space Settings & Privacy](/space-settings-&-privacy).

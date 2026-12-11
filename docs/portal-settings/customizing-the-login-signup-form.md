@@ -15,11 +15,11 @@ Customizing the login/signup form requires the [FluentCommunity Pro version](/in
 
 ## How to Open the Login Page Customizer
 
-1.  Go to **FluentCommunity** and click the **Settings** button.
-2.  Open the [**General Settings**](/general-settings) tab from the left sidebar.
-3.  Scroll down to **Customize Login/Signup Form** and click the **Customize** button.
+1.  Go to **FluentCommunity → Settings**.
+2.  Open [**General**](/general-settings) under **Community** in the settings sidebar.
+3.  Scroll down to the **Sign-in and signup** card and click **Edit the form**. The button appears only while **Login page** is set to **Community page**.
 
-![The Customize Login/Signup Form setting](/images/portal-settings/customizing-the-login-signup-form/Customizing-settings-1-scaled.webp)
+![The Sign-in and signup card with an arrow pointing at the Edit the form button](/images/portal-settings/customizing-the-login-signup-form/Customizing-settings-1-scaled.webp)
 
 You'll now see your login page with the **Customize Login** settings in the left sidebar. Use the **Login** and **Sign Up** tabs at the top to switch between the login page and the signup page. Each page has its own Banner and Form settings.
 

@@ -24,17 +24,17 @@ Saving color customizations requires the [FluentCommunity Pro version](/installa
 
 ### Light Mode
 
-When you open the color customizer, you land on the **Light Mode** tab by default.
+The color customizer opens as a **Portal Colors** panel on the left of your portal, with the live portal beside it. You land on **Light Mode** by default.
 
-1.  Click the **Arrow** icon inside the **Color Schema** box to open a dropdown of color options.
-2.  Choose any **pre-built color template**, or select **Custom** to define your own colors.
-3.  Click **Save Settings** to apply your changes.
+1.  Click a preset card to try it. Each card shows a small preview of your portal in its colors, and the portal beside the panel changes right away.
+2.  The preset your members see right now carries a **Live** tag.
+3.  Click **Save Settings** to apply your choice. **Exit** closes the panel without saving.
 
-![The Light Mode Color Schema dropdown field](/images/portal-settings/color-customization/2.-Light-Mode-Color-Schema-field.webp)
+![The Portal Colors panel with preset cards, the Live tag on Default, and an arrow pointing at Customize these colors](/images/portal-settings/color-customization/color-preset-cards.webp)
 
 #### Pre-built Color Presets
 
-The **Color Schema** list has ten ready-made presets:
+There are ten ready-made presets:
 
 * Default
 * Sunset Sands
@@ -47,45 +47,47 @@ The **Color Schema** list has ten ready-made presets:
 * Citrus Lime
 * Monochrome
 
-Each preset also has a matching version on the **Dark Mode** tab, such as **Midnight Indigo (Dark)**.
+Each preset also has a matching version under **Dark Mode**, such as **Midnight Indigo (Dark)**.
 
-![The Color Schema list showing the Midnight Indigo, Rose Quartz, Mocha, Citrus Lime, and Monochrome presets](/images/portal-settings/color-customization/color-presets-list.webp)
+#### Start From a Preset
 
-When you pick a preset, the portal preview on the right changes right away, so you can try a few before you click **Save Settings**.
+Built-in presets can't be edited. To change a few colors of a preset you like, select it and click **Customize these colors**. Its colors are copied into **Custom** as a starting point.
 
-![The portal preview with the Midnight Indigo preset selected](/images/portal-settings/color-customization/color-preset-midnight-indigo-preview.webp)
+If you already have custom colors, FluentCommunity first asks **Replace Custom colors?** Confirm to overwrite them. Your site keeps its saved colors until you click **Save Settings**.
 
-When you choose **Custom**, three groups of color options become available:
+#### Custom Colors
+
+Pick the **Custom** card to set every color yourself. The color options are split into four tabs:
 
 * **Header:** Colors for the top navigation bar and its elements.
 * **Sidebar:** Colors for the left navigation sidebar.
 * **General:** Colors for the feed, content, links, text, and buttons.
+* **Navigations:** Colors for the navigation menus.
 
-![The three Custom color options: Header, Sidebar, and General](/images/portal-settings/color-customization/3.-Three-options-of-Custom-Color.webp)
+![The Custom card selected, with the Header, Sidebar, General and Navigations tabs below it](/images/portal-settings/color-customization/color-custom-tabs.webp)
 
 #### Header
 
-Open the **Header** group to change the colors of the areas shown below.
+Open the **Header** tab to change the colors of the areas shown below.
 
 ![Header color customization options](/images/portal-settings/color-customization/4.-Header-scaled.webp)
 
 #### Sidebar
 
-Open the **Sidebar** group to change the colors of the areas shown below.
+Open the **Sidebar** tab to change the colors of the areas shown below.
 
 ![Sidebar color customization options](/images/portal-settings/color-customization/5.-Sidebar-scaled.webp)
 
 #### General
 
-Open the **General** group to change the colors of the areas shown below.
+Open the **General** tab to change the colors of the areas shown below.
 
 ![General color customization options](/images/portal-settings/color-customization/6.-General.webp)
 
 ### Dark Mode
 
-To style the dark theme, switch to the **Dark Mode** tab in the color customizer. The process is exactly the same as Light Mode: pick a pre-built template or choose **Custom** to set the **Header**, **Sidebar**, and **General** colors, then click **Save Settings**.
+To style the dark theme, switch to **Dark Mode** at the top of the panel. The process is exactly the same as Light Mode: pick a preset card, start from one with **Customize these colors**, or choose **Custom** to set every color yourself, then click **Save Settings**.
 
-![The Dark Mode Color Schema field](/images/portal-settings/color-customization/7.-Dark-Mode-Color-Schema-field-scaled.webp)
 
 ### How Members Switch Themes
 
@@ -97,4 +99,4 @@ Members choose their own theme from the **sun icon** in the top header. The menu
 
 ![The theme switcher menu in the header, listing Light, Dark, and System](/images/portal-settings/color-customization/theme-switcher-system-option.webp)
 
-The theme switcher is only available when dark mode is turned on. To control it, go to **Portal Settings → Customizations** and find **Enable Dark Mode** under **Appearance & Navigation**. When it is checked, **Default Theme Mode** sets the theme new members see first: **Light** (the default), **Dark**, or **System**. Members can still change it at any time. Click **Save Settings** to apply.
+The theme switcher is only available when dark mode is turned on. To control it, go to **Settings → Branding** and turn on **Dark mode** in the **Appearance** card. When it's on, **Default theme** sets the theme new members see first: **Light** (the default), **Dark**, or **System**. Members can still change it at any time. Click **Save Settings** to apply.

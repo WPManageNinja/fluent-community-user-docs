@@ -27,6 +27,8 @@ Open the course you want to monetize, go to its **Edit** option, and set its **P
 
 ![Course privacy set to Private with the Lock Screen option](/images/monetization/monetizing-your-courses/Lock-Screen--scaled.webp)
 
+> **⚠️ Important:** Keep a paid course **Private**. Anyone can enroll in a public course for free, even if it has a paywall. If you add a FluentCart paywall to a public course, the **Paywalls** tab warns you: *"Anyone can enroll in a public course for free, even with a paywall. To sell access, set it to Private."* Course admins are also warned when a paywall's only product is a draft or has been deleted.
+
 ### Enable the Lock Screen
 
 Design what non-students will see and add a **Call to Action (CTA)** button. For design tips, see [Course Privacy](/course-privacy).

@@ -1,107 +1,127 @@
 ---
 title: Customizing Email Templates (Pro)
-description: Configure FluentCommunity email settings, including from name and address, reply-to, footer smartcodes, header logo, and the default notification and digest emails.
+description: Edit FluentCommunity emails in the block editor with FluentCommunity Pro. Change the wording, add your own text, images and buttons, use smart tags, pick the weekly digest layout, and send a test.
 ---
 
 # Customizing Email Templates (Pro)
 
-All the automated emails FluentCommunity sends, such as new comment alerts, reply notifications and the weekly digest, use one shared set of options. **Email Settings** is where you set who those emails come from, what the footer and header look like, and which events trigger an email in the first place.
-
-Get this right once and every message your community sends carries your branding and stays compliant.
+FluentCommunity's emails were written once, for every community. With **FluentCommunity Pro**, you can open each email in the WordPress block editor and make it sound like you: change the headline and button wording, add your own paragraphs, images and buttons, and drop in the reader's name with smart tags.
 
 ::: tip
-Email Settings is available in the free plugin. Only the **Disable powered by FluentCommunity in the email footer (Pro)** option needs FluentCommunity Pro.
+Editing emails needs **FluentCommunity Pro**. The sender, default email preferences, digest schedule, logo and footer live on the free **Settings → Emails** page. See [Email Settings](./email-settings.md).
 :::
 
-> **Use Case:** Your emails currently arrive from "WordPress" with no logo, and members reply to them into a black hole. You set the **From Name** to your community name, point **Reply to email** at your support inbox, upload your logo, and add your business address to the footer, all in a single screen.
+> **Use Case:** Your invitation email is the first thing a new member sees from you. You open **Invitation**, change the headline to "Come join the Riverside Runners", add a short welcome paragraph and a photo of last week's group run above the **Accept** button, send yourself a test, and save.
 
-## How Your Emails Look
+## How It Works
 
-All community and course emails share one design, so you don't have to style them one by one.
+Each email keeps its **built-in parts**, such as the comment, the top posts, the sign-in code and the buttons. They appear in the editor as **locked blocks** that fill in live data for each reader when the email is sent. You can't delete them, but you can:
 
-* **Header:** your email logo, or your community name if you haven't added a logo. Most emails also show a short label on the right, such as the space name or the dates a weekly digest covers.
-* **Accent color:** follows your portal's primary button color.
-* **Footer:** tells members why they got the email.
+* **Change their words.** Headlines, labels and button texts can be edited.
+* **Add your own blocks around them.** Paragraphs, headings, lists, images, buttons, separators and spacers.
+* **Use smart tags** such as <span v-pre>`{{reader.first_name}}`</span> to personalize the text.
 
-## How to Open Email Settings
+Every email starts from the default wording, so you're editing a real email, not a blank page. Every save and every send is checked. If a template ever stops passing those checks (for example after a plugin update), members get the built-in email instead, so a broken edit never reaches them.
 
-1. Open your community portal and click **Settings** at the bottom of the left sidebar.
-2. In **Portal Settings**, click **Email Settings**.
+## Open an Email in the Editor
 
-The page is split into two sections: **Mailing Settings** and **Email Notification Settings**.
+1. Go to **Settings → Emails** and open the **Emails** tab.
+2. Find the email you want to change and click **Edit**.
 
-## Mailing Settings
+![The Emails tab with an arrow pointing to the Edit button next to the Weekly digest email](/images/portal-settings/customizing-email-templates-(pro)/emails-tab-edit-button.webp)
 
-These configurations apply to every email FluentCommunity sends.
+The email opens full screen in the block editor. Only community admins can edit emails.
 
-![The Mailing Settings section of FluentCommunity Email Settings, with From Name, From Email, reply-to fields, the email footer, and the header logo](/images/portal-settings/customizing-email-templates-(pro)/mailing-settings.webp)
+![The New comment or reply email open in the block editor, with locked Headline, comment and Buttons parts, and the subject and inbox preview text at the top](/images/portal-settings/customizing-email-templates-(pro)/email-block-editor.webp)
 
-### Sender Details
+The editor has:
 
-| Field | What it does |
+* **Subject** and **Inbox preview text** at the top. Click the pencil next to either one to change it (up to 150 characters each).
+* A **reader** dropdown on the right of that bar, for emails that change wording for different readers (for example **On their post** for the comment email). Pick a reader to write wording just for them; anything you leave empty falls back to the default wording.
+* The **email canvas**, with each built-in part labelled and locked.
+* **Preview**, **Send test to me** and **Save** at the top right.
+
+## Change the Wording
+
+There are two ways to change the text of a built-in part:
+
+* **Right on the canvas:** click a dotted text, such as a headline or button label, type your new wording, and press **Enter** to save it. Press **Escape** to cancel.
+* **In the sidebar:** click a part of the email, then change its words in the **Block** panel. Leave a field empty to use the default wording.
+
+Type <span v-pre>`{{`</span> in any text to pick a smart tag.
+
+## Add Your Own Content
+
+Click **+** in the toolbar (or type `/` in an empty line) to add a block. You can add:
+
+* Paragraph, heading and list
+* Image
+* Buttons
+* Separator and spacer
+
+An email can hold up to 40 blocks. Colors, fonts and spacing come from the [Design tab](./email-settings.md#design-tab), so every email keeps the same look.
+
+How much you can move depends on the email:
+
+* **Sign-up verification code** and **Confirm new email address:** text only. You can change the wording but not add blocks.
+* **Most emails:** you can add your own blocks between the built-in parts, but the parts stay in their order.
+* **Weekly digest:** you can also move the built-in parts and hide the optional ones (**Greeting**, **Top in your spaces**, **Continue your course** and **For you**). They are labelled **Move or hide** in the editor.
+
+![The Weekly digest open in the block editor, with the Greeting, Top in your spaces, Continue your course and For you parts each labelled Move or hide](/images/portal-settings/customizing-email-templates-(pro)/weekly-digest-editor-parts.webp)
+
+> **✨ Note:** When you're the only reader with nothing new, a part shows "Nothing to show for you right now". Each member sees that part when it has content for them.
+
+## Pick How the Digest Shows Top Posts
+
+The weekly digest's **Top in your spaces** part has its own options. Click the part in the editor and choose:
+
+| Option | Choices |
 | :--- | :--- |
-| **From Name** | The name members see in their inbox. Use your community or brand name. |
-| **From Email** | The address emails are sent from. It must be a valid address for your domain or SMTP settings. |
-| **Reply to name** *(optional)* | The name used for the reply-to attribute. |
-| **Reply to email** *(optional)* | Where replies land when a member answers a notification email. |
+| **Layout** | **Numbered list** (the default), **With thumbnails** (shows a picture on posts that have one), **Compact** (titles only), or **Top story + list** (one top story with a picture, followed by a short list). |
+| **Number of posts** | **3**, **5** or **7** (the default). |
+| **Show excerpts** | On by default. Not available with the **Compact** layout, which shows titles only. |
 
-> [!Important]
-> The **From Email** has to match your domain or SMTP configuration. An address your mail server isn't authorized to send for will get your notifications filtered into spam or rejected outright.
-
-### Email Footer
-
-Each email explains why the member received it. You can add your own footer text below that line. Your text appears only after you change the default, which looks like this:
-
-```
-You are getting this email because you are a member of {{site_name_with_url}}.
-{{manage_email_notification_url|Manage Your Email Notifications Preference}}.
-```
-
-The double-brace tags are **smartcodes**, placeholders replaced with real values when the email goes out:
+## Smart Tags
 
 ::: v-pre
-* `{{site_name_with_url}}`: your site name, linked to its permalink.
-* `{{manage_email_notification_url|Manage Your Email Notifications Preference}}`: a link to the member's own notification preferences. The text after the `|` is the link label, so you can change the wording without breaking the link.
+Smart tags are written as `{{tag}}`. Add a fallback after a `|` for readers with no value, for example `{{reader.first_name|there}}`.
+
+Every editable email supports `{{reader.first_name}}`, `{{reader.name}}` and `{{community.name}}`. Each email also has its own tags:
+
+| Email | Text you can change | Extra smart tags |
+| :--- | :--- | :--- |
+| **Weekly digest** | Greeting, feed button, course button | `{{digest.week}}`, `{{digest.top_title}}` |
+| **New comment or reply** | Headline, reply button | `{{author.name}}`, `{{author.first_name}}`, `{{post.title}}`, `{{space.name}}`, `{{comment.excerpt}}` |
+| **New post in a space** | Button | `{{author.name}}`, `{{author.first_name}}`, `{{post.title}}`, `{{space.name}}`, `{{post.excerpt}}` |
+| **Announcement** | Button | Same as **New post in a space** |
+| **Invitation** | Headline, button | `{{inviter.name}}`, `{{invitee.name}}`, `{{space.name}}` |
+| **Confirm new email address** | Headline, message, button | `{{account.new_email}}` |
+| **Course section unlocked** | Label above the title, button | `{{course.title}}`, `{{section.title}}` |
+| **Course lesson unlocked** | Label above the title, button | `{{course.title}}`, `{{lesson.title}}` |
+| **Sign-up verification code** | Subject and inbox preview text only | `{{signup.code}}` |
+| **Quiz graded** | Headline, result button, course button | `{{quiz.title}}`, `{{quiz.score}}`, `{{quiz.status}}`, `{{course.title}}` |
+| **Certificate issued** | Greeting, message, view button | `{{course.title}}`, `{{certificate.title}}` |
 :::
 
-> [!Tip]
-> Add your business name and physical address to this footer. Most anti-spam regulations expect a real postal address and a working unsubscribe path in every bulk email, and this footer is the one place that covers all of them at once.
+> **✨ Note:** For the course unlock emails, a subject a course author set on a section or lesson (see [Lesson Drip & Unlock Emails](/lesson-drip-and-unlock-emails)) still wins over the template's subject.
 
-### Branding
+**Space join request**, **New post by someone you follow** and other emails listed without an **Edit** button can be previewed but not edited yet.
 
-* **Logo for Email Header:** upload the image that appears at the top of your emails. Click the pencil icon to swap it out.
-* **Disable powered by FluentCommunity in the email footer (Pro):** tick this checkbox to remove the plugin credit line from the bottom of every email. This option is shown only when Pro is active.
+## Preview, Test and Save
 
-## Email Notification Settings
+* Click **Preview** to see the email as a member gets it, on **Desktop** or **Phone**.
+* Click **Send test to me** to send the email to your own address. Test sends go only to you, up to 10 per hour.
+* Click **Save** to publish your changes. If you leave with unsaved changes, the editor asks first.
 
-This section sets the **defaults for all community members**. Individual members can override them from their own notification preferences, so treat these as the starting point rather than a hard rule.
+To undo all your changes to an email, open it and click **Reset to default**. This removes your edits and uses the built-in email again.
 
-![The Email Notification Settings section, with toggles for new comment, comment reply, and post announcement emails, plus the weekly digest schedule](/images/portal-settings/customizing-email-templates-(pro)/email-notification-settings.webp)
+Back on the **Emails** tab, an email you've changed shows an **Edited** tag. An email tagged **Not in use** has a saved template that no longer fits the email after an update, so members get the default email until you edit it again.
 
-### Event Notifications
+## For Developers
 
-| Setting | What it does |
-| :--- | :--- |
-| **Email on new comment** | Sends an email to the post author when a new comment is added to their post. |
-| **Email on comment reply** | Emails a comment author when someone replies to their comment. |
-| **Email Announcement on Post** | Gives admins and moderators the option to send an email when they publish a post in a space. When it is on, members also get an **An admin sends an announcement** row in their own notification settings. |
+Add-ons can make their own emails editable in this editor. See [Add-on Modules & Course Hooks](/add-on-modules-and-course-hooks#make-add-on-emails-editable-pro).
 
-That third setting is worth noticing: it doesn't email anyone by itself. It simply *adds the option* for admins and moderators, so they can decide post by post whether something is worth landing in every member's inbox.
+## Related Pages
 
-### Weekly Digest Email
-
-Tick **Enable Weekly Digest Email for community members** to send a recurring summary of community activity. Members can enable or disable their own digest, so this is a default rather than a mandate.
-
-Two controls set the schedule:
-
-* **In which day, the digest email will be sent:** pick the weekday, for example *Every Tuesday*.
-* **Time to send the digest email:** pick the hour, for example *09:00*. This is an approximate start time; sending begins around then and works through your member list.
-
-> [!Note]
-> The digest is the gentlest way to bring quiet members back. Members who never log in still get one email a week showing what they missed, without the noise of a notification for every individual comment.
-
-## Saving Your Changes
-
-Click **Save Settings**. The button appears both at the top-right of the page and at the bottom of the form. Nothing on this screen takes effect until you save.
-
-For the on-site alerts that appear in the bell menu rather than the inbox, see [In App Notification Settings](/in-app-notification-settings).
+* [Email Settings](./email-settings.md): sender, default email preferences, digest schedule and design.
+* [In-App Notification Settings](/in-app-notification-settings): the email and push preferences each member controls.
