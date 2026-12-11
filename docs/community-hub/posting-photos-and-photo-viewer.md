@@ -42,9 +42,9 @@ Each post has a limit on how many photos it can hold. The default is **4**. If a
 
 The limit applies to posts and comments, and inline images count toward it. Site admins and community moderators have no limit.
 
-To change the limit, go to **Portal Settings → Customizations**, find **Max Media Per Post** under **Feed & Posts**, and set a new number. You can set any number from 1 to 100. Then click **Save Settings**.
+To change the limit, go to **Settings → Branding**, find **Photos per post** in the **Posts** card, and set a new number. You can set any number from 1 to 100. Then click **Save Settings**.
 
-![The Max Media Per Post setting in Portal Settings Customizations with an arrow pointing at the number field](/images/community-hub/posting-photos-and-photo-viewer/photos-max-media-setting-2.webp)
+![The Photos per post setting in the Posts card of the Branding page with an arrow pointing at the number field](/images/community-hub/posting-photos-and-photo-viewer/photos-max-media-setting-2.webp)
 
 ## Reorder Your Photos
 
@@ -94,4 +94,4 @@ The viewer closes on its own when you move to another page, so it never stays on
 
 - Add a description to the photos that matter most. It helps everyone, and it makes your community easier to use with a screen reader.
 - Put a wide, clear photo first. It becomes the hero photo in the gallery.
-- If members can't add more photos, check the **Max Media Per Post** setting.
+- If members can't add more photos, check the **Photos per post** setting in **Settings → Branding**.

@@ -26,15 +26,15 @@ By default, your spaces and courses listings decide their own order. With **Re-a
 
 ## Choosing the Default Sort
 
-Two settings in **Customizations** control how members see each listing:
+Two settings on the **Branding** page control how members see each listing:
 
-1. Go to **Portal Settings** and open **Customizations**.
-2. Find **Default Spaces Sort By** and **Default Courses Sort By**.
-3. Pick the default sort members see on each listing: **Featured Order** (your drag-and-drop order), **Alphabetical**, **Latest**, or **Oldest**. The default is **Alphabetical**.
-4. To show everyone the same thing, check **Disable Spaces Sort By Options** (or **Disable Courses Sort By Options**), so members can't change the sort.
+1. Go to **Settings** and open **Branding** under **Community**.
+2. Find the **Members and courses** card and click **Show** to open it.
+3. In **Space order** and **Course order**, pick the default sort members see on each listing: **Featured Order** (your drag-and-drop order), **Alphabetical**, **Latest**, or **Oldest**. The default is **Alphabetical**.
+4. To show everyone the same thing, turn off **Members can change** under each one, so members can't change the sort.
 5. Click **Save Settings**.
 
-> **Tip:** To use your drag-and-drop order as the order members see, choose **Featured Order** as the default sort and disable the sort options. **Featured Order** only shows in the members' sort dropdown after you've saved a custom order.
+> **Tip:** To use your drag-and-drop order as the order members see, choose **Featured Order** as the default sort and turn off **Members can change**. **Featured Order** only shows in the members' sort dropdown after you've saved a custom order.
 
 ![The default sort and sort dropdown settings for Spaces and Courses](/images/community-hub/rearranging-spaces-&-courses/sort-settings.webp)
 

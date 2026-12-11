@@ -13,9 +13,9 @@ This guide will walk you through setting up and customizing social links on user
 
 ## Enable Profile Social Media Links (Pro)
 
-To enable social media links in your profile, go to the Portal Settings and select the **Features & Addons** section from the left sidebar. Then, locate the **Profile Social Media Links** section and click the **Settings** button.
+To enable social media links in your profile, go to **Settings** and select **Features and add-ons** in the settings sidebar. Then, find **Social links** in the **Profiles and phone app** card and click the **Configure** button.
 
-![The Profile Social Media Links option under Features & Addons](/images/community-hub/social-links-customization/profile-social-media-links-01.webp)
+![The Features and add-ons page with an arrow pointing at the Configure button for Social links](/images/community-hub/social-links-customization/profile-social-media-links-01.webp)
 
 ### Social Media Links Settings
 
