@@ -7,6 +7,64 @@ description: All notable changes to the FluentCommunity WordPress plugin, newest
 
 All notable changes to **FluentCommunity** are documented here, newest first.
 
+## FluentCommunity v2.18.0
+
+*Released on Dec 10, 2026*
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Email Templates in the Block Editor (Pro)
+• Email Design Tab With a Live Preview and a Custom Background
+• Editable Invitation, Course, Quiz and Certificate Emails (Pro)
+• Add-ons Can Make Their Own Emails Editable (Pro)
+• Layout Choice for the Digest's Top Posts
+• Push Notifications for New Space Posts
+• Helpful Votes on Course Reviews (Pro)
+• LearnDash Lesson Comments Migration
+• LearnDash Quiz Answers in Migrated Results (Pro)
+• Who Can Send Messages Option for Space Chats
+• FluentPlayer Media Links Play in the Feed
+• Warning When a Paid Space or Course Is Public
+• Reason for Each Failed Row in Bulk Import
+• Translation Context With _x() for Repeated Words
+```
+
+```markdown [🚀 Improvements]
+• Redesigned Settings Pages With a Grouped Sidebar
+• One Emails Settings Page With General, Emails and Design Tabs
+• Redesigned Chat Message Area and Chat List (Pro)
+• Portal Color Customizer With Preset Previews
+• Notification Popover Layout and Accessible Names
+• Search and Profile Comments Return Where You Left Them
+• Phone Layouts and Space Card Covers for Spaces and Courses
+• Member Names Reject Links and Overlong Text
+• Requires WordPress 6.5 or Newer
+```
+
+```markdown [🔒 Security]
+• Profile Privacy, Admin-Only Tools and Escaped Output Hardening
+```
+
+```markdown [🐞 Bug fixes]
+• Mentions Inside Code, Links, Emails and Indented Lists
+• Late Quiz Attempts and Regrading Overriding the Instructor (Pro)
+• LearnDash Quiz Result Counts and the Blank Answers Pane
+• Empty Course Sidebar on the Reviews Tab
+• Photos Posted Out of the Order They Were Picked
+• Phone Lightbox and the Invite Date Picker Cut Off
+• Ocean Blue Dark Scheme Showing White Buttons
+• Space Group Description Cleared by an Update That Omits It
+• Mention Emails and Digest Schedule in Email Settings
+• Comment Links Not Highlighting for Logged-Out Visitors
+• Space Groups Reloading on Every Revisit
+• Untranslated Copy Confirmation Messages
+• Null URL Notices in Link Previews
+• Private Certificate Verification Warning (Pro)
+```
+
+:::
+
 ## FluentCommunity v2.17.0
 
 *Released on Dec 4, 2026*
