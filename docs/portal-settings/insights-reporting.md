@@ -14,7 +14,7 @@ Insights replaces the old Reports screen. It is organized into seven pages, **Ov
 ## How to Open Insights
 
 1. Open your community portal and click **Settings** at the bottom of the left sidebar.
-2. In the **Portal Settings** sidebar, find the **Analytics** section.
+2. In the settings sidebar, find the **Analytics** section at the bottom.
 3. Click **Insights**.
 
 You can also open it from your WordPress admin: **FluentCommunity → Insights**.

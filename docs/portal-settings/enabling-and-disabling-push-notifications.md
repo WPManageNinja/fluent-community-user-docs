@@ -15,6 +15,10 @@ When you use the community, you can turn on push notifications to stay updated o
 
 
 
+## Push for New Posts in Your Spaces
+
+Push for new space posts is off until you turn it on. To get one when someone posts in your spaces, open your profile's **Notification settings**. In the **New Posts Notifications** card, switch **Notify me by** to **Push**. Then pick **None**, **Posts by space admins** or **All new posts** for each space (or use **Set all spaces**), and click **Save Changes**. You still need to allow notifications on your device, as described below.
+
 ## Apple iOS (iPhone & iPad)
 
 ### Using the Installed App (Home Screen PWA)
