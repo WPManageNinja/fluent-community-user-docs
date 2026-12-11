@@ -16,7 +16,7 @@ FluentCommunity can automatically enroll members and students into your **Spaces
 
 ## How to Turn On Access Automation
 
-Go to the **Settings** of FluentCommunity from the bottom-left corner and open **Access automation** under **Members and safety** in the settings sidebar. (Before version 2.18, this page was called **Access Management**.)
+Go to the **Settings** of FluentCommunity from the bottom-left corner and open **Access automation** under **Members and safety** in the settings sidebar.
 
 The **How it works** card sums up the feature in three steps: map a tag, tag a contact, and join a space. Turn on the switch in the top-right corner of the card. It changes from **Off** to **On**.
 

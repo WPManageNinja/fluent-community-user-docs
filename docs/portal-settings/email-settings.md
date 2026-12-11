@@ -39,7 +39,7 @@ These fields apply to every email FluentCommunity sends.
 | **Reply-to name** *(optional)* | The name used for the reply-to address. |
 | **Reply-to email** *(optional)* | Where replies go when a member answers an email. |
 
-> **⚠️ Important:** The **From email** must match your domain or SMTP setup. An address your mail server isn't allowed to send for gets your emails filtered into spam or rejected.
+> **Important:** The **From email** must match your domain or SMTP setup. An address your mail server isn't allowed to send for gets your emails filtered into spam or rejected.
 
 ### Default Email Preferences
 
@@ -53,11 +53,11 @@ This card sets what **new members** get by email. Each member can change these f
 | **Announcements** | Lets admins and moderators email a post to the whole space. |
 | **Weekly digest** | Sends a summary of top posts, the member's course and replies to their posts. It is only sent when there is something new. |
 
-**Mentions** and **Announcements** are now separate switches. Turning off announcements no longer stops mention emails.
+**Mentions** and **Announcements** are separate switches, so turning off announcements doesn't stop mention emails.
 
 Below the **Weekly digest** switch, **Send on** *(day)* **at** *(time)* sets when the digest goes out, in your site's time. The default is **Tuesday** at **09:00**. Sending starts around that time and works through your member list. The schedule is always shown, even when the digest is off by default, because members who turned the digest on for themselves still get it on this schedule.
 
-> **✨ Note:** The digest is the gentlest way to bring quiet members back. Members who never log in still get one email a week showing what they missed.
+> **Note:** The digest is the gentlest way to bring quiet members back. Members who never log in still get one email a week showing what they missed.
 
 ## Emails Tab
 
@@ -103,7 +103,7 @@ The footer supports double-brace **smart codes** that are filled in when the ema
 * `{{manage_email_notification_url|Manage your email preferences}}`: a link to the member's own email preferences. The text after the `|` is the link label, so you can change the wording without breaking the link.
 :::
 
-> **💡 Tip:** Add your business name and postal address to the footer. Most anti-spam rules expect a real address and a working way to manage emails in every bulk email.
+> **Tip:** Add your business name and postal address to the footer. Most anti-spam rules expect a real address and a working way to manage emails in every bulk email.
 
 ### Preview and Send a Test
 

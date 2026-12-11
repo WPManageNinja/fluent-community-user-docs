@@ -182,8 +182,6 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Portal**: The community frontend — the pages and interface that members interact with. Configured from **Settings** in the admin dashboard.
 
-**Portal Settings**: The name of the **Settings** area before version 2.18. See **Settings**.
-
 **Post**: The primary content unit within a Space. Members create Posts to start discussions, share updates, or ask questions. Supports rich text, images, and file attachments.
 
 **Private (Space)**: An access level where the Space appears in the directory but only members can see its content. Non-members see the Lock Screen. See also: [Space Settings & Privacy](/space-settings-&-privacy).
@@ -211,7 +209,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Self-Paced**: A Course enrollment mode where students progress through lessons at their own speed with no time restrictions.
 
-**Settings**: The admin section for community-wide settings (called **Portal Settings** before version 2.18). Its sidebar is grouped into **Community** (General, Branding, Navigation, Topics), **Members and safety** (Team and roles, Privacy, Moderation, Access automation), **Notifications** (Emails), **Add-ons** (Features and add-ons, Webhooks, AI agents (MCP)) and **Advanced** (Tools, Migrations).
+**Settings**: The admin section for community-wide settings. Its sidebar is grouped into **Community** (General, Branding, Navigation, Topics), **Members and safety** (Team and roles, Privacy, Moderation, Access automation), **Notifications** (Emails), **Add-ons** (Features and add-ons, Webhooks, AI agents (MCP)) and **Advanced** (Tools, Migrations).
 
 **Setup Wizard**: A guided onboarding flow that configures your community name, template, and initial settings during the first install. See also: [The Setup Wizard](/the-setup-wizard).
 

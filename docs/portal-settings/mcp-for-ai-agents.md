@@ -31,7 +31,7 @@ You need:
 ## Step 1: Enable MCP
 
 1. In your WordPress admin, open **FluentCommunity** and go to **Settings**.
-2. Click **AI agents (MCP)** under **Add-ons** in the settings sidebar. (Before version 2.18, this page was called **MCP for AI Agents**.)
+2. Click **AI agents (MCP)** under **Add-ons** in the settings sidebar.
 3. In the **MCP server** card, switch on **Let AI apps connect**. The badge in the top-right corner changes from **Disabled**.
 
 Everything for MCP lives on this page: the switch, the tool count, the endpoint URL, and the connection snippets.

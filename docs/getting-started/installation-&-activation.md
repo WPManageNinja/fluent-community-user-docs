@@ -11,7 +11,7 @@ Let's get the plugin installed on your WordPress site so you can start building 
 
 ## Requirements
 
-* **WordPress 6.5 or newer.** Since version 2.18.0, FluentCommunity no longer supports older WordPress versions.
+* **WordPress 6.5 or newer.**
 * **PHP 7.4 or newer.**
 
 ## Step 1: Installing the Plugin
@@ -33,7 +33,7 @@ You can install FluentCommunity directly from your WordPress dashboard or by upl
 If you have purchased FluentCommunity Pro, you will receive a `.zip` file from your [WPmanageninja Account](https://wpmanageninja.com/account/) dashboard.
 
 ::: info Pro needs the free plugin
-FluentCommunity Pro is an add-on to the free FluentCommunity plugin. Install and activate the free plugin (Option A) too, and keep both plugins on the same version. From 2.18.0, each plugin needs the other to be at least 2.18.0, so update the free and Pro plugins together.
+FluentCommunity Pro is an add-on to the free FluentCommunity plugin. Install and activate the free plugin (Option A) too, and keep both plugins on the same version. Each plugin needs the other to be on a matching version, so always update the free and Pro plugins together.
 :::
 
 1.  From your WordPress dashboard, navigate to **Plugins → Add New**.

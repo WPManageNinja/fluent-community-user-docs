@@ -49,7 +49,7 @@ Choose **Community page** to use FluentCommunity's own login page, or **Your own
 
 ![The Sign-in and signup card with Your own page selected and the login page URL field](/images/portal-settings/portal-access-settings/sign-in-your-own-page.webp)
 
-> **✨ Note:**
+> **Note:**
 > The **Edit the form** button appears only while **Community page** is selected. It opens the designer described in [Customizing the Login/Signup Form](/customizing-the-login-signup-form).
 
 ### Login URL and Signup URL

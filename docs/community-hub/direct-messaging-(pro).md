@@ -66,14 +66,14 @@ Within a conversation, click the **Details (i)** icon or the member's name in th
 
 ### Managing Messages (Reply & Delete)
 
-On desktop, hover over a message to show its quick actions: reactions, reply, and more options. On a phone, long-press the message to open the same menu, or double-tap it to send a ❤️.
+On desktop, hover over a message to show its quick actions: reactions, reply, and more options. On a phone, long-press the message to open the same menu, or double-tap it to send a heart.
 
  * **Reply:** Click the **Reply** option (curved arrow icon) to quote a specific message. This helps maintain context in the conversation, especially when responding to older messages or multiple questions.
  * **Delete:** Click the **Delete** option (trash can icon) to permanently remove your sent message from the conversation thread.
 
 ![Reply](/images/community-hub/direct-message/reply-5.webp)
 
-> **⚠️ Important:**
+> **Important:**
 > Blocking or deleting a conversation affects your private chat experience. Use these options when you need to maintain privacy or safety in your community.
 
-> **✨ Note:** Administrators can also configure **Messaging Settings** (under **Settings → Features and add-ons**), such as who can start a one-to-one conversation (**Any Community Members** or **Only Moderator and Admins**) and, when any member can, a minimum number of **Points** before a member can initiate a new message thread.
+> **Note:** Administrators can also configure **Messaging Settings** (under **Settings → Features and add-ons**), such as who can start a one-to-one conversation (**Any Community Members** or **Only Moderator and Admins**) and, when any member can, a minimum number of **Points** before a member can initiate a new message thread.

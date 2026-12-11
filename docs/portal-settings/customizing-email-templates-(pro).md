@@ -69,7 +69,7 @@ How much you can move depends on the email:
 
 ![The Weekly digest open in the block editor, with the Greeting, Top in your spaces, Continue your course and For you parts each labelled Move or hide](/images/portal-settings/customizing-email-templates-(pro)/weekly-digest-editor-parts.webp)
 
-> **✨ Note:** When you're the only reader with nothing new, a part shows "Nothing to show for you right now". Each member sees that part when it has content for them.
+> **Note:** When you're the only reader with nothing new, a part shows "Nothing to show for you right now". Each member sees that part when it has content for them.
 
 ## Pick How the Digest Shows Top Posts
 
@@ -103,7 +103,7 @@ Every editable email supports `{{reader.first_name}}`, `{{reader.name}}` and `{{
 | **Certificate issued** | Greeting, message, view button | `{{course.title}}`, `{{certificate.title}}` |
 :::
 
-> **✨ Note:** For the course unlock emails, a subject a course author set on a section or lesson (see [Lesson Drip & Unlock Emails](/lesson-drip-and-unlock-emails)) still wins over the template's subject.
+> **Note:** For the course unlock emails, a subject a course author set on a section or lesson (see [Lesson Drip & Unlock Emails](/lesson-drip-and-unlock-emails)) still wins over the template's subject.
 
 **Space join request**, **New post by someone you follow** and other emails listed without an **Edit** button can be previewed but not edited yet.
 

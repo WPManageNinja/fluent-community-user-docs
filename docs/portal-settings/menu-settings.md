@@ -9,7 +9,7 @@ FluentCommunity lets you customize your menus, so you can organize the header, t
 
 ## Open the Navigation Page
 
-Go to **Settings** and select **Navigation** under **Community** in the settings sidebar. The page has two tabs: **Menus**, covered here, and **Space groups**, covered in [Space Groups](/space-groups). Before version 2.18, this page was called **Menu Settings**.
+Go to **Settings** and select **Navigation** under **Community** in the settings sidebar. The page has two tabs: **Menus**, covered here, and **Space groups**, covered in [Space Groups](/space-groups).
 
 ![The Navigation page in Settings with the Menus tab open](/images/portal-settings/menu-settings/Menu-Settings-1-scaled.webp)
 

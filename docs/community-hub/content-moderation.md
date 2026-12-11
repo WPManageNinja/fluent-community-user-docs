@@ -34,7 +34,7 @@ When this feature is enabled, members will see a "Report" option in the three-do
 As a moderator or administrator, you have a centralized dashboard to view and act upon all reported content.
 
 1.  From your WordPress dashboard, navigate to **FluentCommunity → Settings**.
-2.  Click **Moderation** under **Members and safety** in the settings sidebar. (Before version 2.18, this page was called **Content Moderation**.)
+2.  Click **Moderation** under **Members and safety** in the settings sidebar.
 3.  The **Moderation** page lists all reported content. Use the status tabs at the top to filter: **Pending**, **Flagged**, **Dismissed**, and **Unpublished**.
 
 If moderation is off, the page shows **Content Moderation is disabled** with an **Enable Content Moderation** button.

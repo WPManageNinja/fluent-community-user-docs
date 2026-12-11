@@ -27,7 +27,7 @@ Open the course you want to monetize, go to its **Edit** option, and set its **P
 
 ![Course privacy set to Private with the Lock Screen option](/images/monetization/monetizing-your-courses/Lock-Screen--scaled.webp)
 
-> **⚠️ Important:** Keep a paid course **Private**. Anyone can enroll in a public course for free, even if it has a paywall. If you add a FluentCart paywall to a public course, the **Paywalls** tab warns you: *"Anyone can enroll in a public course for free, even with a paywall. To sell access, set it to Private."* Course admins are also warned when a paywall's only product is a draft or has been deleted.
+> **Important:** Keep a paid course **Private**. Anyone can enroll in a public course for free, even if it has a paywall. If you add a FluentCart paywall to a public course, the **Paywalls** tab warns you: *"Anyone can enroll in a public course for free, even with a paywall. To sell access, set it to Private."* Course admins are also warned when a paywall's only product is a draft or has been deleted.
 
 ### Enable the Lock Screen
 
@@ -37,7 +37,7 @@ Design what non-students will see and add a **Call to Action (CTA)** button. For
 
 ## Step 2: Add a Payment Option with Fluent Forms
 
-> **✨ Note:**
+> **Note:**
 > You'll need **Fluent Forms Pro** to complete these steps.
 
 ### Create a Payment Form
@@ -46,7 +46,7 @@ In Fluent Forms, create a new payment form with the fields you need plus a [**Pa
 
 ### Configure the FluentCommunity Integration Feed
 
-> **✨ Note:**
+> **Note:**
 > To use the FluentCommunity Integration Feed, first [activate the FluentCommunity module](/connecting-with-fluent-forms) in Fluent Forms.
 
 Open the form's **Settings & Integration** tab, choose **Configure Integration** from the left sidebar, click **Add New Integration**, and select **FluentCommunity Integration**.
@@ -85,7 +85,7 @@ In the form's **Settings & Integration** section, select **Landing Page** from t
 
 ![Fluent Forms landing page settings with the URL to share](/images/monetization/monetizing-your-courses/Form-5-scaled.webp)
 
-> **✨ Note:**
+> **Note:**
 > You can also monetize a course with a WooCommerce product and use a FluentCRM automation funnel to enroll students automatically after payment.
 
 ## Step 4: Link the Form to the Lock Screen

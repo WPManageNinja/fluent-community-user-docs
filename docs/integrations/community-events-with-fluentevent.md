@@ -135,7 +135,7 @@ Turn on **Show how many guests are going** to show the count next to the RSVP bu
 
 ### Reusable Venues
 
-From FluentEvent 1.4.0, you save a venue once and reuse it for every in-person or hybrid event, instead of retyping the address each time.
+Save a venue once and reuse it for every in-person or hybrid event, instead of retyping the address each time.
 
 * **The Venues page:** In the FluentEvent admin, **Venues** lists every saved venue with its full address. Use **Search venues** to find one, or **Add Venue** to save a new one with its **Venue Name**, **Address**, **City**, **ZIP Code**, **Country** and **Map Link**.
 * **Saved Venue:** On the event form, in the admin or in the portal, choose **Saved Venue** and pick one from the list. The form shows the venue's address and map link, so you can check it's the right place before you save.

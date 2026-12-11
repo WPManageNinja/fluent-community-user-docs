@@ -60,15 +60,15 @@ You can change this setting in two places:
 
 Only site admins and that space's admins can change it. Members see **Chat Settings** in the menu only if they're allowed to edit it.
 
-> **💡 Tip:** An announcement-only chat works well for a course cohort or an event space: the hosts post updates, and members react without the thread turning into a long discussion.
+> **Tip:** An announcement-only chat works well for a course cohort or an event space: the hosts post updates, and members react without the thread turning into a long discussion.
 
 ## What the Chat Looks Like
 
-In 2.18, the chat was redesigned to work like the messaging apps on your phone:
+The chat works like the messaging apps on your phone:
 
 * **Message bubbles:** Your own messages sit on the right in your portal's theme colour, with the time and a tick inside the bubble.
 * **Albums:** Several photos sent together show as one album, with the caption under it. A message that's only an emoji shows larger.
-* **Message actions:** On desktop, hover over a message to react, reply, or open more options. On a phone, long-press the message for the same menu, or double-tap it to send a ❤️.
-* **New messages while you scroll:** Reading older messages no longer pulls you down when someone posts. A button at the bottom shows how many new messages are waiting and takes you back to the newest one.
+* **Message actions:** On desktop, hover over a message to react, reply, or open more options. On a phone, long-press the message for the same menu, or double-tap it to send a heart.
+* **New messages while you scroll:** Reading older messages doesn't pull you down when someone posts. A button at the bottom shows how many new messages are waiting and takes you back to the newest one.
 * **One chat list:** All your chats are in one list, newest first. Chips at the top filter it to **All**, **Unread**, **Personal**, **Spaces** or **Groups**, each with its unread count. Unread chats are shown in bold with a dot, and each row shows who sent the last message.
 * **Phones:** The chat opens full screen.

@@ -105,7 +105,7 @@ Register the route itself with the `fluent_com_portal_admin_routes` filter, whic
 
 ## Make Add-on Emails Editable (Pro)
 
-Since 2.18, an add-on can list its own emails on the **Settings → Emails** page, give them a preview, and (with FluentCommunity Pro) let admins edit them in the block editor, the same way as the built-in emails. See [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)) for what admins see.
+An add-on can list its own emails on the **Settings → Emails** page, give them a preview, and (with FluentCommunity Pro) let admins edit them in the block editor, the same way as the built-in emails. See [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)) for what admins see.
 
 ### Build the Email on `BaseEmail`
 

@@ -18,7 +18,7 @@ Manager roles require the [FluentCommunity Pro version](/installation-&-activati
 
 ## Manager Roles and Permissions
 
-Open **FluentCommunity > Settings**, then click **Team and roles** under **Members and safety** in the settings sidebar. (Before version 2.18, this page was called **Managers**.) The page lists your team members with their roles, and a **What each role can do** card sums up the four roles. These roles apply across the whole community, not to one Space:
+Open **FluentCommunity > Settings**, then click **Team and roles** under **Members and safety** in the settings sidebar. The page lists your team members with their roles, and a **What each role can do** card sums up the four roles. These roles apply across the whole community, not to one Space:
 
 * **Community Admin (All Access):** Full access to manage the community, its Spaces and settings, members, and content. Selecting it includes all the other roles.
 * **Space Moderator:** Monitors interactions and content across Spaces, with the ability to edit or delete inappropriate posts and comments.

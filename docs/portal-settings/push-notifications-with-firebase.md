@@ -110,12 +110,12 @@ You only need the values **inside the curly brackets** `{ }` — not the surroun
 
 ```js
 const firebaseConfig = {
-  apiKey: "AIzaSyCggvuWBMZ9Qs6H3iMswdyvddPpNxrJ_J0",
-  authDomain: "fcommunity-e2bd9.firebaseapp.com",
-  projectId: "fcommunity-e2bd9",
-  storageBucket: "fcommunity-e2bd9.firebasestorage.app",
-  messagingSenderId: "778673779588",
-  appId: "1:778673779588:web:4781f9707ab69e59ee23d1"
+  apiKey: "YOUR_API_KEY",
+  authDomain: "your-project-id.firebaseapp.com",
+  projectId: "your-project-id",
+  storageBucket: "your-project-id.firebasestorage.app",
+  messagingSenderId: "YOUR_SENDER_ID",
+  appId: "YOUR_APP_ID"
 };
 ```
 
@@ -123,12 +123,12 @@ const firebaseConfig = {
 
 ```json
 {
-  "apiKey": "AIzaSyCggvuWBMZ9Qs6H3iMswdyvddPpNxrJ_J0",
-  "authDomain": "fcommunity-e2bd9.firebaseapp.com",
-  "projectId": "fcommunity-e2bd9",
-  "storageBucket": "fcommunity-e2bd9.firebasestorage.app",
-  "messagingSenderId": "778673779588",
-  "appId": "1:778673779588:web:4781f9707ab69e59ee23d1"
+  "apiKey": "YOUR_API_KEY",
+  "authDomain": "your-project-id.firebaseapp.com",
+  "projectId": "your-project-id",
+  "storageBucket": "your-project-id.firebasestorage.app",
+  "messagingSenderId": "YOUR_SENDER_ID",
+  "appId": "YOUR_APP_ID"
 }
 ```
 

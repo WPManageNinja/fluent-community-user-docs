@@ -19,7 +19,7 @@ This guide walks you through setting up and using Incoming Webhooks in FluentCom
 
 To access the webhook settings, log in to your WordPress Dashboard and navigate to the **FluentCommunity portal** from the sidebar.
 
-Then, click the **Settings** button on the bottom left. Next, select **Webhooks** under **Add-ons** in the settings sidebar. (Before version 2.18, this page was called **Incoming Webhook**.) Only users who can create WordPress users see it.
+Then, click the **Settings** button on the bottom left. Next, select **Webhooks** under **Add-ons** in the settings sidebar. Only users who can create WordPress users see it.
 
 Once you're there, you'll be ready to create and manage your webhooks. If you have none yet, the page shows **No webhooks yet** with a **Create a webhook** button.
 

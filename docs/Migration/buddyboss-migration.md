@@ -41,7 +41,7 @@ Create a **complete backup** of your WordPress files and database before running
 
 ### Step 1: Open the Migration Tool
 
-Go to your FluentCommunity portal on the front end. Click **Settings** at the bottom of the left sidebar. In the settings sidebar, click **Advanced** to expand it, then select **Migrations**. (Before version 2.18, this item was called **Manage Migrations**.) This menu item appears only while BuddyBoss is active, and only for WordPress administrators. You will see the **Migrate Data from other plugins** section with the **BuddyBoss** card. Click on it to begin.
+Go to your FluentCommunity portal on the front end. Click **Settings** at the bottom of the left sidebar. In the settings sidebar, click **Advanced** to expand it, then select **Migrations**. This menu item appears only while BuddyBoss is active, and only for WordPress administrators. You will see the **Migrate Data from other plugins** section with the **BuddyBoss** card. Click on it to begin.
 
 ![FluentCommunity BuddyBoss Migration - Open migration tool](/images/migration/buddyboss/buddyboss-migration-1.webp)
 
