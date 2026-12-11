@@ -37,7 +37,7 @@ Browse and manage your community members in the member directory. Learn more abo
 
 ### 3. Space Groups
 
-Organize your spaces into groups in the portal sidebar. Only site admins see this card. Learn more about [Space Groups](/space-groups).
+Organize your spaces into groups in the portal sidebar. The card opens the **Space groups** tab of **Settings → Navigation**. Only site admins see this card. Learn more about [Space Groups](/space-groups).
 
 ### 4. Manage Courses
 
@@ -45,7 +45,15 @@ If you plan to use FluentCommunity's built-in Learning Management System (LMS), 
 
 ### 5. Settings
 
-Open the portal settings: general settings, customization, and **Features & Addons**, where you enable or disable modules (like [Gamification](/configuring-the-points-system) or [Courses](/creating-your-first-course)). Only site admins see this card. Explore [Layout & Appearance](/layout-&-appearance) for customization options.
+Open the community **Settings**. Its sidebar is grouped by what you came to do:
+
+- **Community:** [General](/general-settings), **Branding**, [Navigation](/menu-settings) and **Topics**.
+- **Members and safety:** [Team and roles](/assigning-managers), [Privacy](/privacy-settings), [Moderation](/content-moderation) and [Access automation](/managing-access-with-fluentcrm-tags).
+- **Notifications:** **Emails**.
+- **Add-ons:** **Features and add-ons**, where you turn features on or off (like [Leaderboards](/configuring-the-points-system) or [Courses](/creating-your-first-course)), [Webhooks](/incoming-webhook) and [AI agents (MCP)](/mcp-for-ai-agents).
+- **Advanced:** **Tools** (such as the [sitemap](/sitemaps-&-seo)) and **Migrations**. Click **Advanced** to expand it.
+
+Course and analytics pages (**Manage Courses**, **Reviews**, **Certificates** and **Insights**) follow below. Only site admins see this card. Explore [Layout & Appearance](/layout-&-appearance) for customization options.
 
 ### 6. Documentation
 
