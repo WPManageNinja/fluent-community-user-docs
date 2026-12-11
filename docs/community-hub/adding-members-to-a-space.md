@@ -94,3 +94,13 @@ If you use [FluentCRM](/managing-access-with-fluentcrm-tags), you can automatica
 4. Click **Add Members**. All contacts with the tag are added with the **Member** role.
 
 ![Adding members by FluentCRM tag](/images/community-hub/adding-members-to-a-space/add-member-7-scaled.webp)
+
+## Check the Import Summary
+
+When a bulk, CSV or CRM Tag import finishes, the panel shows an **Import Summary** with the **Total Records**, how many were **Added** (or **Enrolled** for a course), and how many were **Skipped** or **Failed**.
+
+If any rows failed, a note explains why a row can fail:
+
+> A row fails when the email is not valid, has no community profile, or belongs to an inactive member. Only a site admin can add people who have not joined the community.
+
+If you asked FluentCommunity to create WordPress accounts but your role isn't allowed to create users, the summary also says **New user accounts were not created, because you do not have permission to create users.** Ask a site administrator to run the import, or to create those accounts first.

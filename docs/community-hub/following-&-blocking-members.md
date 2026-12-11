@@ -21,11 +21,11 @@ The module is disabled by default, so you'll activate and configure it first.
 
 ### Step 1: Open the Follower Module Settings
 
-1.  From your WordPress dashboard, go to **FluentCommunity → Settings** and click **Features & Addons** in the Portal Settings sidebar.
-2.  Find the **Follower Module** in the list of Advanced Features.
-3.  Click the **Settings** button next to it.
+1.  From your WordPress dashboard, go to **FluentCommunity → Settings** and click **Features and add-ons** in the settings sidebar.
+2.  Find **Followers** in the **Engagement** card. It shows **On** or **Off**.
+3.  Click the **Configure** button next to it.
 
-![The Features & Addons tab with the Follower Module settings button](/images/community-hub/following-and-blocking-members/follow-module-1-scaled.webp)
+![The Features and add-ons page with an arrow pointing at the Configure button for Followers](/images/community-hub/following-and-blocking-members/follow-module-1-scaled.webp)
 
 ### Step 2: Configure and Save
 
