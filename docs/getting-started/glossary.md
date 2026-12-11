@@ -21,7 +21,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Activity Feed**: A chronological stream of community events — new posts, comments, reactions, and member joins. Displayed on the Global Feed and within individual Spaces.
 
-**Add-ons**: Optional feature modules that extend FluentCommunity beyond its core set. Enabled or disabled individually from **Settings → Features & Addons** in the portal settings.
+**Add-ons**: Optional feature modules that extend FluentCommunity beyond its core set. Turned on or off individually from **Settings → Features and add-ons**, where each one shows **On** or **Off** and has a **Configure** button.
 
 **Admin Dashboard**: The command center for managing your community. Accessible from **FluentCommunity** in the WordPress admin menu. Contains links to Insights, Members, Space Groups, Manage Courses, Settings and Documentation. See also: [Admin Dashboard](/admin-dashboard).
 
@@ -46,7 +46,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Comment**: A response to a Post or another Comment within a Space. Supports mentions, reactions, and nested replies.
 
-**Community Name**: The public-facing name of your portal. Set during the Setup Wizard and editable in **Portal Settings**.
+**Community Name**: The public-facing name of your portal. Set during the Setup Wizard and editable as **Community name** in **Settings → General**.
 
 **Community Slug**: The URL path for your community portal (e.g., `yourdomain.com/portal`). Set in the Setup Wizard and changed with the **Change Community URL** link on the FluentCommunity [Admin Dashboard](/admin-dashboard).
 
@@ -68,7 +68,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 ## D
 
-**Dark Mode**: A display preference that switches the community interface to a dark color scheme. Members pick **Light**, **Dark** or **System** from the color theme icon in the header. The icon appears when an admin turns on **Enable Dark Mode** in **Settings → Customizations**.
+**Dark Mode**: A display preference that switches the community interface to a dark color scheme. Members pick **Light**, **Dark** or **System** from the color theme icon in the header. The icon appears when an admin turns on **Dark mode** in **Settings → Branding**.
 
 **Default Post Sort By**: A Space-level setting that controls how Posts are ordered for all members when they first load the Space. It overrides the portal-wide default set in [Feed Sorting](/feed-sorting), whose options are *New Activity*, *Latest*, *Oldest*, *Popular*, *Likes*, *Alphabetical*, and *Unanswered*.
 
@@ -83,7 +83,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Email Digest**: A periodic email summary of community activity sent to members based on their notification preferences.
 
-**Email Notifications**: Alerts delivered to a member's email address for community events such as comments, replies, and announcements. Managed in **Settings → Email Settings**. See also: [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)).
+**Email Notifications**: Alerts delivered to a member's email address for community events such as comments, replies, and announcements. Managed in **Settings → Emails**. See also: [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)).
 
 **Enrollment**: The act of a student gaining access to a Course. Who can enroll is set by the course **Privacy** (*Public*, *Private* or *Secret*). Selling access uses a paywall (FluentCart) or an integration such as Paymattic *(Pro)*. See also: [Course Layouts & Enrollment](/course-layouts-&-enrollment).
 
@@ -180,9 +180,9 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Points System** *(Pro)*: A configurable system that awards numerical Points to members for actions like posting, commenting, and completing courses. Foundation for Levels and Leaderboards. See also: [Configuring the Points System](/configuring-the-points-system).
 
-**Portal**: The community frontend — the pages and interface that members interact with. Configured via **Portal Settings** in the admin dashboard.
+**Portal**: The community frontend — the pages and interface that members interact with. Configured from **Settings** in the admin dashboard.
 
-**Portal Settings**: The admin section for configuring community-wide settings, such as general settings, customizations, email settings, features and add-ons, menus and moderation.
+**Portal Settings**: The name of the **Settings** area before version 2.18. See **Settings**.
 
 **Post**: The primary content unit within a Space. Members create Posts to start discussions, share updates, or ask questions. Supports rich text, images, and file attachments.
 
@@ -211,13 +211,15 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 **Self-Paced**: A Course enrollment mode where students progress through lessons at their own speed with no time restrictions.
 
+**Settings**: The admin section for community-wide settings (called **Portal Settings** before version 2.18). Its sidebar is grouped into **Community** (General, Branding, Navigation, Topics), **Members and safety** (Team and roles, Privacy, Moderation, Access automation), **Notifications** (Emails), **Add-ons** (Features and add-ons, Webhooks, AI agents (MCP)) and **Advanced** (Tools, Migrations).
+
 **Setup Wizard**: A guided onboarding flow that configures your community name, template, and initial settings during the first install. See also: [The Setup Wizard](/the-setup-wizard).
 
 **Site Admin**: A WordPress Administrator with full access to all FluentCommunity settings and every Space. Equivalent to the WordPress admin role.
 
 **Space**: The core organizational unit of FluentCommunity — a dedicated area for a specific topic, group, or course. Similar to a forum category, Facebook Group, or Slack channel. See also: [Creating a New Space](/creating-a-new-space).
 
-**Space Group**: A labeled folder in the left sidebar used to organize related Spaces. Mainly navigational, but a group's **Show Spaces Even if the User is not a Member of any Space** setting affects whether its Spaces are visible to non-members. See [Space Groups](/space-groups).
+**Space Group**: A labeled folder in the left sidebar used to organize related Spaces. Mainly navigational, but a group's **Sidebar visibility** setting decides which of its Spaces members see in the sidebar. Managed from the **Space groups** tab of **Settings → Navigation**. See [Space Groups](/space-groups).
 
 **Space Page** *(Pro)*: A static page that lives inside a Space — a rules page, an FAQ, a current offers page — written in the block editor and optionally shown as a tab in the Space's navigation. Managed from **Space Settings → Pages**. See [Space Pages (Pro)](/space-pages-(pro)).
 
@@ -240,7 +242,7 @@ Terms marked **(Pro)** require the FluentCommunity Pro plan.
 
 ## W
 
-**Webhook**: An HTTP endpoint used to pass data between systems. FluentCommunity's **Incoming Webhook** gives you a URL that external services can send data to, automatically adding users to Spaces or Courses. See also: [Incoming Webhook](/incoming-webhook).
+**Webhook**: An HTTP endpoint used to pass data between systems. FluentCommunity's incoming webhooks (**Settings → Webhooks**) give you a URL that external services can send data to, automatically adding users to Spaces or Courses. See also: [Incoming Webhook](/incoming-webhook).
 
 **Welcome Banner**: A banner shown on the global feed to logged-in and/or logged-out visitors, with image or video media, a title, description, and call-to-action buttons. Optionally dismissible. See [Welcome Banner](/welcome-banner).
 

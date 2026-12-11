@@ -64,5 +64,5 @@ You will be redirected to the main FluentCommunity Admin Dashboard. This is your
 From here, you can start exploring:
 
 * Create your first Space to organize discussions.
-* Explore Portal Settings to further customize your community's appearance.
+* Explore **Settings** (especially **Branding** and **Navigation**) to further customize your community's appearance.
 * Start inviting your members.

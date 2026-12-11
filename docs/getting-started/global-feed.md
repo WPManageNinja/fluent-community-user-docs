@@ -20,7 +20,7 @@ Let's explore the key areas of this page:
     * **Main Navigation:** Quickly jump to the different parts of your community, such as **Feed**, **Spaces**, **Courses**, **Members**, and **Leaderboard** *(Pro)*. The items shown depend on the features you have turned on and on your menu settings.
     * **Action Icons (Right Side):**
         * **Search:** Click the **Search...** box (or press **Ctrl+K** / **⌘K**) to search the entire community. See [Global Search & Command Palette](/global-search).
-        * **Color Theme:** Click the sun/moon icon and choose **Light**, **Dark** or **System** to change the community's appearance. This icon appears when the admin turns on **Enable Dark Mode** in **Settings → Customizations**.
+        * **Color Theme:** Click the sun/moon icon and choose **Light**, **Dark** or **System** to change the community's appearance. This icon appears when the admin turns on **Dark mode** in the **Appearance** card of **Settings → Branding**.
         * **Notifications:** The bell icon lights up when you have new notifications (like replies, follows, or invites).
         * **Messages:** The chat bubble icon takes you to your private messages. It appears only when the FluentCommunity Chat add-on *(Pro)* is installed.
         * **Profile Menu:** Click your own profile avatar in the top-right corner to access your profile, account settings, or log out.

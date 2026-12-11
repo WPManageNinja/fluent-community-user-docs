@@ -118,7 +118,7 @@ Each Space has three roles:
 - **Moderator**: Can edit and delete posts and comments within the Space.
 - **Member**: Standard community member.
 
-With FluentCommunity Pro you can also add **Managers** in **Settings → Managers**, with community-wide roles: **Community Admin (All Access)**, **Space Moderator**, **Course Admin** and **Course Creator**. WordPress administrators always have full access.
+With FluentCommunity Pro you can also add **Managers** in **Settings → Team and roles**, with community-wide roles: **Community Admin (All Access)**, **Space Moderator**, **Course Admin** and **Course Creator**. WordPress administrators always have full access.
 
 **How do I change a member's role?**
 
@@ -130,7 +130,7 @@ Yes. To remove someone from one Space, open the Space's **Members** list, click 
 
 **Can members message each other privately?**
 
-Yes, with FluentCommunity Pro. An admin installs the **FluentCommunity Chat** add-on from **Settings → Features & Addons**. See [Direct Messaging (Pro)](/direct-messaging-(pro)).
+Yes, with FluentCommunity Pro. An admin installs the **FluentCommunity Chat** add-on from the **Fluent plugins** card in **Settings → Features and add-ons**. See [Direct Messaging (Pro)](/direct-messaging-(pro)).
 
 
 ## Gamification
@@ -194,7 +194,7 @@ FluentCommunity supports in-app notifications, email notifications, and push not
 
 **How do I customize email notification templates?**
 
-Go to **Portal Settings → Email Settings**. There you can set the sender details, footer, header logo and default notifications. Removing the **powered by FluentCommunity** line needs FluentCommunity Pro. See [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)).
+Go to **Settings → Emails**. The **General** tab holds the sender details and the default email preferences, and the **Design** tab holds the logo and footer. Removing the **powered by FluentCommunity** line needs FluentCommunity Pro. See [Customizing Email Templates (Pro)](/customizing-email-templates-(pro)).
 
 
 ## Integrations
@@ -209,7 +209,7 @@ FluentCommunity's native payment integrations are FluentCart and Paymattic. For 
 
 **Can I use webhooks to connect FluentCommunity to external tools?**
 
-Yes. FluentCommunity provides an **Incoming Webhook**: you generate a webhook URL and external systems (CRMs, email tools, automation platforms, etc.) send data to it to add users to Spaces or Courses in real time. See [Incoming Webhook](/incoming-webhook).
+Yes. FluentCommunity provides incoming webhooks under **Settings → Webhooks**: you generate a webhook URL and external systems (CRMs, email tools, automation platforms, etc.) send data to it to add users to Spaces or Courses in real time. See [Incoming Webhook](/incoming-webhook).
 
 
 ## Migration
