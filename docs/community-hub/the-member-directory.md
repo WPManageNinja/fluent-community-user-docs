@@ -42,23 +42,23 @@ Click the arrow button next to the dropdown to flip between ascending and descen
 
 ## Directory Privacy Settings
 
-As an administrator, you control who can view the Member Directory and related member pages. Open the FluentCommunity **Settings** tab in the bottom-left corner of the dashboard, click **Privacy Settings**, adjust the option below, then click **Save Settings**.
+As an administrator, you control who can view the Member Directory and related member pages. Go to **Settings**, click **Privacy** under **Members and safety**, adjust the option below in the **Who can see what** card, then click **Save Settings**.
 
-![Privacy Settings in Portal Settings](/images/community-hub/member-directory/member-privacy-settings-2.webp)
+![The Who can see what card on the Privacy page with an arrow pointing at the Members page option](/images/community-hub/member-directory/member-privacy-settings-2.webp)
 
 ### Who Can View the Member Directory
 
-**Who can view all members page?** controls access to the Member Directory itself:
+**Members page** controls access to the Member Directory itself:
 
 * **Everybody**: Anyone can browse the full members list.
-* **Only logged-in members**: Only signed-in users can view the directory (recommended for private communities).
-* **Only Admin/Moderators**: Only staff can access the directory; members cannot browse all members publicly.
+* **Logged-in members**: Only signed-in users can view the directory (recommended for private communities).
+* **Admins and moderators**: Only staff can access the directory; members cannot browse all members publicly.
 
 ### Related Profile & Community Visibility
 
-The same Privacy Settings tab also controls who can view member profile pages, leaderboard top members, and the membership spaces listed on a profile — plus what account details members may change themselves. For the full reference, see [Privacy Settings](/privacy-settings).
+The same Privacy page also controls who can view member profile pages, leaderboard top members, and the membership spaces listed on a profile — plus what account details members may change themselves. For the full reference, see [Privacy Settings](/privacy-settings).
 
-> **Use Case:** For a private membership community, set **Who can view all members page?** to **Only logged-in members** so the directory is visible to members only, not public visitors.
+> **Use Case:** For a private membership community, set **Members page** to **Logged-in members** so the directory is visible to members only, not public visitors.
 
 ## Best Practices
 

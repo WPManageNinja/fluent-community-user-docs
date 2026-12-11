@@ -35,10 +35,10 @@ Animated GIFs are a great way to add humor and motion to your community discussi
 
 As an administrator, you must activate these modules from the backend settings before members can use them.
 
-* **Access Features & Addons:** Navigate to **Portal Settings** and select the **Features & Addons** tab from the left sidebar.
-* **Enable Emoji Module:** Locate the **Emoji Module** and click the **Settings** button. Check **Enable Emoji** and click **Save**. The Emoji Module is on by default once Pro is active.
+* **Open Features and add-ons:** Navigate to **Settings** and select **Features and add-ons** in the settings sidebar. **Emoji** and **GIFs** are in the **Engagement** card, each showing **On** or **Off**.
+* **Turn on Emoji:** Find **Emoji** and click its **Configure** button. In the **Emoji Settings** popup, check **Enable Emoji** and click **Save**. Emoji is on by default once Pro is active.
 
-* **Configure Giphy Module:** Locate the **Giphy Module** and click its **Settings** button. Check **Enable Giphy Module**, enter your **[Giphy API Key](https://developers.giphy.com/)** in the field that appears, and click **Save**. The key is required when Giphy is enabled.
+* **Set up GIFs:** Find **GIFs** and click its **Configure** button. In the **Giphy Module Settings** popup, check **Enable Giphy Module**, enter your **[Giphy API Key](https://developers.giphy.com/)** in the field that appears, and click **Save**. The key is required when GIFs are turned on.
 
 > **✨ Note:**
 > The Emoji and Giphy integrations are **Pro** features. An administrator must have these modules enabled in the FluentCommunity settings for the icons to be visible. If you do not see these options, please contact your site administrator.
