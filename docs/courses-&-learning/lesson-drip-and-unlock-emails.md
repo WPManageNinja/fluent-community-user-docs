@@ -21,7 +21,7 @@ Your course needs one of these [enrollment types](/course-layouts-&-enrollment#e
 
 ## Set When a Lesson Opens
 
-1. Open **Portal Settings** and click **Manage Courses**.
+1. Open **Settings** and click **Manage Courses** under **Courses** in the settings sidebar.
 2. Open your course and click the **Lessons** tab.
 3. In the **Schedule** column, click **Same as section** next to a lesson.
 

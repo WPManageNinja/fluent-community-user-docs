@@ -131,7 +131,7 @@ Click on the specific course where you want to attach lesson files — for examp
 
 Once you are inside the course page, click the **Edit Lessons** button located near the top of the page.
 
-This will take you directly to the lesson management area inside the Portal Settings, where you can see all your sections and lessons organized in one place.
+This will take you directly to the lesson management area inside Settings, where you can see all your sections and lessons organized in one place.
 
 ![The Edit Lessons button on the course page](/images/files-media-storage/the-file-document-library/course-02-edit-lessons.webp)
 

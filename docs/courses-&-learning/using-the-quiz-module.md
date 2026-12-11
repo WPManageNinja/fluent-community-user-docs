@@ -41,7 +41,7 @@ The right side of the quiz editor holds your settings panel. This is your contro
 * **Set a passing grade:** Turn this on to require a specific score to pass. Enter the required percentage, from 10 to 100 (for example, type `80` for 80%).
     * **Enforce pass to continue:** Appears once a passing grade is set. Students must reach the passing grade before they can move on to the next lesson.
 * **Limit attempts:** Turn this on to cap how many times a student can take the quiz. Enter the number of attempts, for example `3`. You can still give an individual student extra attempts.
-* **Set a time limit:** Turn this on to give students a fixed number of minutes, for example `20`. The timer runs on your server, so closing the browser tab doesn't give anyone extra time. When time runs out, whatever the student has answered is submitted.
+* **Set a time limit:** Turn this on to give students a fixed number of minutes, for example `20`. The timer runs on your server, so closing the browser tab doesn't give anyone extra time. When time runs out, whatever the student has answered is submitted. A submit that arrives after the time limit keeps its score but counts as **Failed**, so it doesn't unlock the next lesson. The student sees **You submitted after the time limit, so this attempt does not pass.**
 
 ![The quiz settings panel with Limit attempts set to 3 attempts and Set a time limit set to 20 minutes](/images/course-and-learning/using-the-quiz-module/quiz-time-and-attempt-limit.webp)
 
@@ -171,6 +171,14 @@ A written answer set to **Graded by instructor** can't be scored automatically. 
 ![The Quiz Result dialog with a Points field and a feedback box under the written answer, and a Save Grades button](/images/course-and-learning/using-the-quiz-module/quiz-result-grade-answers.webp)
 
 Pass or fail follows from the score once every written answer has points.
+
+### Changing a Result by Hand
+
+You can overrule the score. In the **Quiz Result** dialog, pick **Passed** or **Failed** under **Did the student pass or fail?** and click **Update Result**. For example, you can pass a student whose late submit was marked **Over time**.
+
+Your decision sticks: if you later grade written answers and click **Save Grades**, the result keeps the **Passed** or **Failed** you chose. It's cleared only when the student takes the quiz again. The next lesson unlocks based on the result's status, so a result you pass by hand opens the next lesson.
+
+If a student has used all their attempts, click **Allow Another Attempt** in the same dialog to give them one more try.
 
 ### One Question at a Time
 

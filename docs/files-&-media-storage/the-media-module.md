@@ -9,9 +9,9 @@ The Media Module controls where FluentCommunity stores the images, videos, and f
 
 ## Access Media Settings
 
-Go to the FluentCommunity **Settings** and select the **Features & Addons** section from the left sidebar. Find the **Media Module** option and click the **Configure** button next to it. The button also shows the storage you use now, for example **Configure (local)**. The **Configure Media Storage** window opens.
+Go to the FluentCommunity **Settings** and select **Features and add-ons** under **Add-ons** in the settings sidebar. In the **Content** card, find **Media storage**. It shows the storage you use now (for example, **This server**). Click the **Change** button next to it, and the **Configure Media Storage** window opens.
 
-![The Media Module option under Features & Addons](/images/files-media-storage/the-media-module/Media-Module-1-scaled.webp)
+![The Media storage row on the Features and add-ons page with an arrow pointing at the Change button](/images/files-media-storage/the-media-module/Media-Module-1-scaled.webp)
 
 Under **Storage Location**, you can choose from four storage options:
 

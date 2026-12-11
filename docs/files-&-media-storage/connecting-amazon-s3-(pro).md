@@ -11,9 +11,9 @@ This guide will walk you through the easy steps to set up Amazon S3 with FluentC
 
 ## Steps to Configure Amazon S3
 
-First, navigate to the **Settings** of your FluentCommunity. From the left sidebar, click on **Features & Addons**, then click the **Configure** button next to [**Media Module**](/the-media-module).
+First, navigate to the **Settings** of your FluentCommunity. In the settings sidebar, click **Features and add-ons**, then click the **Change** button next to [**Media storage**](/the-media-module).
 
-![The Features & Addons section with the Media Module settings](/images/files-media-storage/connecting-amazon-s3/Features-and-Addons-01-scaled.webp)
+![The Features and add-ons page with an arrow pointing at the Change button for Media storage](/images/files-media-storage/connecting-amazon-s3/Features-and-Addons-01-scaled.webp)
 
 Next, you'll see all the available storage options under **Storage Location**. Click on **Amazon S3**, and the required fields to connect FluentCommunity with Amazon S3 will appear.
 
