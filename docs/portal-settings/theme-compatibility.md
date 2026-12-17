@@ -87,3 +87,5 @@ You can also enable the **Disable Dark Mode** option. This ensures that even if 
 For deeper customization, add [custom CSS](/adding-custom-css) in the **Advanced** section to further tweak your template as needed.
 
 ![The Layout Settings and Advanced options in the right sidebar](/images/portal-settings/theme-compatibility/Theme-Compatibility-10-scaled.webp)
+
+> **💡 Tip:** To show community posts, spaces or courses inside a regular page instead of framing the whole page, use the [Content Blocks](./content-blocks.md).
