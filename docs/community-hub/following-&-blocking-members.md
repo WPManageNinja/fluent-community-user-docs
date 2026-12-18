@@ -81,7 +81,7 @@ Your feed instantly updates to show your curated view.
 
 For added privacy and safety, members can block other users. The block is silent — the other person is **not** notified.
 
-* **How to Block:** On any member's profile page, click the **three-dot** menu next to the **Follow** button, select **Block User**, and confirm with **Block**. Once blocked, their posts are hidden from your feed and they can't interact with you.
+* **How to Block:** On any member's profile page, click the **three-dot** menu next to the **Follow** button, select **Block User**, and confirm with **Block**. Once blocked, their posts are hidden from your feed and they can't interact with you. If they were following you, that ends too, and they can't follow you again while they are blocked.
 
 ![The three-dot menu with the Block option on a member profile](/images/community-hub/following-and-blocking-members/follow-module-5-scaled.webp)
 

@@ -97,6 +97,12 @@ Controls how posts are displayed in this Space.
 
 ### 5. Others
 
+**Post box prompt:** The text members see in the empty post box of this Space. Use it to tell them what to share. Type <code v-pre>{{user_first_name}}</code> where you want the member's first name. You can use up to 150 characters, and a preview below the field shows the result. Leave it empty to use the default text.
+
+![Screenshot of the Post box prompt field with its preview](/images/community-hub/space-settings-privacy/post-box-prompt.webp)
+
+> **💡 Tip:** A clear prompt gets more posts. In a feedback Space, try <code v-pre>Share a design, {{user_first_name}}. What feedback do you need?</code>
+
 **Topic Navigation (Pro):** Categorize posts within your Space. Select up to 20 topics — members can then filter the Space feed by topic. Click **+ New** to create a topic directly from this window, or click **Manage all topics** to manage them centrally.
 
 * **Make members select a topic (Pro):** Requires members to choose a topic before creating a new post. You must select at least one topic to use this option.

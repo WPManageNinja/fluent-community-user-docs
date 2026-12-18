@@ -34,6 +34,8 @@ The first photo is the hero photo, and it decides the whole layout. Put your bes
 
 ![The post composer with four photo thumbnails and an arrow pointing at the photo icon](/images/community-hub/posting-photos-and-photo-viewer/photos-composer-add-photo-2.webp)
 
+**On a computer, you can also drag photos** from a folder and drop them anywhere on the post box.
+
 You can add photos the same way when you write a comment.
 
 ### Photo Limit

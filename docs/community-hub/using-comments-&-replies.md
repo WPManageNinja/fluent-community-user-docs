@@ -19,6 +19,8 @@ Any member with access to a post can contribute to the discussion.
 
 Your comment will immediately appear below the post.
 
+> **✨ Note:** HTML tags don't work in comments. If you type HTML, it shows as plain text.
+
 ![Add a Comment](/images/community-hub/using-comment-and-replies/add-a-comment-1.webp)
 
 
@@ -63,7 +65,7 @@ Visitors who aren't logged in see a **Login** button at the right of that top ba
 
 ## Advanced Comment Management
 
-FluentCommunity provides advanced options to help maintain community standards and highlight valuable discussions.
+FluentCommunity provides advanced options to help maintain community standards and highlight valuable discussions. On a phone, the **three-dot (...)** menu opens as a sheet from the bottom of the screen.
 
 *  **Locate Your Comment**: Find your comment under the post you commented on.
 * **Pin to Top**: Admins and moderators can keep the most important information visible by clicking the **three-dot (...)** button beside a top-level comment and selecting **Pin to Top**. Pinned comments stay at the top of the discussion for all members to see.
