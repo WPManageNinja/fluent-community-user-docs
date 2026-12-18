@@ -286,6 +286,23 @@ add_filter('fluent_community/reaction_notification/enabled', function ($enabled,
 
 `fluent_community/email_settings_api_response` changes the data the **Settings → Emails** page loads. A hosting platform can use it to supply the mailing settings for every site it runs.
 
+### Change or Turn Off the Content Blocks
+
+`fluent_community/content_blocks/dark_mode_selectors` lists the CSS selectors that tell the [Content Blocks](/content-blocks) your theme is in dark mode. The defaults include `.dark`, `.dark-mode` and `[data-theme="dark"]`. If your theme uses another class, add it:
+
+```php
+add_filter('fluent_community/content_blocks/dark_mode_selectors', function ($selectors) {
+    $selectors[] = '.my-theme-dark';
+    return $selectors;
+});
+```
+
+`fluent_community/use_content_blocks` decides whether the content blocks and the [Community Shortcode](/community-shortcode) are loaded. Return `false` to turn both off. This filter runs early, so add it in a plugin. It does not work from a theme's `functions.php`.
+
+```php
+add_filter('fluent_community/use_content_blocks', '__return_false');
+```
+
 ### Change the Photo Limit
 
-`fluent_community/max_media_per_post` changes the number of photos and videos allowed in one post. `fluent_community/media_limit_exempt` decides who has no limit. By default, site admins and community moderators are exempt. Members see the limit set in **Settings → Branding → Max Media Per Post**. See [Posting Photos & the Photo Viewer](/posting-photos-and-photo-viewer).
+`fluent_community/max_media_per_post` changes the number of photos and videos allowed in one post. `fluent_community/media_limit_exempt` decides who has no limit. By default, site admins and community moderators are exempt. Members see the limit set in **Settings → Branding → Photos per post**. See [Posting Photos & the Photo Viewer](/posting-photos-and-photo-viewer).
