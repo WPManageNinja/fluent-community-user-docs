@@ -26,14 +26,16 @@ Yes. FluentCommunity renders inside its own portal page and is largely independe
 
 **What are the minimum server requirements?**
 
-- WordPress 6.0 or higher (tested up to WordPress 7.2)
+- WordPress 6.8 or higher (tested up to WordPress 7.2)
 - PHP 7.4 or higher (PHP 8.0+ recommended)
 - MySQL 5.7+ or MariaDB 10.3+
 - Pretty permalinks turned on (**Settings → Permalinks** in WordPress)
 
 **Is FluentCommunity compatible with page builders like Elementor or Divi?**
 
-FluentCommunity does not use WordPress page builders for its community portal, and it does not provide shortcodes. To show a regular WordPress page inside the community layout, use the **FluentCommunity Page Template** (or the FluentCommunity frame block). See [Theme Compatibility](/theme-compatibility). The plugin does not conflict with page builders used elsewhere on your site.
+Yes. Use the [Community Shortcode](/community-shortcode) to show community posts, spaces or courses on a page built with Elementor, Bricks, Divi or any other page builder. In the WordPress block editor, use the [Content Blocks](/content-blocks) instead.
+
+The community portal itself is not built with a page builder. To show a regular WordPress page inside the community layout, use the **FluentCommunity Page Template** (or the FluentCommunity frame block). See [Theme Compatibility](/theme-compatibility). The plugin does not conflict with page builders used elsewhere on your site.
 
 
 ## Installation & Activation
