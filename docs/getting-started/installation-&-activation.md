@@ -11,7 +11,7 @@ Let's get the plugin installed on your WordPress site so you can start building 
 
 ## Requirements
 
-* **WordPress 6.5 or newer.**
+* **WordPress 6.8 or newer.**
 * **PHP 7.4 or newer.**
 
 ## Step 1: Installing the Plugin
