@@ -18,8 +18,6 @@ Video is one of the most effective ways to teach. You can embed a video from a h
 
 If the link can't play as a video, you see a message and the link isn't added.
 
-> **✨ Note:** Facebook videos and reels, and Instagram posts and reels, play only when they are **public**. Use the link to one video or post, not to a page or profile.
-
 The video is shown at the top of the lesson. Below **+ Add Media**, you can also set the **Lesson Duration** in minutes and seconds.
 
 You can also place a video inside the lesson text: add a **YouTube** (or other embed) block in the editor, paste the link into **Enter URL to embed here...**, and click **Embed**.
@@ -32,6 +30,24 @@ You can also place a video inside the lesson text: add a **YouTube** (or other e
 > The **Enable Comments** checkbox on the same **Lesson** tab controls whether students can comment on the lesson, and **Free Preview Lesson** (Pro) lets non-enrolled visitors view it without joining the course.
 
 If a video fails to play, for example because the URL is invalid, the provider blocks embedding, or the connection drops, the player now shows a clear error message in its place instead of a blank box or an embed that spins forever. Students see right away that something's wrong rather than assuming the lesson is broken.
+
+## Facebook and Instagram Videos in Lessons
+
+::: tip New in 2.19.0
+Facebook videos and reels, and Instagram posts and reels, now play inside your lessons.
+:::
+
+**Why use it?**
+
+* **Students stay in the lesson.** They watch the video next to your lesson text, without opening another site.
+* **Use what you already have.** Turn your short videos and reels into lessons without making them again.
+* **Nothing to upload or set up.** You only need the link, and the video takes no space on your website.
+
+To add one, copy the link to the video or post. Then follow the steps in [Adding Videos to a Lesson](#adding-videos-to-a-lesson) and paste the link into the **Video URL** field.
+
+> **⚠️ Important:** The video or post must be **public**, so anyone can also watch it on Facebook or Instagram. For lessons people pay for, use a video host that lets you limit who can watch. Use the link to one video or post, not to a page or profile.
+
+To share these videos in a post, see [Share Facebook and Instagram Videos](/creating-&-editing-posts#share-facebook-and-instagram-videos).
 
 ## Adding Documents & Files
 

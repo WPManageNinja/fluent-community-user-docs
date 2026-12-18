@@ -1,6 +1,6 @@
 ---
 title: Creating & Editing Posts
-description: Create and edit posts in FluentCommunity. Share rich text, images, videos, and other media to engage your community members.
+description: Create and edit posts in FluentCommunity. Share text, images, and videos, including Facebook and Instagram reels, to engage your members.
 ---
 
 # Creating & Editing Posts
@@ -70,20 +70,50 @@ On a phone, the editor fills the whole screen:
 ### Add a Video From a Link
 
 1.  In the post editor, click the video icon in the toolbar at the bottom. The **Attach Media** window opens.
-2.  Paste a link from YouTube, Vimeo, Facebook or Instagram into the box.
-3.  Click **Embed**.
+2.  Paste a video link, such as one from YouTube or Vimeo, into the box.
+3.  Click **Embed**, then click **Post**.
 
-![Screenshot of the Attach Media window with a Facebook reel link in the box](/images/community-hub/creating-and-editing/attach-media-video-link.webp)
-
-The video plays right in the feed.
-
-For Facebook and Instagram:
-
-* You can use Facebook videos and reels, and Instagram posts and reels.
-* The video or post must be **public**. Otherwise, Facebook or Instagram shows its own notice in place of the video.
-* Use the link to one video or post, not to a page or profile.
+The video plays right in the feed. Facebook and Instagram videos work too. See [Share Facebook and Instagram Videos](#share-facebook-and-instagram-videos).
 
 If a link can't play as a video, FluentCommunity tells you and doesn't add it. You can still put that link in your post text.
+
+## Share Facebook and Instagram Videos
+
+::: tip New in 2.19.0
+Facebook videos and reels, and Instagram posts and reels, now play inside your community posts. Before, these links were not added to the post.
+:::
+
+### Why Use It
+
+* **Members stay in your community.** They watch the video in the feed and talk about it in the comments, without leaving for another site.
+* **Use what you already have.** Share the reels and videos you made for your Facebook page or Instagram account. You don't need to make them again.
+* **Nothing to upload.** The video stays on Facebook or Instagram, so it takes no space on your website.
+* **Nothing to set up.** You only need the link. There is no app or account to connect.
+
+> **Use Case:** You post a short tip as a reel on Instagram each week. Paste the same link into your community and ask members how they would use the tip. The reel starts the discussion, and the answers stay in your community.
+
+### Add a Facebook or Instagram Video
+
+1.  On Facebook or Instagram, open the video and copy its link.
+2.  In the post editor, click the video icon in the toolbar at the bottom.
+3.  Paste the link into the box and click **Embed**.
+
+    ![Screenshot of the Attach Media window with a Facebook reel link in the box](/images/community-hub/creating-and-editing/attach-media-video-link.webp)
+
+4.  Add your text and click **Post**.
+
+### Links That Work
+
+| Site | You can use |
+| --- | --- |
+| **Facebook** | A video, a reel, a share link to a video or reel, or an `fb.watch` link |
+| **Instagram** | A post or a reel |
+
+> **⚠️ Important:** The video or post must be **public**. Otherwise, Facebook or Instagram shows its own notice in place of the video. Use the link to one video or post, not to a page or profile.
+
+You can also use these videos in your courses. See [Facebook and Instagram Videos in Lessons](/adding-videos-&-attachments#facebook-and-instagram-videos-in-lessons).
+
+## Format and Manage Your Posts
 
 ### Formatting Your Posts
 
