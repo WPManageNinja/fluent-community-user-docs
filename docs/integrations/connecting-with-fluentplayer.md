@@ -73,18 +73,20 @@ This section gives you full control over how members interact with your videos. 
 
 With the **Minimal** skin, the **Controls** section, **Muted Autoplay**, and the three Hide options are not shown.
 
-#### **Sharing and Audio**
+#### **Sharing, Off-Screen Videos and Audio**
 
-These switches sit near the top of the panel, below **Enable FluentPlayer Audio**. They are off until you turn them on.
+These switches sit near the top of the panel, below **Enable FluentPlayer Audio**. They are off until you turn them on, except **Pause off screen**, which is on by default.
 
 * **Share button:** Adds a share button to feed, upload and lesson players. It shares the link to the post or lesson.
+* **Pause off screen:** Pauses a feed video when it scrolls out of view. It plays again if the member scrolls back within a minute. Lesson videos are not affected.
+* **Float instead of pausing:** Keeps the video playing in a small floating player in the corner, and puts it back when the member scrolls to it. This switch works only when **Pause off screen** is on.
 * **Audio mini-player:** Keeps audio playing in a small floating bar when the player scrolls out of view.
 * **Show as bottom bar:** Shows the mini-player as a full-width bar at the bottom of the page.
 
-![Screenshot of FluentPlayer Settings with the Share button, Audio mini-player and Show as bottom bar switches](/images/integrations/connecting-with-fluentplayer/fluent-player-share-and-mini-player.webp)
+![Screenshot of FluentPlayer Settings with the Share button, Pause off screen, Float instead of pausing, Audio mini-player and Show as bottom bar switches](/images/integrations/connecting-with-fluentplayer/fluent-player-off-screen-videos.webp)
 
 > [!Note]
-> If these switches are greyed out, update FluentPlayer to its latest version.
+> These switches need FluentPlayer 1.5.1 or newer. If they are greyed out, update FluentPlayer to its latest version.
 
 ### Step 4: Manage Video Uploads and Embeds
 

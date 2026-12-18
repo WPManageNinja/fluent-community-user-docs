@@ -20,7 +20,11 @@ Go to the **Settings** of FluentCommunity from the bottom-left corner and open *
 
 The **How it works** card sums up the feature in three steps: map a tag, tag a contact, and join a space. Turn on the switch in the top-right corner of the card. It changes from **Off** to **On**.
 
-![The Access automation page with an arrow pointing at the On/Off switch in the How it works card](/images/integrations/managing-access-with-fluentcrm-tags/1.-Enable-Access-Management-with-FluentCRM-option-scaled.webp)
+![The Access automation page with an arrow pointing at the On/Off switch in the How it works card](/images/integrations/managing-access-with-fluentcrm-tags/access-automation-how-it-works.webp)
+
+### Who Gets Access
+
+Access goes to the WordPress user who has the **same email address** as the tagged contact. This works even if FluentCRM has not linked the contact to that user, for example when the account was created at a WooCommerce checkout. Removing the tag takes the access away in the same way.
 
 ### Options
 

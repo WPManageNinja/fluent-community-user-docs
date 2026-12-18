@@ -9,12 +9,16 @@ A great course often includes more than just text. FluentCommunity makes it easy
 
 ## Adding Videos to a Lesson
 
-Video is one of the most effective ways to teach. You can embed a video from a hosting service like YouTube, Vimeo, or Wistia, or a direct audio or video file link, directly into a lesson.
+Video is one of the most effective ways to teach. You can embed a video from a hosting service like YouTube, Vimeo, or Wistia, a Facebook video or Instagram post, or a direct audio or video file link, directly into a lesson.
 
 1.  Open the lesson you want to edit in the [lesson editor](/structuring-lessons-&-modules).
 2.  In the right-hand sidebar, on the **Lesson** tab, make sure **Enable Video Embed** is checked.
 3.  Open the **Media Embed** section and click **+ Add Media**.
 4.  In the **Add Media** dialog, keep the **Oembed URL** tab, paste your video's link into the **Video URL** field, and click **Embed**. Use the **Custom HTML** tab to paste an iframe embed code instead, or the **FluentPlayer** tab if you use the FluentPlayer plugin.
+
+If the link can't play as a video, you see a message and the link isn't added.
+
+> **✨ Note:** Facebook videos and reels, and Instagram posts and reels, play only when they are **public**. Use the link to one video or post, not to a page or profile.
 
 The video is shown at the top of the lesson. Below **+ Add Media**, you can also set the **Lesson Duration** in minutes and seconds.
 
