@@ -31,7 +31,7 @@ Open the page in the block editor, click the **+** button and search for **commu
 
 Click a block to add it. The preview shows your real community content. In the right sidebar, open **Layout** and click the layout you want.
 
-![A Community Posts block in the editor with its layout settings](/images/portal-settings/content-blocks/editor-posts-block.webp)
+![Screenshot of a Community Posts block in the page editor with the Top story + list layout selected](/images/portal-settings/content-blocks/editor-posts-block.webp)
 
 ### Step 3: Choose What It Shows
 
@@ -53,13 +53,20 @@ Every option below is in the right sidebar when the block is selected. Under **S
 
 ### Community Posts
 
-Show live discussions on your home page, blog or sales page. You can show posts from all spaces, chosen spaces or one topic.
+Show live discussions on your home page, blog or sales page. Visitors see that your community is active before they join.
+
+With this block you can:
+
+* Show posts from all spaces, only the spaces you choose, or one topic.
+* Show the newest posts, this week's popular posts, or posts that still need an answer.
+* Link each post to the full discussion in your community.
+* Add a **View all posts** button that takes visitors to your community.
 
 #### Layouts
 
 **Card grid (default):** cards with an image, title, excerpt, author and likes. Good for a home page.
 
-![Screenshot of the Card grid layout of the Community Posts block](/images/portal-settings/content-blocks/posts-card-grid.webp)
+![Screenshot of the Card grid layout of the Community Posts block](/images/portal-settings/content-blocks/posts-card-grid-layout.webp)
 
 **Feed:** full-width cards that look like your community feed. Good for a page with one main column.
 
@@ -67,7 +74,7 @@ Show live discussions on your home page, blog or sales page. You can show posts 
 
 **Top story + list:** one large post, then a short list. Good when you want one post to stand out.
 
-![Screenshot of the Top story + list layout of the Community Posts block](/images/portal-settings/content-blocks/posts-top-story.webp)
+![Screenshot of the Top story + list layout of the Community Posts block](/images/portal-settings/content-blocks/posts-top-story-layout.webp)
 
 **Numbered list:** a ranked list. Good for popular or most liked posts. Only the first two posts show an excerpt.
 
@@ -101,17 +108,42 @@ Show live discussions on your home page, blog or sales page. You can show posts 
 
 ![Screenshot of the Posts options of the Community Posts block](/images/portal-settings/content-blocks/options-posts-content.webp)
 
-| Option | What it does |
-| --- | --- |
-| **Sort by** | **Newest** (default), **Popular** (likes and comments, with newer posts ranked higher), **Most liked**, **Recent activity**, or **Unanswered** (posts with no comments yet). |
-| **Time range** | **All time**, **Last 7 days** or **Last 30 days**. Appears only for **Popular** and **Most liked**. |
-| **From** | **All spaces**, or **Chosen spaces** to tick the spaces you want. |
-| **Topic** | Shows only posts with one topic. The default is **Any topic**. |
-| **Number of posts** | 1 to 24. The default is 6. |
+**Sort by** decides which posts come first:
+
+* **Newest (default):** the latest posts.
+* **Popular:** posts with the most likes and comments. Newer posts rank higher, so old posts don't stay on top forever.
+* **Most liked:** posts with the most likes.
+* **Recent activity:** posts that were active most recently.
+* **Unanswered:** posts with no comments yet. Use it to ask your members for help.
+
+**Time range** appears only when you pick **Popular** or **Most liked**. It limits the posts by the date they were published:
+
+* **All time (default):** every post counts.
+* **Last 7 days:** good for a "Popular this week" section.
+* **Last 30 days:** good for a smaller community with fewer new posts.
+
+**From** decides which spaces the posts come from:
+
+* **All spaces (default):** posts from every space the visitor may see.
+* **Chosen spaces:** a list of your spaces appears. Tick the ones you want. If you tick none, the block shows nothing.
+
+**Topic** shows only posts with one topic. Keep **Any topic** to show them all.
+
+**Number of posts** sets how many posts show, from 1 to 24. The default is 6.
+
+#### Other Panels
+
+Below these settings you also see **Who sees what**, **Shortcode** and **Advanced**. They work the same in every block. See [Options Every Block Has](#options-every-block-has).
 
 ### Community Spaces
 
 Show a list of your spaces so visitors can find one and join.
+
+With this block you can:
+
+* Show every space, one space group, or only the spaces you choose.
+* Show what each space is about, how many members it has, and whether it is public or private.
+* Give each space a button. The button changes to fit the visitor, such as **Join** or **Open**.
 
 #### Layouts
 
@@ -153,15 +185,36 @@ The button text depends on the visitor:
 
 ![Screenshot of the Spaces options of the Community Spaces block](/images/portal-settings/content-blocks/options-spaces-content.webp)
 
-| Option | What it does |
-| --- | --- |
-| **Show** | **All** spaces, **One group** (pick a space group), or **Chosen** (tick the spaces you want). |
-| **Sort by** | **Default** (the order set for your community), **A to Z**, **Newest** or **Oldest**. |
-| **Number of spaces** | 1 to 48. The default is 12. |
+**Show** decides which spaces appear:
+
+* **All (default):** every public and private space. Spaces you add later appear on their own.
+* **One group:** a **Space group** dropdown appears. Pick a group to show only its spaces.
+* **Chosen:** a list of your spaces appears. Tick the ones you want. If you tick none, the block shows nothing.
+
+**Sort by** decides the order:
+
+* **Default:** the same order as the Spaces page of your community. You set it in [Choosing the Default Sort](/rearranging-spaces-&-courses#choosing-the-default-sort). If you never set one, it is A to Z.
+* **A to Z:** by name.
+* **Newest:** the last one you created comes first.
+* **Oldest:** the first one you created comes first.
+
+**Number of spaces** sets the most spaces to show, from 1 to 48. The default is 12.
+
+> **💡 Tip:** If a space you ticked is missing, check **Number of spaces**. It also limits the spaces you choose by hand.
+
+#### Other Panels
+
+Below these settings you also see **Who sees what**, **Shortcode** and **Advanced**. They work the same in every block. See [Options Every Block Has](#options-every-block-has).
 
 ### Course Catalog
 
-Show your courses on a courses page, home page or sales page.
+Show your courses on a courses page, home page or sales page. Each course links to its own page in your community.
+
+With this block you can:
+
+* Show every course, one category, or only the courses you choose.
+* Show the price, instructor, number of lessons and star rating of each course.
+* Keep the list up to date on its own. With **All** or **Category**, a new course appears as soon as you publish it.
 
 #### Layouts
 
@@ -196,17 +249,45 @@ Show your courses on a courses page, home page or sales page.
 
 ![Screenshot of the Courses options of the Course Catalog block](/images/portal-settings/content-blocks/options-courses-content.webp)
 
-| Option | What it does |
-| --- | --- |
-| **Show** | **All** courses, one **Category**, or **Chosen** (tick the courses you want). |
-| **Sort by** | **Default** (the order set for your community), **A to Z**, **Newest** or **Oldest**. |
-| **Number of courses** | 1 to 48. The default is 6. |
+**Show** decides which courses appear:
+
+* **All (default):** every public and private course you published. Courses you publish later appear on their own.
+* **Category:** a **Category** dropdown appears. Pick one to show only the courses in it, such as "Marketing".
+* **Chosen:** a **Courses** list appears. Tick the courses you want, as in the picture above. If you tick none, the block shows nothing.
+
+**Sort by** decides the order:
+
+* **Default:** the same order as the Courses page of your community. You set it in [Choosing the Default Sort](/rearranging-spaces-&-courses#choosing-the-default-sort). If you never set one, it is A to Z.
+* **A to Z:** by name.
+* **Newest:** the last one you created comes first.
+* **Oldest:** the first one you created comes first.
+
+With **Chosen**, the courses also follow **Sort by**, not the order you ticked them in.
+
+**Number of courses** sets the most courses to show, from 1 to 48. The default is 6. Drag the slider or type a number.
+
+> **💡 Tip:** If a course you ticked is missing, check **Number of courses**. It also limits the courses you choose by hand.
+
+> **✨ Note:** Draft courses never show. A secret course shows only to people who can already open it, such as its enrolled members.
+
+#### Other Panels
+
+Below these settings you also see **Who sees what**, **Shortcode** and **Advanced**. They work the same in every block. See [Options Every Block Has](#options-every-block-has).
 
 ### Course Outline
 
-Show what is inside one course, so visitors see what they will learn before they join. Only lessons the visitor can open are links.
+Show what is inside one course, so visitors see what they will learn before they join.
 
-After you add the block, pick a course under **Course**. The block stays empty until you do.
+With this block you can:
+
+* List every section and lesson of a course, with the video length of each lesson.
+* Let visitors open free preview lessons straight from your page. Lessons they cannot open are not links.
+* Show how big the course is, such as "3 sections · 7 lessons · 28 min of video".
+* Show when a section opens, if the course releases its lessons over time.
+
+#### Course
+
+Pick the course to show in the **Course** dropdown. The block stays empty until you pick one. Each block shows one course, so add the block again to show another.
 
 #### Layouts
 
@@ -236,11 +317,23 @@ After you add the block, pick a course under **Course**. The block stays empty u
 | **Course button** | Adds a button that opens the course. |
 | **Button text** | Changes the words on the button. Enrolled members always see **Continue course**. |
 
+#### Other Panels
+
+Below these settings you also see **Who sees what**, **Shortcode** and **Advanced**. They work the same in every block. See [Options Every Block Has](#options-every-block-has).
+
 ### Course Card
 
 Show one course as a buy box. Use it on a sales page, or inside a blog post about the same subject.
 
-After you add the block, pick a course under **Course**. The block stays empty until you do.
+With this block you can:
+
+* Show the prices of a course and send buyers straight to checkout.
+* Offer a free lesson, so visitors can try the course first.
+* Show enrolled members a **Continue course** button instead of the prices.
+
+#### Course
+
+Pick the course to show in the **Course** dropdown. The block stays empty until you pick one.
 
 #### Layouts
 
@@ -276,21 +369,43 @@ When **Button text** is empty, the button picks its own words:
 | **View course** | The course is private, and has no price or has several prices. |
 | **Continue course** | The visitor is already enrolled. |
 
+#### Other Panels
+
+Below these settings you also see **Who sees what**, **Shortcode** and **Advanced**. They work the same in every block. See [Options Every Block Has](#options-every-block-has).
+
 ## Options Every Block Has
 
-| Where | What you can change |
-| --- | --- |
-| **Who sees what** | Choose a personal view or the same view for everyone, and set a message for an empty block. See [Who Sees What](#who-sees-what). |
-| **Shortcode** | Copy the block as a shortcode, to use in a page builder. See [Community Shortcode](./community-shortcode.md). |
-| **Advanced** | Add an HTML anchor, so you can link straight to the block, or a CSS class. |
-| **Styles** tab | Change the font size, line height, text and background color, padding, margin and [dark mode](#dark-mode). |
-| Block toolbar | Set the width to normal, wide or full, if your theme supports it. |
+Every block has the same panels at the bottom of its settings, and a **Styles** tab.
 
-To open the **Styles** tab, select the block and click the half-filled circle at the top of the sidebar.
+### Who Sees What Panel
+
+Choose if members see their own view of the block, or if everyone sees the same thing. You can also write a message for when there is nothing to show. Both are explained in [Who Sees What](#who-sees-what) below.
+
+### Shortcode Panel
+
+This panel gives you the block as a shortcode, with the settings you picked. Click **Copy shortcode** and paste it into Elementor, Bricks, Divi or any shortcode field. See [Community Shortcode](./community-shortcode.md).
+
+### Advanced Panel
+
+* **HTML anchor:** a short name for this spot on the page. For example, with the anchor `courses`, the link `yoursite.com/home#courses` jumps straight to the block.
+* **Additional CSS class(es):** a class name for your own CSS.
+
+### Styles Tab
+
+Click the half-filled circle at the top of the sidebar to open the **Styles** tab.
 
 ![Screenshot of the Styles tab with typography, background, spacing and dark mode options](/images/portal-settings/content-blocks/options-styles-tab.webp)
 
+* **Typography:** the font size and line height.
+* **Color** and **Background:** the text and background color of the block.
+* **Dimensions:** **Padding** is the space inside the block. **Margin** is the space around it.
+* **Dark mode:** when the block uses your community's dark colors. See [Dark Mode](#dark-mode).
+
 > **✨ Note:** Colors and spacing from the **Styles** tab are not part of the copied shortcode.
+
+### Width
+
+Click the block and use the **Align** button in its toolbar to make it wide or full width, if your theme supports it.
 
 ## Who Sees What
 
