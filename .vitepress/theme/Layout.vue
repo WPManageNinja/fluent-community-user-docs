@@ -4,6 +4,7 @@ import { computed } from 'vue'
 import { useData } from 'vitepress'
 import HomeAurora from './components/HomeAurora.vue'
 import FluentComments from './components/FluentComments.vue'
+import CopyPage from './components/CopyPage.vue'
 
 const { Layout } = DefaultTheme
 
@@ -17,6 +18,10 @@ const showComments = computed(() => page.value.relativePath !== 'changelog.md')
   <Layout>
     <template #layout-top>
       <HomeAurora v-if="isHome" />
+    </template>
+
+    <template #doc-before>
+      <CopyPage />
     </template>
 
     <template #doc-footer-before>
