@@ -26,6 +26,37 @@ Any member of a Space can create a new post to engage with others.
 
 If you close a post you've started writing, FluentCommunity asks first. Choose **Keep editing** to go back, or **Discard** to throw it away.
 
+### Continue an Unfinished Post
+
+You don't lose your text if you leave the page before you post. FluentCommunity saves your draft as you type. When you come back, the post box shows **Continue your draft...**. Click it to keep writing.
+
+![Screenshot of the post box showing Continue your draft](/images/community-hub/creating-and-editing/continue-your-draft.webp)
+
+Good to know:
+
+* The draft keeps your title, text, Space and topics. Photos, videos and other attachments are not saved, so add them again.
+* Each Space has its own draft, and so does the main Feed.
+* A draft stays for **14 days** in the browser you used. You won't see it on another device or browser.
+* Posting it or choosing **Discard** removes the draft.
+
+### Write in Focus Mode
+
+Focus mode fills the screen with the post editor, so you can write a long post without distractions. It is available on computers.
+
+1.  Open the post editor and click the **Focus mode** icon in the top-right corner.
+
+    ![Screenshot of the post editor with an arrow pointing at the Focus mode icon](/images/community-hub/creating-and-editing/focus-mode-button.webp)
+
+2.  Write your post. All the usual tools are still at the bottom.
+
+    ![Screenshot of the post editor in focus mode](/images/community-hub/creating-and-editing/focus-mode-open.webp)
+
+3.  Click **Post** when you're done. To go back to the normal editor, click the same icon again or press **Esc**.
+
+### Email a Post to the Whole Space (Pro)
+
+Space admins and moderators can check **Send announcement email to space members** before they post. The email goes to the members of that Space about 5 minutes later. You get a copy too, so you can see what your members received. Members who turned off announcement emails don't get it.
+
 ### Writing a Post on a Phone
 
 On a phone, the editor fills the whole screen:
@@ -35,6 +66,24 @@ On a phone, the editor fills the whole screen:
 * Your phone's back button closes the editor.
 
 ![Full-screen post editor on a phone](/images/community-hub/creating-and-editing/creating-and-editing-5.webp)
+
+### Add a Video From a Link
+
+1.  In the post editor, click the video icon in the toolbar at the bottom. The **Attach Media** window opens.
+2.  Paste a link from YouTube, Vimeo, Facebook or Instagram into the box.
+3.  Click **Embed**.
+
+![Screenshot of the Attach Media window with a Facebook reel link in the box](/images/community-hub/creating-and-editing/attach-media-video-link.webp)
+
+The video plays right in the feed.
+
+For Facebook and Instagram:
+
+* You can use Facebook videos and reels, and Instagram posts and reels.
+* The video or post must be **public**. Otherwise, Facebook or Instagram shows its own notice in place of the video.
+* Use the link to one video or post, not to a page or profile.
+
+If a link can't play as a video, FluentCommunity tells you and doesn't add it. You can still put that link in your post text.
 
 ### Formatting Your Posts
 
@@ -82,7 +131,9 @@ Unlisted posts carry a clear **Unlisted** badge, so there's never confusion abou
 
 ### Editing or Deleting a Post
 
-If you need to make changes after publishing, you can easily modify or remove your content.
+If you need to make changes after publishing, you can easily modify or remove your content. On a phone, the three-dot menu opens as a sheet from the bottom of the screen.
+
+![Screenshot of the post menu open as a bottom sheet on a phone](/images/community-hub/creating-and-editing/post-menu-on-phone.webp)
 
 1.  Find the post you wish to edit in the Space's feed.
 2.  Click the **three-dot menu (...)** at the top right corner of the post.
