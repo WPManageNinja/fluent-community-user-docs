@@ -21,7 +21,7 @@ Add a content block to any page in the block editor and choose its layout and se
 
 In the block settings, open the **Shortcode** panel and click **Copy shortcode**.
 
-![The Shortcode panel with the Copy shortcode button](/images/portal-settings/community-shortcode/settings-shortcode-panel.webp)
+![Screenshot of a Course Card block in the page editor with the Shortcode panel and the Copy shortcode button](/images/portal-settings/community-shortcode/editor-shortcode-panel.webp)
 
 ### Step 3: Paste It in Your Page Builder
 
@@ -83,6 +83,7 @@ For example, the five most liked posts of the last month from one space:
 | `layout` | `cards`, `list`, `grouped` | `cards` |
 | `spaces` | Space slugs or IDs | All spaces |
 | `group` | A space group slug or ID | |
+| `sort` | `default`, `alphabetical`, `newest`, `oldest` | `default` |
 | `count` | 1 to 48 | `12` |
 
 ### Course Catalog
@@ -92,6 +93,7 @@ For example, the five most liked posts of the last month from one space:
 | `layout` | `grid`, `list`, `carousel` | `grid` |
 | `courses` | Course slugs or IDs | All courses |
 | `category` | A course category slug | |
+| `sort` | `default`, `alphabetical`, `newest`, `oldest` | `default` |
 | `count` | 1 to 48 | `6` |
 
 ### Course Outline and Course Card

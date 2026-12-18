@@ -64,6 +64,8 @@ Pick the **Custom** card to set every color yourself. The color options are spli
 * **General:** Colors for the feed, content, links, text, and buttons.
 * **Navigations:** Colors for the navigation menus.
 
+The selected tab in page menus, such as the tabs in a space, course or profile, uses **Secondary Nav Active Color** from the **Navigations** tab.
+
 ![The Custom card selected, with the Header, Sidebar, General and Navigations tabs below it](/images/portal-settings/color-customization/color-custom-tabs.webp)
 
 #### Header

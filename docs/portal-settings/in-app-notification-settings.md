@@ -100,6 +100,8 @@ The Notification Center covers what happens **inside** the portal. Separately, e
 
 To open them, click your profile picture in the top-right corner of the community dashboard, select **Your Profile**, then click **Notification Settings** in the menu bar.
 
+> **✨ Note:** Only the member can change their own notification settings. An admin who opens another member's settings can view them but not edit them.
+
 ### Global Notifications
 
 These apply across every space and group the member belongs to. Each event is a row, with a separate **Email** and **Push** checkbox so members can pick exactly how they hear about it:
