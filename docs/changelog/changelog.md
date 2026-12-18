@@ -7,6 +7,52 @@ description: All notable changes to the FluentCommunity WordPress plugin, newest
 
 All notable changes to **FluentCommunity** are documented here, newest first.
 
+## FluentCommunity v2.19.0
+
+*Released on Dec 18, 2026*
+
+::: code-group
+
+```markdown [✨ Newly Added]
+• Content Blocks for Community Posts, Spaces and Courses
+• [fluent_community] Shortcode for Page Builders
+• Course Ratings in the Course Blocks (Pro)
+• Facebook and Instagram Video Players in Posts and Lessons
+```
+
+```markdown [🚀 Improvements]
+• Faster Feeds, Members and Notifications With Batched Avatar Loading
+• Phone Post and Comment Menus Open as a Bottom Sheet
+• Active Menu Tabs Use the Menu Color
+• Translations for Error Messages, Paywalls, Moderation and Quiz Options
+• Comment and Course Review HTML Shows as Plain Text
+• Requires WordPress 6.8 or Newer
+```
+
+```markdown [🔒 Security]
+• Safer Link Handling in Post and Comment Content
+• Blocked Members Can No Longer Follow the Member Who Blocked Them (Pro)
+```
+
+```markdown [🐞 Bug fixes]
+• Members Locked Out When the Portal Access Setting Was Empty
+• Notification Emails Arriving in Different Languages
+• FluentCommunity CSS Loading on Every Page With Some Themes
+• Feed Stuck Loading After FluentCRM Badge Changes (Pro)
+• Points and Leaderboard Totals Not Matching
+• Empty List After Changing the Page Size
+• Search Sort Option Cut Off by Long Tab Names
+• Manage Courses Search Showing Old Results
+• Feed Video Kept Playing Behind an Opened Post
+• Post Times Not Shown in the Viewer's Time Zone
+• Private Course Outline With Free Preview Lessons
+• Quiz Answer Bullets and Matching Questions on Phones (Pro)
+• Inactive FluentCart Variants in Course SEO Data (Pro)
+• CRM Tag Access for Contacts FluentCRM Has Not Linked (Pro)
+```
+
+:::
+
 ## FluentCommunity v2.18.0
 
 *Released on Dec 10, 2026*
