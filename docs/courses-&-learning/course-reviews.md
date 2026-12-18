@@ -63,7 +63,7 @@ Courses with reviews turned on have two tabs: **Course Info** and **Reviews**.
 2. Under **Write a review**, choose a star rating. A written review is optional.
 3. Click **Submit Review**.
 
-You can use Markdown in your review, for example to make a word bold.
+You can use Markdown in your review, for example to make a word bold. HTML tags show as plain text.
 
 ![Reviews tab with the average rating, star breakdown and student reviews](/images/course-and-learning/course-reviews/course-reviews-3.webp)
 

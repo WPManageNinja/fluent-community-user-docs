@@ -20,10 +20,15 @@ Set the first lesson of your course — such as a "Welcome" video or the course 
 Previews are set on a per-lesson basis, from the lesson's own settings.
 
 1. Open the course editor and select the lesson you want to make available as a preview.
-2. In the lesson settings, check the **Free Preview Lesson** checkbox.
-3. Save the lesson.
+2. In the right sidebar, on the **Lesson** tab, check **Free Preview Lesson**.
+
+    ![Screenshot of the lesson editor with an arrow pointing at the Free Preview Lesson checkbox](/images/course-and-learning/enabling-lesson-previews/free-preview-lesson-checkbox.webp)
+
+3. Click **Save** in the top-right corner.
 
 Once enabled, public users can view that lesson without enrolling in the course. Every other lesson stays restricted to enrolled students.
+
+In a **Private** course with a free preview lesson, visitors also see the full lesson list, so they know what the rest of the course covers. Locked lessons show only their title. If the course uses a **Custom** lock screen, its **Lessons** block decides whether the list is shown there.
 
 ::: info
 - In a **Secret** course, only invited members can open lessons, including free preview lessons.

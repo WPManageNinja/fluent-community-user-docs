@@ -53,7 +53,7 @@ You can let people see what's inside a private course before they join. These op
 
 * **Show Paywalls in the default lock screen:** Visitors see the course's paywall options.
 * **Show Welcome Banner in the default lock screen:** Visitors see the course's [Welcome Banner](/course-welcome-banners).
-* **Show Lessons in the default lock screen:** Visitors see the list of lessons.
+* **Show Lessons in the default lock screen:** Visitors see the list of lessons. A course with a [free preview lesson](/enabling-lesson-previews) always shows the list, even when this is off, and only the preview lessons open.
 * **Show Reviews in the default lock screen:** Visitors see the course rating and reviews summary. This needs [Course Reviews](/course-reviews).
 
 Tick both **Lessons** and **Reviews** to show them as two tabs. Tick one to show only that section. Then save the course.
